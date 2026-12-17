@@ -49,6 +49,15 @@ object Repo {
         null
     }
 
+    /** Hora (HH:mm, Brasília) em que o feed foi gerado. */
+    fun horaDoFeed(d: Dados?): String? = try {
+        d?.geradoEm?.let {
+            java.time.Instant.parse(it).atZone(SP).format(java.time.format.DateTimeFormatter.ofPattern("HH:mm"))
+        }
+    } catch (e: Exception) {
+        null
+    }
+
     fun parse(txt: String): Dados {
         val root = JSONObject(txt)
         val dias = LinkedHashMap<String, List<Op>>()

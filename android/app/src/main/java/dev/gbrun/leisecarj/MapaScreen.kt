@@ -105,7 +105,7 @@ class MapaScreen(carContext: CarContext) : Screen(carContext) {
         CarIcon.Builder(IconCompat.createWithResource(carContext, res)).setTint(CarColor.DEFAULT).build()
 
     override fun onGetTemplate(): Template {
-        val hora = atualizadoEm?.format(DateTimeFormatter.ofPattern("HH:mm"))
+        val hora = Repo.horaDoFeed(dados)
         val resumo = when {
             carregando && dados == null -> "Carregando…"
             ops.isEmpty() -> "Nenhuma operação agora"

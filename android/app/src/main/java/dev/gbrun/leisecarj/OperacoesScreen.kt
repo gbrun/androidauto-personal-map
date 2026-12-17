@@ -74,11 +74,7 @@ class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
 
     override fun onGetTemplate(): Template {
         val hora = atualizadoEm?.format(DateTimeFormatter.ofPattern("HH:mm"))
-        val geradoEm = dados?.geradoEm?.let {
-            try {
-                java.time.Instant.parse(it).atZone(ZoneId.of("America/Sao_Paulo")).format(DateTimeFormatter.ofPattern("HH:mm"))
-            } catch (e: Exception) { null }
-        }
+        val geradoEm = Repo.horaDoFeed(dados)
         val titulo = when {
             falhou -> "Sem rede" + (geradoEm?.let { " · dados de $it" } ?: "")
             geradoEm != null -> "Atualizado às $geradoEm"

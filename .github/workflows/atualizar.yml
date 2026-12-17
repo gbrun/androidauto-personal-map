@@ -5,12 +5,7 @@ on:
     # Reserva: o gatilho principal é o cron do Mac mini (a cada 10 min, 18:00-04:00 BRT).
     # O agendamento do GitHub é pouco confiável; aqui fica só um disparo por hora na mesma janela.
     - cron: '17 21-23,0-7 * * *'
-  workflow_dispatch:      # botão "Run workflow" (publica mesmo sem mudança, salvo forcar=false)
-    inputs:
-      forcar:
-        description: 'Publicar mesmo sem mudança nos dados'
-        type: boolean
-        default: true
+  workflow_dispatch: {}   # botão "Run workflow"
 
 permissions:
   contents: write
@@ -55,8 +50,8 @@ jobs:
       - name: Decidir se publica
         id: decisao
         run: |
-          CH="${{ steps.simples.outputs.changed }}${{ steps.navegador.outputs.changed }}"
-          if [ "$CH" = "true" ] || [ "${{ github.event_name }}" = "workflow_dispatch" -a "${{ inputs.forcar }}" != "false" ]; then
+          # Publica a cada verificação bem-sucedida (o site mostra "verificado às"), não só quando os dados mudam.
+          if [ "${{ steps.simples.outcome }}" = "success" ] || [ "${{ steps.navegador.outcome }}" = "success" ]; then
             echo "publicar=true" >> "$GITHUB_OUTPUT"
           else
             echo "publicar=false" >> "$GITHUB_OUTPUT"
@@ -79,7 +74,8 @@ jobs:
         run: |
           mkdir _site
           cp site/* _site/
-          cp data/operacoes.json _site/operacoes.json
+          # "verificadoEm" só existe na cópia publicada (não vai para o git, senão seria um commit a cada 10 min).
+          node -e "const f='data/operacoes.json',j=JSON.parse(require('fs').readFileSync(f));j.verificadoEm=new Date().toISOString();require('fs').writeFileSync('_site/operacoes.json',JSON.stringify(j,null,1))"
 
       - uses: actions/configure-pages@v5
         if: steps.decisao.outputs.publicar == 'true'

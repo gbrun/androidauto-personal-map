@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-17T00:24:26.928Z",
+ "geradoEm": "2026-12-17T00:29:25.325Z",
  "dias": [
   {
    "data": "2026-12-16",
@@ -24,10 +24,10 @@
      "cidade": "Rio de Janeiro",
      "texto": "Descida do Viaduto Engenheiro Noronha na entrada do Túnel Santa Bárbara, sentido Centro.",
      "cancelada": false,
-     "via": "Descida do Viaduto Engenheiro Noronha",
-     "lon": -43.187816,
-     "lat": -22.934317,
-     "precisao": "bairro"
+     "via": "Viaduto Engenheiro Noronha",
+     "lon": -43.185631,
+     "lat": -22.93134,
+     "precisao": "via"
     },
     {
      "n": 3,
@@ -38,6 +38,28 @@
      "via": "Estrada do Mato Alto",
      "lon": -43.567426,
      "lat": -22.936615,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Estácio",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua João Paulo I em frente ao Posto do Detran, sentido Tijuca.",
+     "cancelada": false,
+     "via": "Rua João Paulo I",
+     "lon": -43.2087,
+     "lat": -22.915267,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Camorim-Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada dos Bandeirantes na esquina da Av. Olof Palme, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada dos Bandeirantes",
+     "lon": -43.41482,
+     "lat": -22.974791,
      "precisao": "via"
     }
    ]
@@ -527,10 +549,10 @@
      "cidade": "São João de Meriti",
      "texto": "Rua São João Batista em",
      "cancelada": false,
-     "via": "Rua São João Batista em",
-     "lon": -43.366715,
-     "lat": -22.785357,
-     "precisao": "bairro"
+     "via": "Rua São João Batista",
+     "lon": -43.366541,
+     "lat": -22.803115,
+     "precisao": "via"
     },
     {
      "n": 6,

@@ -376,5 +376,29 @@
   "lon": -43.4265557,
   "nome": "Rua Lampadosa, Santa Clara, Vila Nova, Nova Iguaçu, Rio de Janeiro, Região Sudeste, 26010-770, Brasil",
   "t": 1797467066927
+ },
+ "o|Viaduto Engenheiro Noronha, Laranjeiras, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9313401,
+  "lon": -43.1856308,
+  "nome": "Viaduto Engenheiro Noronha, Laranjeiras, Rio de Janeiro, Região Sudeste, 22240-060, Brasil",
+  "t": 1797467361833
+ },
+ "o|Rua João Paulo I, Estácio, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9152675,
+  "lon": -43.2086999,
+  "nome": "Rua João Paulo I, Estácio, Rio de Janeiro, Região Sudeste, 20260-080, Brasil",
+  "t": 1797467363105
+ },
+ "o|Estrada dos Bandeirantes, Camorim-Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9747911,
+  "lon": -43.4148203,
+  "nome": "Estrada dos Bandeirantes, Camorim, Rio de Janeiro, Região Sudeste, 22783-110, Brasil",
+  "t": 1797467364189
+ },
+ "o|Rua São João Batista, São João de Meriti, RJ, Brasil": {
+  "lat": -22.8031148,
+  "lon": -43.3665411,
+  "nome": "Rua São João Batista, Centro, São João de Meriti, Rio de Janeiro, Região Sudeste, 21520-310, Brasil",
+  "t": 1797467365325
  }
 }

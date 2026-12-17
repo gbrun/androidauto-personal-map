@@ -20,6 +20,13 @@ android {
     // Assinatura de release: só se as variáveis existirem (ver README do app).
     val ks = System.getenv("KEYSTORE_FILE")
     signingConfigs {
+        // Chave de debug fixa (sem segredo) para que atualizações do APK instalem por cima.
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
         if (ks != null) create("release") {
             storeFile = file(ks)
             storePassword = System.getenv("KEYSTORE_PASSWORD")

@@ -29,14 +29,22 @@ class MainActivity : Activity() {
                 }
             }
         }
-        // Com targetSdk 35+ a tela vai de ponta a ponta e o conteúdo passa por baixo da barra de status:
-        // reservamos o espaço das barras do sistema (e do teclado) em volta da página.
+        // Com targetSdk 35+ a tela vai de ponta a ponta: o conteúdo passaria por baixo da barra de status.
+        // O listener de insets não chegou ao WebView em alguns aparelhos, então reservamos o espaço pelas
+        // dimensões do sistema (e o listener só aumenta, se o sistema informar mais).
+        fun dimen(nome: String): Int {
+            val id = resources.getIdentifier(nome, "dimen", "android")
+            return if (id > 0) resources.getDimensionPixelSize(id) else 0
+        }
+        val topo = dimen("status_bar_height")
+        val base = dimen("navigation_bar_height")
+        web.setPadding(0, topo, 0, base)
         androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(web) { v, insets ->
             val b = insets.getInsets(
                 androidx.core.view.WindowInsetsCompat.Type.systemBars() or
                     androidx.core.view.WindowInsetsCompat.Type.displayCutout()
             )
-            v.setPadding(b.left, b.top, b.right, b.bottom)
+            v.setPadding(b.left, maxOf(b.top, topo), b.right, maxOf(b.bottom, base))
             androidx.core.view.WindowInsetsCompat.CONSUMED
         }
         // Mesma cor de fundo da página (claro/escuro) nas faixas das barras do sistema.

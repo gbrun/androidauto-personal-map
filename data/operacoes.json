@@ -1,0 +1,687 @@
+{
+ "versao": 1,
+ "fonte": "https://www.leisecarj.rio.br/resumobols-1",
+ "geradoEm": "2026-12-17T00:24:26.928Z",
+ "dias": [
+  {
+   "data": "2026-12-16",
+   "rotulo": "Quarta-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Embaixador Abelardo Bueno nas duas pistas antes do Shopping Metropolitano em frente à Perinatal, sentido Rio Centro.",
+     "cancelada": false,
+     "via": "Av. Embaixador Abelardo Bueno",
+     "lon": -43.38229,
+     "lat": -22.973481,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Laranjeiras",
+     "cidade": "Rio de Janeiro",
+     "texto": "Descida do Viaduto Engenheiro Noronha na entrada do Túnel Santa Bárbara, sentido Centro.",
+     "cancelada": false,
+     "via": "Descida do Viaduto Engenheiro Noronha",
+     "lon": -43.187816,
+     "lat": -22.934317,
+     "precisao": "bairro"
+    },
+    {
+     "n": 3,
+     "bairro": "Campo Grande",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Mato Alto esquina da Rua Campo Formoso em frente à Clínica da Família, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada do Mato Alto",
+     "lon": -43.567426,
+     "lat": -22.936615,
+     "precisao": "via"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-15",
+   "rotulo": "Terça-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Centro",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Mem de Sá esquina da Rua do Senado em frente à Concessionária Mitsubishi, sentido Rua Frei Caneca.",
+     "cancelada": false,
+     "via": "Av. Mem de Sá",
+     "lon": -42.53253,
+     "lat": -22.28,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Henrique Oswald na saída do Túnel Velho, sentido Rua Santa Clara.",
+     "cancelada": false,
+     "via": "Rua Henrique Oswald",
+     "lon": -43.193162,
+     "lat": -22.96479,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Icaraí",
+     "cidade": "Niterói",
+     "texto": "Rua Lopes Trovão antes da Rua Gavião Peixoto em frente as Lojas Rener, sentido São Francisco.",
+     "cancelada": false,
+     "via": "Rua Lopes Trovão",
+     "lon": -43.105256,
+     "lat": -22.900772,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "São Cristóvão",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua São Luiz Gonzaga em frente ao Supermercado Extra no Largo da Cancela, sentido Benfica.",
+     "cancelada": false,
+     "via": "Rua São Luiz Gonzaga",
+     "lon": -43.23183,
+     "lat": -22.900571,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Largo do Machado",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Conde de Baependi na esquina da Rua Ministro Tavares Lira antes da Praça José de Alencar, sentido Flamengo.",
+     "cancelada": false,
+     "via": "Rua Conde de Baependi",
+     "lon": -43.178549,
+     "lat": -22.930799,
+     "precisao": "bairro"
+    },
+    {
+     "n": 6,
+     "bairro": "Vila Valqueire",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada Intendente Magalhães em frente ao Habib's e à Garagem da Novacap, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada Intendente Magalhães",
+     "lon": -43.36928,
+     "lat": -22.87732,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Curicica-Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Salvador Allende na subida da TransOlímpica em frente ao Condomínio Minha Praia, sentido Av. Brasil.",
+     "cancelada": false,
+     "via": "Av. Salvador Allende",
+     "lon": -43.392641,
+     "lat": -22.960734,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Ayrton Senna nas duas pistas entre a Churrascaria Rio Brasa e a Concessionária Megafor, sentido Praia.",
+     "cancelada": false,
+     "via": "Av. Ayrton Senna",
+     "lon": -43.364365,
+     "lat": -23.001695,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Vilar dos Teles",
+     "cidade": "São João de Meriti",
+     "texto": "Av. Automóvel Clube entre o Prezunic e a Drogaria Pacheco, sentido Lote XV.",
+     "cancelada": false,
+     "via": "Av. Automóvel Clube",
+     "lon": -43.360948,
+     "lat": -22.773989,
+     "precisao": "via"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "rotulo": "Segunda-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "",
+     "cidade": "Paracambi",
+     "texto": "Estrada Paracambi-Vassouras entre o Trem Bão de Minas e o Posto do Detran, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada Paracambi-Vassouras",
+     "lon": -43.697378,
+     "lat": -22.603092,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "",
+     "cidade": "Itaboraí",
+     "texto": "Av Vinte e Dois de Maio em frente ao Banco Itaú, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Vinte e Dois de Maio",
+     "lon": -42.857403,
+     "lat": -22.746834,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Sulacap",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Marechal Fontenele em frente a 33ª DP e ao Carrefour, parando nos dois sentidos.",
+     "cancelada": false,
+     "via": "Av Marechal Fontenele",
+     "lon": -43.392997,
+     "lat": -22.89568,
+     "precisao": "bairro"
+    },
+    {
+     "n": 4,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Pompeu Loureiro na Praça Eugênio Jardim em frente a estação do Metrô do Cantagalo, sentido Lagoa.",
+     "cancelada": false,
+     "via": "Rua Pompeu Loureiro",
+     "lon": -43.192907,
+     "lat": -22.974306,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua São Francisco Xavier entre o Colégio Militar e o Colégio Pedro II, sentido Largo da Segunda Feira.",
+     "cancelada": false,
+     "via": "Rua São Francisco Xavier",
+     "lon": -43.222132,
+     "lat": -22.921198,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Benfica",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua São Luiz Gonzaga esquina da Rua Prefeito Olímpio de Melo em frente ao Bar do Adonis, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua São Luiz Gonzaga",
+     "lon": -43.236496,
+     "lat": -22.898484,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Ministro Ivan Lins em frente a Churrascaria Barra Grill, sentido São Conrado.",
+     "cancelada": false,
+     "via": "Av Ministro Ivan Lins",
+     "lon": -43.301075,
+     "lat": -23.010924,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Gávea",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Padre Leonel Franca, após a Praça Sibélius entre a PUC e o Planetário, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av. Padre Leonel Franca",
+     "lon": -43.230049,
+     "lat": -22.979328,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "",
+     "cidade": "Belford Roxo",
+     "texto": "Av. Jorge Júlio da Costa dos Santos, em frente ao Atacadão (antigo Carrefour), parando nos 2 sentidos",
+     "cancelada": false,
+     "via": "Av. Jorge Júlio da Costa dos Santos",
+     "lon": -43.3996,
+     "lat": -22.7636,
+     "precisao": "bairro"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "rotulo": "Domingo",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Recreio dos Bandeirantes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av das Américas após a Av Guiomar de Novaes em frente a Concessionária Toyota, sentido Barra da Tijuca.",
+     "cancelada": false,
+     "via": "Av das Américas",
+     "lon": -43.491195,
+     "lat": -23.020747,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Ponta Negra",
+     "cidade": "Maricá",
+     "texto": "Rua São Pedro Apóstolo em frente ao DPO de Ponta Negra, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua São Pedro Apóstolo",
+     "lon": -42.697773,
+     "lat": -22.947037,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "",
+     "cidade": "Guapimirim",
+     "texto": "Av Dedo de Deus em frente ao Supermercado Rede Economia, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Dedo de Deus",
+     "lon": -42.989468,
+     "lat": -22.532248,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "",
+     "cidade": "Vassouras",
+     "texto": "Av Sebastião Manoel Furtado em frente ao Bob's no Posto Shell, na entrada principal de Vassouras parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Sebastião Manoel Furtado",
+     "lon": -43.592331,
+     "lat": -22.370647,
+     "precisao": "bairro"
+    },
+    {
+     "n": 5,
+     "bairro": "Vicente de Carvalho",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Vicente de Carvalho, em frente ao Carioca Shopping, sentido Irajá.",
+     "cancelada": false,
+     "via": "Av. Vicente de Carvalho",
+     "lon": -43.318963,
+     "lat": -22.853397,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Engenho Novo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Maria Antônia, esquina com Rua General Belegarde, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua Maria Antônia",
+     "lon": -43.273464,
+     "lat": -22.908034,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Santa Cruz",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Padre Guilherme Decaminada, no retorno em frente ao Condomínio Verona, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av. Padre Guilherme Decaminada",
+     "lon": -43.679564,
+     "lat": -22.899544,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Laranjeiras",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Soares Cabral na subida do Viaduto Jardel Filho em frente à Clínica Ênio Serra, sentido Flamengo.",
+     "cancelada": false,
+     "via": "Rua Soares Cabral",
+     "lon": -43.187139,
+     "lat": -22.93485,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Leblon",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Delfim Moreira na esquina da Av. Visconde de Albuquerque na subida da Av. Niemeyer, parando nos 2 sentidos",
+     "cancelada": false,
+     "via": "Av. Delfim Moreira",
+     "lon": -43.225838,
+     "lat": -22.987828,
+     "precisao": "via"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "rotulo": "Sábado",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "",
+     "cidade": "Saquarema",
+     "texto": "Av Saquarema na descida do Morro da Cruz em frente à Casa das Corgas, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Saquarema",
+     "lon": -42.47569,
+     "lat": -22.90777,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "",
+     "cidade": "Petrópolis",
+     "texto": "Rua Treze de Maio esquina com Av Ipiranga em frente a Catedral, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua Treze de Maio",
+     "lon": -43.181218,
+     "lat": -22.504991,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "",
+     "cidade": "Vassouras",
+     "texto": "Av Sebastião Manoel Furtado em frente ao Bob's no Posto Shell, na entrada principal de Vassouras parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Sebastião Manoel Furtado",
+     "lon": -43.592331,
+     "lat": -22.370647,
+     "precisao": "bairro"
+    },
+    {
+     "n": 4,
+     "bairro": "",
+     "cidade": "Resende",
+     "texto": "Rua Dorival Marcondes Godói em frente a Class Car no Montese, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Dorival Marcondes Godói",
+     "lon": -44.420485,
+     "lat": -22.44187,
+     "precisao": "bairro"
+    },
+    {
+     "n": 5,
+     "bairro": "Campo Grande",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Cabuçu na esquina da Rua Itápolis em frente a Supergasbrás, nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada do Cabuçu",
+     "lon": -43.52746,
+     "lat": -22.921656,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Penha",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Lobo Júnior na descida do Viaduto que vem da Av Brasil em frente a 22ª DP, sentido Igreja da Penha.",
+     "cancelada": false,
+     "via": "Av Lobo Júnior",
+     "lon": -43.284139,
+     "lat": -22.83707,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Campo Grande",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada das Capoeiras em frente a Loja Nova Peças, sentido Estrada do Mendanha.",
+     "cancelada": false,
+     "via": "Estrada das Capoeiras",
+     "lon": -43.558709,
+     "lat": -22.894932,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Ayrton Senna em frente ao Condomínio Alfa Barra, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Ayrton Senna",
+     "lon": -43.363877,
+     "lat": -22.97629,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "São Francisco Xavier",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Vinte e Quatro de Maio após o Hotel Flor de Maio, sentido Méier.",
+     "cancelada": false,
+     "via": "Rua Vinte e Quatro de Maio",
+     "lon": -43.256776,
+     "lat": -22.902291,
+     "precisao": "via"
+    },
+    {
+     "n": 10,
+     "bairro": "São Conrado",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Niemeyer após o Hotel Nacional em frente ao Residence Paradiso, sentido Rocinha.",
+     "cancelada": false,
+     "via": "Av Niemeyer",
+     "lon": -43.252818,
+     "lat": -22.998594,
+     "precisao": "via"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-11",
+   "rotulo": "Sexta-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Bacaxá",
+     "cidade": "Saquarema",
+     "texto": "Rodovia Amaral Peixoto no Trevo de Bacaxá em frente ao Posto Ipiranga, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rodovia Amaral Peixoto",
+     "lon": -42.435184,
+     "lat": -22.880324,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "",
+     "cidade": "São Gonçalo",
+     "texto": "Av Jornalista Roberto Marinho entre o Atacadão e o Colégio Alcântara, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Jornalista Roberto Marinho",
+     "lon": -43.013213,
+     "lat": -22.82629,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "",
+     "cidade": "Resende",
+     "texto": "Av João Ferreira Pinto atrás do Resende Shopping em frente a Rodar Pneus, sentido Manejo.",
+     "cancelada": false,
+     "via": "Av João Ferreira Pinto",
+     "lon": -44.453146,
+     "lat": -22.466999,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Botafogo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua São Clemente esquina da Rua Real Grandeza em frente ao antigo 2º BPM, sentido Humaitá.",
+     "cancelada": false,
+     "via": "Rua São Clemente",
+     "lon": -43.195387,
+     "lat": -22.951828,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "",
+     "cidade": "São João de Meriti",
+     "texto": "Rua São João Batista em",
+     "cancelada": false,
+     "via": "Rua São João Batista em",
+     "lon": -43.366715,
+     "lat": -22.785357,
+     "precisao": "bairro"
+    },
+    {
+     "n": 6,
+     "bairro": "Vila Isabel",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Luís BarboBoulevard.",
+     "cancelada": false,
+     "via": "Rua Luís BarboBoulevard",
+     "lon": -43.250835,
+     "lat": -22.916699,
+     "precisao": "bairro"
+    },
+    {
+     "n": 7,
+     "bairro": "Ipanema",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Vieira Souto esquina da Rua Aníbal de Mendonça no Posto 10, sentido Leblon.",
+     "cancelada": false,
+     "via": "Av Vieira Souto",
+     "lon": -43.195383,
+     "lat": -22.987708,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Freguesia-Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada dos Três Rios na esquina da Rua Xingu em frente a Kuffura, sentido Av Geremário Dantas.",
+     "cancelada": false,
+     "via": "Estrada dos Três Rios",
+     "lon": -43.342175,
+     "lat": -22.93936,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Recreio dos Bandeirantes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Alfredo Balthazar da Silveira entre o Shopping Barra World e o Santuário de Fátima, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Alfredo Balthazar da Silveira",
+     "lon": -43.439942,
+     "lat": -23.008819,
+     "precisao": "via"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "rotulo": "Quinta-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Bonsucesso",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Bruxelas em frente a Auto Escola Trindade, sentido Ramos.",
+     "cancelada": false,
+     "via": "Av Bruxelas",
+     "lon": -43.252368,
+     "lat": -22.866256,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Lagoa",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Epitácio Pessoa antes do Posto BR em frente ao Parque da Catacumba, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Epitácio Pessoa",
+     "lon": -43.199375,
+     "lat": -22.978197,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Engenho de Dentro",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Arquias Cordeiro após o Engenhão esquina com a Rua Elisa de Albuquerque, sentido Méier.",
+     "cancelada": false,
+     "via": "Rua Arquias Cordeiro",
+     "lon": -43.291229,
+     "lat": -22.895558,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Padre Miguel",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Santa Cruz esquina da Rua Limites atrás do Supermarket, nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Santa Cruz",
+     "lon": -43.455992,
+     "lat": -22.876031,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Armando Lombardi em frente ao IBMEC e o BRT Jardim Oceânico, nas duas pistas sentido Recreio.",
+     "cancelada": false,
+     "via": "Av Armando Lombardi",
+     "lon": -43.314263,
+     "lat": -23.006923,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Saúde",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Sacadura Cabral esquina da Rua Camerino em frente ao Hospital dos Servidores do Estado, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua Sacadura Cabral",
+     "lon": -43.183228,
+     "lat": -22.89753,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Ilha do Governador",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Cambaúba esquina com a Rua Luis Belart na altura do Procor, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Cambaúba",
+     "lon": -43.219908,
+     "lat": -22.804841,
+     "precisao": "bairro"
+    },
+    {
+     "n": 8,
+     "bairro": "Flamengo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Praia do Flamengo em frente ao Bar do Zeca Pagodinho, sentido Botafogo.",
+     "cancelada": false,
+     "via": "Praia do Flamengo",
+     "lon": -43.170738,
+     "lat": -22.928048,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "",
+     "cidade": "Nova Iguaçu",
+     "texto": "Rua Lampadosa após a Universidade Estácio em frente a Dinamicar, sentido Rua Marques Rollo.",
+     "cancelada": false,
+     "via": "Rua Lampadosa",
+     "lon": -43.426556,
+     "lat": -22.761786,
+     "precisao": "via"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "o|Av. Embaixador Abelardo Bueno, Barra da Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9734814,
+  "lon": -43.3822898,
+  "nome": "Avenida Engenheiro Carlos Carvalho, Barra Olímpica, Rio de Janeiro, Região Sudeste, 22775-046, Brasil",
+  "t": 1797466995494
+ },
+ "o|Descida do Viaduto Engenheiro Noronha, Laranjeiras, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797466996583
+ },
+ "o|Laranjeiras, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9343173,
+  "lon": -43.1878165,
+  "nome": "Laranjeiras, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797466997724
+ },
+ "o|Estrada do Mato Alto, Campo Grande, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9366152,
+  "lon": -43.567426,
+  "nome": "Estrada do Mato Alto, Campo Grande, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797466999394
+ },
+ "o|Av. Mem de Sá, Centro, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.2800004,
+  "lon": -42.5325303,
+  "nome": "Nova Friburgo, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797467000009
+ },
+ "o|Rua Henrique Oswald, Copacabana, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9647901,
+  "lon": -43.193162,
+  "nome": "Rua Henrique Oswald, Bairro Peixoto, Copacabana, Rio de Janeiro, Região Sudeste, 22041-910, Brasil",
+  "t": 1797467001001
+ },
+ "o|Rua Lopes Trovão, Icaraí, Niterói, RJ, Brasil": {
+  "lat": -22.9007722,
+  "lon": -43.105256,
+  "nome": "Rua Lopes Trovão, Jardim Icaraí, Icaraí, Niterói, Rio de Janeiro, Região Sudeste, 24220-320, Brasil",
+  "t": 1797467002446
+ },
+ "o|Rua São Luiz Gonzaga, São Cristóvão, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9005706,
+  "lon": -43.2318301,
+  "nome": "Rua São Luiz Gonzaga, São Cristóvão, Rio de Janeiro, Região Sudeste, 20911-110, Brasil",
+  "t": 1797467003243
+ },
+ "o|Rua Conde de Baependi, Largo do Machado, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797467004757
+ },
+ "o|Largo do Machado, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9307989,
+  "lon": -43.1785486,
+  "nome": "Largo do Machado, Catete, Rio de Janeiro, Região Sudeste, 22221-020, Brasil",
+  "t": 1797467005912
+ },
+ "o|Estrada Intendente Magalhães, Vila Valqueire, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8773201,
+  "lon": -43.3692798,
+  "nome": "Estrada Intendente Magalhães, Vila Valqueire, Rio de Janeiro, Região Sudeste, 21331-720, Brasil",
+  "t": 1797467006851
+ },
+ "o|Av. Salvador Allende, Curicica-Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9607336,
+  "lon": -43.3926411,
+  "nome": "Avenida Salvador Allende, Curicica, Rio de Janeiro, Região Sudeste, 22780-500, Brasil",
+  "t": 1797467007595
+ },
+ "o|Av. Ayrton Senna, Barra da Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0016954,
+  "lon": -43.3643653,
+  "nome": "Avenida Ayrton Senna, Barra da Tijuca, Rio de Janeiro, Região Sudeste, 22793-080, Brasil",
+  "t": 1797467009199
+ },
+ "o|Av. Automóvel Clube, Vilar dos Teles, São João de Meriti, RJ, Brasil": {
+  "lat": -22.7739894,
+  "lon": -43.3609477,
+  "nome": "Avenida Automóvel Clube, Sobec, Vilar dos Teles, São João de Meriti, Rio de Janeiro, Região Sudeste, 25570-162, Brasil",
+  "t": 1797467009738
+ },
+ "o|Estrada Paracambi-Vassouras, Paracambi, RJ, Brasil": {
+  "lat": -22.6030917,
+  "lon": -43.6973775,
+  "nome": "Avenida Nilo Peçanha, Paracambi, Rio de Janeiro, Região Sudeste, 26600-001, Brasil",
+  "t": 1797467011267
+ },
+ "o|Av Vinte e Dois de Maio, Itaboraí, RJ, Brasil": {
+  "lat": -22.7468341,
+  "lon": -42.8574033,
+  "nome": "Avenida 22 de Maio, Itaboraí, Rio de Janeiro, Região Sudeste, 24800-165, Brasil",
+  "t": 1797467012421
+ },
+ "o|Av Marechal Fontenele, Sulacap, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797467013068
+ },
+ "o|Sulacap, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8956799,
+  "lon": -43.3929967,
+  "nome": "Jardim Sulacap, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797467014553
+ },
+ "o|Rua Pompeu Loureiro, Copacabana, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9743062,
+  "lon": -43.1929073,
+  "nome": "Rua Pompeu Loureiro, Copacabana, Rio de Janeiro, Região Sudeste, 22050-030, Brasil",
+  "t": 1797467015263
+ },
+ "o|Rua São Francisco Xavier, Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9211975,
+  "lon": -43.2221317,
+  "nome": "Rua São Francisco Xavier, Tijuca, Rio de Janeiro, Região Sudeste, 20520-051, Brasil",
+  "t": 1797467016567
+ },
+ "o|Rua São Luiz Gonzaga, Benfica, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8984845,
+  "lon": -43.2364956,
+  "nome": "Rua São Luiz Gonzaga, Benfica, Rio de Janeiro, Região Sudeste, 20920-310, Brasil",
+  "t": 1797467017553
+ },
+ "o|Av Ministro Ivan Lins, Barra da Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0109239,
+  "lon": -43.3010752,
+  "nome": "Avenida Ministro Ivan Lins, Barrinha, Barra da Tijuca, Rio de Janeiro, Região Sudeste, 22620-110, Brasil",
+  "t": 1797467019006
+ },
+ "o|Av. Padre Leonel Franca, Gávea, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9793275,
+  "lon": -43.2300494,
+  "nome": "Avenida Padre Leonel Franca, Gávea, Rio de Janeiro, Região Sudeste, 22451-070, Brasil",
+  "t": 1797467020081
+ },
+ "o|Av. Jorge Júlio da Costa dos Santos, Belford Roxo, RJ, Brasil": {
+  "miss": true,
+  "t": 1797467021039
+ },
+ "o|Belford Roxo, RJ, Brasil": {
+  "lat": -22.7636,
+  "lon": -43.3996,
+  "nome": "Belford Roxo, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797467022290
+ },
+ "o|Av das Américas, Recreio dos Bandeirantes, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0207466,
+  "lon": -43.4911947,
+  "nome": "Avenida das Américas, Recreio dos Bandeirantes, Rio de Janeiro, Região Sudeste, 22790-587, Brasil",
+  "t": 1797467023231
+ },
+ "o|Rua São Pedro Apóstolo, Ponta Negra, Maricá, RJ, Brasil": {
+  "lat": -22.9470374,
+  "lon": -42.6977727,
+  "nome": "Rua São Pedro Apóstolo, Ponta Negra, Maricá, Rio de Janeiro, Região Sudeste, 24922-295, Brasil",
+  "t": 1797467024467
+ },
+ "o|Av Dedo de Deus, Guapimirim, RJ, Brasil": {
+  "lat": -22.5322484,
+  "lon": -42.9894675,
+  "nome": "Avenida Dedo de Deus, Paiol, Guapimirim, Rio de Janeiro, Região Sudeste, 25946-497, Brasil",
+  "t": 1797467025559
+ },
+ "o|Av Sebastião Manoel Furtado, Vassouras, RJ, Brasil": {
+  "miss": true,
+  "t": 1797467026736
+ },
+ "o|Vassouras, RJ, Brasil": {
+  "lat": -22.3706473,
+  "lon": -43.592331,
+  "nome": "Vassouras, Rio de Janeiro, Região Sudeste, 27700-000, Brasil",
+  "t": 1797467027789
+ },
+ "o|Av. Vicente de Carvalho, Vicente de Carvalho, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8533968,
+  "lon": -43.3189628,
+  "nome": "Avenida Vicente de Carvalho, Vicente de Carvalho, Rio de Janeiro, Região Sudeste, 21220-301, Brasil",
+  "t": 1797467028936
+ },
+ "o|Rua Maria Antônia, Engenho Novo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9080344,
+  "lon": -43.2734637,
+  "nome": "Rua Maria Antônia, Engenho Novo, Rio de Janeiro, Região Sudeste, 20710-190, Brasil",
+  "t": 1797467030063
+ },
+ "o|Av. Padre Guilherme Decaminada, Santa Cruz, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8995438,
+  "lon": -43.6795644,
+  "nome": "Avenida Padre Guilherme Decaminada, Lote 14, Santa Cruz, Rio de Janeiro, Região Sudeste, 23575-000, Brasil",
+  "t": 1797467031105
+ },
+ "o|Rua Soares Cabral, Laranjeiras, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9348499,
+  "lon": -43.1871389,
+  "nome": "Rua Soares Cabral, Laranjeiras, Rio de Janeiro, Região Sudeste, 22240-070, Brasil",
+  "t": 1797467031828
+ },
+ "o|Av. Delfim Moreira, Leblon, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9878285,
+  "lon": -43.2258376,
+  "nome": "Avenida Delfim Moreira, Leblon, Rio de Janeiro, Região Sudeste, 22440-034, Brasil",
+  "t": 1797467032965
+ },
+ "o|Av Saquarema, Saquarema, RJ, Brasil": {
+  "lat": -22.9077699,
+  "lon": -42.4756904,
+  "nome": "Avenida Saquarema, Porto da Roça I, Saquarema, Rio de Janeiro, Região Sudeste, 28991-350, Brasil",
+  "t": 1797467034388
+ },
+ "o|Rua Treze de Maio, Petrópolis, RJ, Brasil": {
+  "lat": -22.5049913,
+  "lon": -43.1812184,
+  "nome": "Rua Treze de Maio, Centro, Petrópolis, Rio de Janeiro, Região Sudeste, 25685-231, Brasil",
+  "t": 1797467035572
+ },
+ "o|Rua Dorival Marcondes Godói, Resende, RJ, Brasil": {
+  "miss": true,
+  "t": 1797467036286
+ },
+ "o|Resende, RJ, Brasil": {
+  "lat": -22.4418699,
+  "lon": -44.4204847,
+  "nome": "Resende, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797467037461
+ },
+ "o|Estrada do Cabuçu, Campo Grande, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9216557,
+  "lon": -43.5274599,
+  "nome": "Estrada do Cabuçu, Rio da Prata, Campo Grande, Rio de Janeiro, Região Sudeste, 23017-347, Brasil",
+  "t": 1797467038515
+ },
+ "o|Av Lobo Júnior, Penha, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8370705,
+  "lon": -43.2841391,
+  "nome": "Avenida Lôbo Júnior, Penha, Rio de Janeiro, Região Sudeste, 21070-060, Brasil",
+  "t": 1797467039644
+ },
+ "o|Estrada das Capoeiras, Campo Grande, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8949317,
+  "lon": -43.5587088,
+  "nome": "Estrada das Capoeiras, Magali, Campo Grande, Rio de Janeiro, Região Sudeste, 23080-160, Brasil",
+  "t": 1797467040625
+ },
+ "o|Av Ayrton Senna, Barra da Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9762896,
+  "lon": -43.3638774,
+  "nome": "Avenida Ayrton Senna, Barra da Tijuca, Rio de Janeiro, Região Sudeste, 22775-028, Brasil",
+  "t": 1797467042138
+ },
+ "o|Rua Vinte e Quatro de Maio, São Francisco Xavier, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9022908,
+  "lon": -43.2567759,
+  "nome": "Rua Vinte e Quatro de Maio, Riachuelo, Rio de Janeiro, Região Sudeste, 20950-085, Brasil",
+  "t": 1797467043293
+ },
+ "o|Av Niemeyer, São Conrado, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.998594,
+  "lon": -43.2528176,
+  "nome": "Avenida Niemeyer, São Conrado, Rio de Janeiro, Região Sudeste, 22610-001, Brasil",
+  "t": 1797467044287
+ },
+ "o|Rodovia Amaral Peixoto, Bacaxá, Saquarema, RJ, Brasil": {
+  "lat": -22.8803238,
+  "lon": -42.4351839,
+  "nome": "Rodovia Amaral Peixoto, Bacaxá, Saquarema, Rio de Janeiro, Região Sudeste, 28995-104, Brasil",
+  "t": 1797467045420
+ },
+ "o|Av Jornalista Roberto Marinho, São Gonçalo, RJ, Brasil": {
+  "lat": -22.8262898,
+  "lon": -43.0132135,
+  "nome": "Avenida Jornalista Roberto Marinho, Mutondo, São Gonçalo, Rio de Janeiro, Região Sudeste, 24451-715, Brasil",
+  "t": 1797467046129
+ },
+ "o|Av João Ferreira Pinto, Resende, RJ, Brasil": {
+  "lat": -22.4669989,
+  "lon": -44.4531459,
+  "nome": "Rua João Ferreira Pinto, Jardim Jalisco, Nova Liberdade, Resende, Rio de Janeiro, Região Sudeste, 27510-030, Brasil",
+  "t": 1797467047399
+ },
+ "o|Rua São Clemente, Botafogo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9518278,
+  "lon": -43.1953874,
+  "nome": "Rua São Clemente, Primeira Mina, Santa Marta, Botafogo, Rio de Janeiro, Região Sudeste, 22281-000, Brasil",
+  "t": 1797467048743
+ },
+ "o|Rua São João Batista em, São João de Meriti, RJ, Brasil": {
+  "miss": true,
+  "t": 1797467049528
+ },
+ "o|São João de Meriti, RJ, Brasil": {
+  "lat": -22.7853575,
+  "lon": -43.366715,
+  "nome": "São João de Meriti, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797467050888
+ },
+ "o|Rua Luís BarboBoulevard, Vila Isabel, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797467051948
+ },
+ "o|Vila Isabel, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9166993,
+  "lon": -43.2508354,
+  "nome": "Vila Isabel, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797467053186
+ },
+ "o|Av Vieira Souto, Ipanema, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9877077,
+  "lon": -43.1953834,
+  "nome": "Avenida Vieira Souto, Arpoador, Ipanema, Rio de Janeiro, Região Sudeste, 22420-000, Brasil",
+  "t": 1797467053937
+ },
+ "o|Estrada dos Três Rios, Freguesia-Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9393602,
+  "lon": -43.3421753,
+  "nome": "Estrada dos Três Rios, Freguesia (Jacarepaguá), Rio de Janeiro, Região Sudeste, 22760-070, Brasil",
+  "t": 1797467055300
+ },
+ "o|Av Alfredo Balthazar da Silveira, Recreio dos Bandeirantes, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0088186,
+  "lon": -43.4399423,
+  "nome": "Avenida Alfredo Balthazar da Silveira, Recreio dos Bandeirantes, Rio de Janeiro, Região Sudeste, 22790-790, Brasil",
+  "t": 1797467056083
+ },
+ "o|Av Bruxelas, Bonsucesso, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8662559,
+  "lon": -43.2523679,
+  "nome": "Avenida Bruxelas, Bonsucesso, Rio de Janeiro, Região Sudeste, 21042-111, Brasil",
+  "t": 1797467057081
+ },
+ "o|Av Epitácio Pessoa, Lagoa, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9781969,
+  "lon": -43.1993746,
+  "nome": "Avenida Epitácio Pessoa, Lagoa, Rio de Janeiro, Região Sudeste, 22411-030, Brasil",
+  "t": 1797467058158
+ },
+ "o|Rua Arquias Cordeiro, Engenho de Dentro, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8955579,
+  "lon": -43.2912285,
+  "nome": "Rua Arquias Cordeiro, Engenho de Dentro, Rio de Janeiro, Região Sudeste, 20770-001, Brasil",
+  "t": 1797467059416
+ },
+ "o|Av Santa Cruz, Padre Miguel, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8760311,
+  "lon": -43.4559916,
+  "nome": "Avenida de Santa Cruz, Ponto Chic, Padre Miguel, Rio de Janeiro, Região Sudeste, 21840-440, Brasil",
+  "t": 1797467060911
+ },
+ "o|Av Armando Lombardi, Barra da Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0069228,
+  "lon": -43.3142628,
+  "nome": "Avenida Armando Lombardi, Jardim Oceânico, Barra da Tijuca, Rio de Janeiro, Região Sudeste, 22640-040, Brasil",
+  "t": 1797467061986
+ },
+ "o|Rua Sacadura Cabral, Saúde, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8975304,
+  "lon": -43.1832284,
+  "nome": "Rua Sacadura Cabral, Pequena África, Rio de Janeiro, Região Sudeste, 20221-160, Brasil",
+  "t": 1797467062572
+ },
+ "o|Rua Cambaúba, Ilha do Governador, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797467064070
+ },
+ "o|Ilha do Governador, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.804841,
+  "lon": -43.2199084,
+  "nome": "Ilha do Governador, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797467064931
+ },
+ "o|Praia do Flamengo, Flamengo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9280478,
+  "lon": -43.1707385,
+  "nome": "Praia do Flamengo, Flamengo, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797467065902
+ },
+ "o|Rua Lampadosa, Nova Iguaçu, RJ, Brasil": {
+  "lat": -22.7617858,
+  "lon": -43.4265557,
+  "nome": "Rua Lampadosa, Santa Clara, Vila Nova, Nova Iguaçu, Rio de Janeiro, Região Sudeste, 26010-770, Brasil",
+  "t": 1797467066927
+ }
+}

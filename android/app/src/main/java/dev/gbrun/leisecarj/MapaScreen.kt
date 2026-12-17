@@ -101,8 +101,16 @@ class MapaScreen(carContext: CarContext) : Screen(carContext) {
         }
     }
 
-    private fun icone(res: Int) =
-        CarIcon.Builder(IconCompat.createWithResource(carContext, res)).setTint(CarColor.DEFAULT).build()
+    // O ícone vai como bitmap, não como ID de recurso: o Android Auto guarda ícones em cache pelo ID,
+    // e quando os IDs mudam entre versões do APK ele mostrava o desenho antigo (o "+" no lugar da seta).
+    private fun icone(res: Int): CarIcon {
+        val d = androidx.core.content.ContextCompat.getDrawable(carContext, res)!!
+        val px = 96
+        val bmp = android.graphics.Bitmap.createBitmap(px, px, android.graphics.Bitmap.Config.ARGB_8888)
+        d.setBounds(0, 0, px, px)
+        d.draw(android.graphics.Canvas(bmp))
+        return CarIcon.Builder(IconCompat.createWithBitmap(bmp)).setTint(CarColor.DEFAULT).build()
+    }
 
     override fun onGetTemplate(): Template {
         val hora = Repo.horaDoFeed(dados)

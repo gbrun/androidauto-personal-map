@@ -24,7 +24,7 @@ import java.time.format.DateTimeFormatter
 import java.util.concurrent.Executors
 
 /** Lista + mapa das operações da noite em andamento; atualiza a cada 5 min enquanto visível. */
-class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
+class OperacoesScreen(carContext: CarContext, private val raiz: Boolean = false) : Screen(carContext) {
 
     private val io = Executors.newSingleThreadExecutor()
     private val main = Handler(Looper.getMainLooper())
@@ -78,7 +78,7 @@ class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
 
     override fun onGetTemplate(): Template {
         val b = PlaceListMapTemplate.Builder()
-            .setHeaderAction(Action.APP_ICON)
+            .setHeaderAction(if (raiz) Action.APP_ICON else Action.BACK)
             .setActionStrip(
                 ActionStrip.Builder()
                     .addAction(Action.Builder().setTitle("Atualizar").setOnClickListener { atualizar() }.build())

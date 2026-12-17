@@ -17,6 +17,6 @@ class LeiSecaCarService : CarAppService() {
         }
 
     override fun onCreateSession(): Session = object : Session() {
-        override fun onCreateScreen(intent: Intent): Screen = OperacoesScreen(carContext)
+        override fun onCreateScreen(intent: Intent): Screen = MapaScreen(carContext)
     }
 }

@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-17T17:34:58.434Z",
+ "geradoEm": "2026-12-17T22:05:59.255Z",
  "dias": [
   {
    "data": "2026-12-16",
@@ -60,6 +60,61 @@
      "via": "Estrada dos Bandeirantes",
      "lon": -43.41482,
      "lat": -22.974791,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Campos dos Afonsos",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Xavier Curado esquina da Rua General Savaget ao lado da Base Aérea dos Afonsos, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Xavier Curado",
+     "lon": null,
+     "lat": null,
+     "precisao": null
+    },
+    {
+     "n": 7,
+     "bairro": "",
+     "cidade": "Duque de Caxias",
+     "texto": "Av. Dr. Plínio Casado ao lado do Teatro Raul Cortez na Praça do Pacificador, sentido Gramacho.",
+     "cancelada": false,
+     "via": "Av. Dr. Plínio Casado",
+     "lon": -43.309696,
+     "lat": -22.786687,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Praia de Mauá",
+     "cidade": "Magé",
+     "texto": "Av. Governador Roberto Silveira esquina da Estrada Nova de Mauá na Praia da Figueira, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Av. Governador Roberto Silveira",
+     "lon": -43.155894,
+     "lat": -22.706064,
+     "precisao": "bairro"
+    },
+    {
+     "n": 9,
+     "bairro": "",
+     "cidade": "São Gonçalo",
+     "texto": "Rua Dr. Nilo Peçanha em frente ao Hospital Samcordis, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Dr. Nilo Peçanha",
+     "lon": -43.042223,
+     "lat": -22.821926,
+     "precisao": "via"
+    },
+    {
+     "n": 10,
+     "bairro": "Bangu",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Brasil em frente à Churrascaria Laço de Ouro e ao Motel Palazzo, sentido Centro",
+     "cancelada": false,
+     "via": "Av. Brasil",
+     "lon": -43.49972,
+     "lat": -22.857813,
      "precisao": "via"
     }
    ]

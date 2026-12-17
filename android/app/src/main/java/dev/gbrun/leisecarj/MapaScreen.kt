@@ -11,8 +11,8 @@ import androidx.car.app.model.Action
 import androidx.car.app.model.ActionStrip
 import androidx.car.app.model.CarColor
 import androidx.car.app.model.CarIcon
-import androidx.car.app.model.Pane
-import androidx.car.app.model.PaneTemplate
+import androidx.car.app.model.ItemList
+import androidx.car.app.model.ListTemplate
 import androidx.car.app.model.Row
 import androidx.car.app.model.Template
 import androidx.car.app.navigation.model.MapController
@@ -70,11 +70,12 @@ class MapaScreen(carContext: CarContext) : Screen(carContext) {
     }
 
     private fun pedirLocalizacao() {
-        val perm = Manifest.permission.ACCESS_FINE_LOCATION
-        if (carContext.checkSelfPermission(perm) == PackageManager.PERMISSION_GRANTED) {
+        // No Android 12+ é obrigatório pedir FINE e COARSE juntas; só FINE é ignorado pelo sistema.
+        val perms = listOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION)
+        if (perms.any { carContext.checkSelfPermission(it) == PackageManager.PERMISSION_GRANTED }) {
             mapa.iniciarLocalizacao()
         } else {
-            carContext.requestPermissions(listOf(perm)) { concedidas, _ ->
+            carContext.requestPermissions(perms) { concedidas, _ ->
                 if (concedidas.isNotEmpty()) mapa.iniciarLocalizacao()
             }
         }
@@ -103,49 +104,47 @@ class MapaScreen(carContext: CarContext) : Screen(carContext) {
         CarIcon.Builder(IconCompat.createWithResource(carContext, res)).setTint(CarColor.DEFAULT).build()
 
     override fun onGetTemplate(): Template {
-        val pane = Pane.Builder()
-        if (carregando && dados == null) {
-            pane.setLoading(true)
-        } else {
-            val hora = atualizadoEm?.format(DateTimeFormatter.ofPattern("HH:mm"))
-            val resumo = when {
-                ops.isEmpty() -> "Nenhuma operação agora"
-                ops.size == 1 -> "1 operação agora"
-                else -> "${ops.size} operações agora"
-            }
-            val detalhe = when {
-                falhou && hora != null -> "Sem rede · última atualização $hora"
-                falhou -> "Sem rede"
-                hora != null -> "Atualizado $hora · toque num ponto"
-                else -> "Toque num ponto para ver detalhes"
-            }
-            pane.addRow(Row.Builder().setTitle(resumo).addText(detalhe).build())
-            pane.addAction(
-                Action.Builder().setTitle("Lista")
-                    .setOnClickListener { screenManager.push(OperacoesScreen(carContext)) }.build()
-            )
-            pane.addAction(Action.Builder().setTitle("Atualizar").setOnClickListener { atualizar() }.build())
+        val hora = atualizadoEm?.format(DateTimeFormatter.ofPattern("HH:mm"))
+        val resumo = when {
+            carregando && dados == null -> "Carregando…"
+            ops.isEmpty() -> "Nenhuma operação agora"
+            ops.size == 1 -> "1 operação"
+            else -> "${ops.size} operações"
+        } + when {
+            falhou && hora != null -> " · sem rede ($hora)"
+            falhou -> " · sem rede"
+            hora != null -> " · $hora"
+            else -> ""
         }
+
+        // Cartão mínimo: uma linha só (o Android Auto exige algum conteúdo sobre o mapa).
+        val lista = ItemList.Builder().addItem(
+            Row.Builder().setTitle(resumo)
+                .setOnClickListener { screenManager.push(OperacoesScreen(carContext)) }
+                .build()
+        ).build()
 
         val controles = MapController.Builder()
             .setMapActionStrip(
                 ActionStrip.Builder()
                     .addAction(Action.Builder().setIcon(icone(R.drawable.ic_zoom_in)).setOnClickListener { mapa.zoomMais() }.build())
                     .addAction(Action.Builder().setIcon(icone(R.drawable.ic_zoom_out)).setOnClickListener { mapa.zoomMenos() }.build())
-                    .addAction(Action.Builder().setIcon(icone(R.drawable.ic_my_location)).setOnClickListener { mapa.irParaMim() }.build())
+                    .addAction(Action.Builder().setIcon(icone(R.drawable.ic_my_location)).setOnClickListener { pedirLocalizacao(); mapa.irParaMim() }.build())
                     .addAction(Action.PAN)
                     .build()
             )
             .build()
 
+        // Lista e Atualizar viram ícones pequenos no canto superior.
+        val topo = ActionStrip.Builder()
+            .addAction(Action.Builder().setIcon(icone(R.drawable.ic_list)).setOnClickListener { screenManager.push(OperacoesScreen(carContext)) }.build())
+            .addAction(Action.Builder().setIcon(icone(R.drawable.ic_refresh)).setOnClickListener { atualizar() }.build())
+            .build()
+
         return MapWithContentTemplate.Builder()
             .setMapController(controles)
-            .setContentTemplate(
-                PaneTemplate.Builder(pane.build())
-                    .setTitle("Lei Seca RJ")
-                    .setHeaderAction(Action.APP_ICON)
-                    .build()
-            )
+            .setActionStrip(topo)
+            .setContentTemplate(ListTemplate.Builder().setSingleList(lista).build())
             .build()
     }
 

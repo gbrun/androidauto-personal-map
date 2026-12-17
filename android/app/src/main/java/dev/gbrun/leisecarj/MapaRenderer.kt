@@ -93,13 +93,19 @@ class MapaRenderer(
         try {
             val m = ctx.getSystemService(LocationManager::class.java) ?: return
             lm = m
-            for (p in listOf(LocationManager.GPS_PROVIDER, LocationManager.NETWORK_PROVIDER)) {
-                if (m.isProviderEnabled(p)) {
-                    m.requestLocationUpdates(p, 4000L, 5f, ouvinte, Looper.getMainLooper())
+            val provs = buildList {
+                if (android.os.Build.VERSION.SDK_INT >= 31) add(LocationManager.FUSED_PROVIDER)
+                add(LocationManager.GPS_PROVIDER); add(LocationManager.NETWORK_PROVIDER)
+            }
+            for (p in provs) {
+                try {
+                    if (!m.allProviders.contains(p)) continue
+                    m.requestLocationUpdates(p, 3000L, 5f, ouvinte, Looper.getMainLooper())
+                    ouvindo = true
                     m.getLastKnownLocation(p)?.let { if (usuario == null) ouvinte.onLocationChanged(it) }
+                } catch (e: IllegalArgumentException) {
                 }
             }
-            ouvindo = true
         } catch (e: SecurityException) {
             // sem permissão: o mapa continua funcionando, só sem a bolinha azul
         } catch (e: Exception) {

@@ -2,10 +2,9 @@ name: Atualizar operações
 
 on:
   schedule:
-    # Janela 18:00–04:00 (horário de Brasília, UTC-3) = 21:00–07:00 UTC, a cada 10 minutos.
-    # O GitHub atrasa agendamentos em horários de pico; trate o intervalo como "em geral".
-    - cron: '3-59/10 21-23,0-6 * * *'
-    - cron: '3 7 * * *'
+    # Reserva: o gatilho principal é o cron do Mac mini (a cada 10 min, 18:00-04:00 BRT).
+    # O agendamento do GitHub é pouco confiável; aqui fica só um disparo por hora na mesma janela.
+    - cron: '17 21-23,0-7 * * *'
   workflow_dispatch:      # botão "Run workflow" (publica mesmo sem mudança, salvo forcar=false)
     inputs:
       forcar:

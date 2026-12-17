@@ -6,7 +6,12 @@ on:
     # O GitHub atrasa agendamentos em horários de pico; trate o intervalo como "em geral".
     - cron: '3-59/10 21-23,0-6 * * *'
     - cron: '3 7 * * *'
-  workflow_dispatch: {}   # botão "Run workflow" (sempre publica, mesmo sem mudança)
+  workflow_dispatch:      # botão "Run workflow" (publica mesmo sem mudança, salvo forcar=false)
+    inputs:
+      forcar:
+        description: 'Publicar mesmo sem mudança nos dados'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -52,7 +57,7 @@ jobs:
         id: decisao
         run: |
           CH="${{ steps.simples.outputs.changed }}${{ steps.navegador.outputs.changed }}"
-          if [ "$CH" = "true" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "$CH" = "true" ] || [ "${{ github.event_name }}" = "workflow_dispatch" -a "${{ inputs.forcar }}" != "false" ]; then
             echo "publicar=true" >> "$GITHUB_OUTPUT"
           else
             echo "publicar=false" >> "$GITHUB_OUTPUT"

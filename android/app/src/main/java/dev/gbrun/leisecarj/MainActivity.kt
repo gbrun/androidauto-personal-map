@@ -29,6 +29,16 @@ class MainActivity : Activity() {
                 }
             }
         }
+        // Com targetSdk 35+ a tela vai de ponta a ponta e o conteúdo passa por baixo da barra de status:
+        // reservamos o espaço das barras do sistema (e do teclado) em volta da página.
+        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(web) { v, insets ->
+            val b = insets.getInsets(
+                androidx.core.view.WindowInsetsCompat.Type.systemBars() or
+                    androidx.core.view.WindowInsetsCompat.Type.displayCutout()
+            )
+            v.setPadding(b.left, b.top, b.right, b.bottom)
+            androidx.core.view.WindowInsetsCompat.CONSUMED
+        }
         setContentView(web)
         if (savedInstanceState != null) web.restoreState(savedInstanceState) else web.loadUrl(raiz)
     }

@@ -39,6 +39,16 @@ class MainActivity : Activity() {
             v.setPadding(b.left, b.top, b.right, b.bottom)
             androidx.core.view.WindowInsetsCompat.CONSUMED
         }
+        // Mesma cor de fundo da página (claro/escuro) nas faixas das barras do sistema.
+        val noite = (resources.configuration.uiMode and android.content.res.Configuration.UI_MODE_NIGHT_MASK) ==
+            android.content.res.Configuration.UI_MODE_NIGHT_YES
+        val fundo = if (noite) 0xFF12151A.toInt() else 0xFFF6F7F9.toInt()
+        window.decorView.setBackgroundColor(fundo)
+        web.setBackgroundColor(fundo)
+        androidx.core.view.WindowCompat.getInsetsController(window, window.decorView).apply {
+            isAppearanceLightStatusBars = !noite
+            isAppearanceLightNavigationBars = !noite
+        }
         setContentView(web)
         if (savedInstanceState != null) web.restoreState(savedInstanceState) else web.loadUrl(raiz)
     }

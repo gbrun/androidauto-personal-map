@@ -38,8 +38,10 @@ class MainActivity : Activity() {
         }
         val topo = dimen("status_bar_height")
         val base = dimen("navigation_bar_height")
-        web.setPadding(0, topo, 0, base)
-        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(web) { v, insets ->
+        val caixa = android.widget.FrameLayout(this)
+        caixa.addView(web, android.widget.FrameLayout.LayoutParams(-1, -1))
+        caixa.setPadding(0, topo, 0, base)
+        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(caixa) { v, insets ->
             val b = insets.getInsets(
                 androidx.core.view.WindowInsetsCompat.Type.systemBars() or
                     androidx.core.view.WindowInsetsCompat.Type.displayCutout()
@@ -52,12 +54,13 @@ class MainActivity : Activity() {
             android.content.res.Configuration.UI_MODE_NIGHT_YES
         val fundo = if (noite) 0xFF12151A.toInt() else 0xFFF6F7F9.toInt()
         window.decorView.setBackgroundColor(fundo)
+        caixa.setBackgroundColor(fundo)
         web.setBackgroundColor(fundo)
         androidx.core.view.WindowCompat.getInsetsController(window, window.decorView).apply {
             isAppearanceLightStatusBars = !noite
             isAppearanceLightNavigationBars = !noite
         }
-        setContentView(web)
+        setContentView(caixa)
         if (savedInstanceState != null) web.restoreState(savedInstanceState) else web.loadUrl(raiz)
     }
 

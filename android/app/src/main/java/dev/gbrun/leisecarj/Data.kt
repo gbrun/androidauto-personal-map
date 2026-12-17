@@ -96,6 +96,9 @@ object Repo {
     fun ativas(d: Dados, agora: ZonedDateTime = ZonedDateTime.now(SP)): List<Op> {
         val hoje = agora.toLocalDate()
         val alvo = if (agora.hour < 6) listOf(hoje.minusDays(1).toString(), hoje.toString()) else listOf(hoje.toString())
-        return alvo.flatMap { d.dias[it].orEmpty() }
+        val ativos = alvo.filter { d.dias.containsKey(it) }
+        // igual ao site: sem entrada para hoje/ontem nos dados, mostra o dia mais recente do feed
+        if (ativos.isEmpty()) return d.dias.values.firstOrNull().orEmpty()
+        return ativos.flatMap { d.dias[it].orEmpty() }
     }
 }

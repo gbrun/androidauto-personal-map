@@ -105,7 +105,7 @@ class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
         if (ops.isEmpty()) {
             lista.setNoItemsMessage(if (d == null) "Sem dados. Verifique a conexão." else "Nenhuma operação divulgada para agora.")
         } else {
-            ops.take(limite).forEachIndexed { i, o ->
+            ops.take(maxOf(limite - 1, 1)).forEachIndexed { i, o ->
                 lista.addItem(
                     Row.Builder()
                         .setTitle("${i + 1} · ${o.titulo}" + if (o.aproximada) " (aprox.)" else "")
@@ -114,6 +114,10 @@ class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
                         .build()
                 )
             }
+        }
+        // O Car App Library não permite escolher tamanho de fonte; uma linha de texto secundário é o mais discreto.
+        if (ops.isNotEmpty()) {
+            lista.addItem(Row.Builder().setTitle("Atualizado entre 18:00 e 04:00").build())
         }
         return b.setSingleList(lista.build()).build()
     }

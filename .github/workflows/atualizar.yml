@@ -71,6 +71,7 @@ jobs:
           git add data
           if ! git diff --cached --quiet; then
             git commit -m "dados: atualização automática"
+            git pull --rebase -q origin main
             git push
           fi
 

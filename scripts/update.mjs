@@ -57,9 +57,10 @@ salvarCache();
 let antes = null;
 try { antes = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch {}
 const mudou = JSON.stringify(antes?.dias) !== JSON.stringify(dias);
-if (mudou) {
-  fs.writeFileSync(OUT, JSON.stringify({ versao: 1, fonte: 'https://www.leisecarj.rio.br/resumobols-1', geradoEm: new Date().toISOString(), dias }, null, 1));
-}
+// geradoEm = quando os dados mudaram pela última vez; verificadoEm = esta verificação (gravado sempre).
+const agora = new Date().toISOString();
+const geradoEm = mudou || !antes?.geradoEm ? agora : antes.geradoEm;
+fs.writeFileSync(OUT, JSON.stringify({ versao: 1, fonte: 'https://www.leisecarj.rio.br/resumobols-1', geradoEm, verificadoEm: agora, dias }, null, 1));
 const total = dias.reduce((s, d) => s + d.operacoes.length, 0);
 const semCoord = dias.flatMap((d) => d.operacoes).filter((o) => o.lat == null).length;
 console.log(`${dias.length} dias, ${total} pontos, ${semCoord} sem coordenada. ${mudou ? 'ATUALIZADO' : 'sem mudanças'}`);

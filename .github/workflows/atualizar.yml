@@ -6,6 +6,9 @@ on:
     # O agendamento do GitHub é pouco confiável; aqui fica só um disparo por hora na mesma janela.
     - cron: '17 21-23,0-7 * * *'
   workflow_dispatch: {}   # botão "Run workflow"
+  push:                   # mudança no site: publica no Pages
+    branches: [main]
+    paths: ['site/**']
 
 permissions:
   contents: write
@@ -50,23 +53,28 @@ jobs:
       - name: Decidir se publica
         id: decisao
         run: |
-          # Publica a cada verificação bem-sucedida (o site mostra "verificado às"), não só quando os dados mudam.
-          if [ "${{ steps.simples.outcome }}" = "success" ] || [ "${{ steps.navegador.outcome }}" = "success" ]; then
+          # O site lê o JSON direto do repositório; o Pages só precisa ser publicado quando os dados
+          # mudam (o app Android lê a cópia do Pages) ou quando o próprio site muda.
+          CH="${{ steps.simples.outputs.changed }}${{ steps.navegador.outputs.changed }}"
+          if [ "$CH" = "true" ] || [ "${{ github.event_name }}" = "push" ]; then
             echo "publicar=true" >> "$GITHUB_OUTPUT"
           else
             echo "publicar=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Gravar dados no repositório
-        if: steps.decisao.outputs.publicar == 'true'
+        # Grava a cada verificação bem-sucedida: o JSON sempre traz "verificadoEm" novo.
+        if: steps.simples.outcome == 'success' || steps.navegador.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          CH="${{ steps.simples.outputs.changed }}${{ steps.navegador.outputs.changed }}"
+          if [ "$CH" = "true" ]; then MSG="dados: atualização automática"; else MSG="dados: verificação (sem mudanças)"; fi
           git add data
           if ! git diff --cached --quiet; then
-            git commit -m "dados: atualização automática"
+            git commit -q -m "$MSG"
             git pull --rebase -q origin main
-            git push
+            git push -q
           fi
 
       - name: Montar site
@@ -74,8 +82,7 @@ jobs:
         run: |
           mkdir _site
           cp site/* _site/
-          # "verificadoEm" só existe na cópia publicada (não vai para o git, senão seria um commit a cada 10 min).
-          node -e "const f='data/operacoes.json',j=JSON.parse(require('fs').readFileSync(f));j.verificadoEm=new Date().toISOString();require('fs').writeFileSync('_site/operacoes.json',JSON.stringify(j,null,1))"
+          cp data/operacoes.json _site/operacoes.json
 
       - uses: actions/configure-pages@v5
         if: steps.decisao.outputs.publicar == 'true'

@@ -7,8 +7,10 @@ O app Android Auto consome o mesmo JSON.
 
 - `.github/workflows/atualizar.yml` roda a cada 10 min entre 18h e 4h (horário de Brasília) e no botão "Run workflow".
 - `scripts/update.mjs` lê o post do mês atual (e do anterior), extrai os pontos de cada dia, geocodifica só os novos
-  (cache em `data/geocache.json`) e grava `data/operacoes.json` **somente se algo mudou**.
-- Se mudou, o workflow commita `data/` e publica `site/` + `operacoes.json` no Pages.
+  (cache em `data/geocache.json`) e grava `data/operacoes.json` a cada verificação: `geradoEm` só muda quando os
+  dados mudam; `verificadoEm` é sempre a hora da verificação.
+- O workflow commita `data/` a cada verificação; só publica `site/` + `operacoes.json` no Pages quando os dados mudam
+  (ou quando `site/` muda).
 - O site lê o JSON direto do repositório (`raw.githubusercontent.com/.../main/data/operacoes.json`), então o commit basta;
   o app Android ainda lê a cópia do Pages.
 - Plano B: se o HTML do site vier sem o conteúdo (montado por JS), o workflow repete a leitura com navegador headless.

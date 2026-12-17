@@ -106,9 +106,11 @@ function escolher(i) {
   const o = dados.dias[dia].operacoes[i];
   if (sel >= 0 && o.lat != null) map.setView([o.lat, o.lon], 16);
 }
+const DADOS = 'https://raw.githubusercontent.com/gbrun/androidauto-personal-map/main/data/operacoes.json';
 async function carregar() {
   try {
-    const r = await fetch('operacoes.json?t=' + Date.now(), {cache: 'no-store'});
+    // Lê direto do repositório: o commit de dados basta, sem depender do deploy do Pages (cache do raw ~5 min).
+    const r = await fetch(DADOS + '?t=' + Date.now(), {cache: 'no-store'});
     if (!r.ok) throw new Error(r.status);
     const novo = await r.json();
     // Se o feed ainda não tem o dia de hoje, cria um dia vazio: das 6h em diante o dia anterior vai para o histórico.

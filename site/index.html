@@ -48,7 +48,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const map = L.map('map').setView([-22.93, -43.25], 11);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '© OpenStreetMap'}).addTo(map);
 const camada = L.layerGroup().addTo(map);
-let dados = null, dia = 0, sel = -1;
+let dados = null, dia = 0, sel = -1, ultimoHoje = null;
 
 const hojeSP = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Sao_Paulo'}).format(new Date());
 const dm = iso => iso.slice(8) + '/' + iso.slice(5, 7);
@@ -62,7 +62,7 @@ function diasAtivos() {
   const ontem = new Date(Date.parse(h + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10);
   const alvo = hora < 6 ? [ontem, h] : [h];
   const idx = dados.dias.map((d, i) => alvo.includes(d.data) ? i : -1).filter(i => i >= 0);
-  return idx.length ? idx : [0];
+  return idx;
 }
 function gmaps(o) {
   const q = o.lat != null ? `${o.lat},${o.lon}` : `${o.via}, ${o.bairro || ''} ${o.cidade}`;
@@ -111,12 +111,16 @@ async function carregar() {
     const r = await fetch('operacoes.json?t=' + Date.now(), {cache: 'no-store'});
     if (!r.ok) throw new Error(r.status);
     const novo = await r.json();
-    const primeira = !dados, mudou = primeira || dados.geradoEm !== novo.geradoEm;
+    // Se o feed ainda não tem o dia de hoje, cria um dia vazio: das 6h em diante o dia anterior vai para o histórico.
+    const h = hojeSP();
+    if (!novo.dias.some(d => d.data === h)) novo.dias.unshift({data: h, rotulo: 'hoje', operacoes: []});
+    const primeira = !dados, mudou = primeira || dados.geradoEm !== novo.geradoEm || ultimoHoje !== h;
+    const virou = ultimoHoje !== h; ultimoHoje = h;
     dados = novo;
     const g = new Date(novo.geradoEm);
     const fmt = (o) => new Intl.DateTimeFormat('pt-BR', Object.assign({timeZone: 'America/Sao_Paulo'}, o)).format(g);
     $('sub').textContent = `Feed atualizado em ${fmt({day: '2-digit', month: '2-digit'})} às ${fmt({hour: '2-digit', minute: '2-digit', hour12: false})} · robô roda das 18:00 às 04:00`;
-    if (mudou) { if (primeira) { const a = diasAtivos(); dia = a[a.length - 1]; } dia = Math.min(dia, dados.dias.length - 1); desenhar(); }
+    if (mudou) { if (primeira || virou) { const a = diasAtivos(); dia = a[a.length - 1]; } dia = Math.min(dia, dados.dias.length - 1); desenhar(); }
   } catch (e) { $('sub').textContent = 'Não foi possível carregar os dados.'; }
 }
 carregar(); setInterval(carregar, 5 * 60 * 1000);

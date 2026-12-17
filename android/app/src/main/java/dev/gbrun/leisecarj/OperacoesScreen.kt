@@ -103,9 +103,9 @@ class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
         val ops = if (d == null) emptyList() else Repo.ativas(d)
         val lista = ItemList.Builder()
         if (ops.isEmpty()) {
-            lista.setNoItemsMessage(if (d == null) "Sem dados. Verifique a conexão." else "Nenhuma operação divulgada para agora.")
+            lista.addItem(Row.Builder().setTitle(if (d == null) "Sem dados. Verifique a conexão." else "Nenhuma operação divulgada ainda").build())
         } else {
-            ops.take(maxOf(limite - 1, 1)).forEachIndexed { i, o ->
+            ops.take(maxOf(limite - 2, 1)).forEachIndexed { i, o ->
                 lista.addItem(
                     Row.Builder()
                         .setTitle("${i + 1} · ${o.titulo}" + if (o.aproximada) " (aprox.)" else "")
@@ -116,8 +116,14 @@ class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
             }
         }
         // O Car App Library não permite escolher tamanho de fonte; uma linha de texto secundário é o mais discreto.
-        if (ops.isNotEmpty()) {
-            lista.addItem(Row.Builder().setTitle("Atualizado entre 18:00 e 04:00").build())
+        lista.addItem(Row.Builder().setTitle("Atualizado entre 18:00 e 04:00").build())
+        if (d != null) {
+            lista.addItem(
+                Row.Builder().setTitle("Histórico (dias anteriores)")
+                    .setBrowsable(true)
+                    .setOnClickListener { screenManager.push(HistoricoScreen(carContext, d)) }
+                    .build()
+            )
         }
         return b.setSingleList(lista.build()).build()
     }

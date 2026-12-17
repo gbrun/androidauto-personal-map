@@ -93,12 +93,18 @@ object Repo {
      * Mesma regra do site: a "noite em andamento" vai das 18h às 6h.
      * Antes das 6h, as operações de ontem continuam valendo (mais as de hoje, se houver).
      */
-    fun ativas(d: Dados, agora: ZonedDateTime = ZonedDateTime.now(SP)): List<Op> {
+    fun chavesAtivas(agora: ZonedDateTime = ZonedDateTime.now(SP)): List<String> {
         val hoje = agora.toLocalDate()
-        val alvo = if (agora.hour < 6) listOf(hoje.minusDays(1).toString(), hoje.toString()) else listOf(hoje.toString())
-        val ativos = alvo.filter { d.dias.containsKey(it) }
-        // igual ao site: sem entrada para hoje/ontem nos dados, mostra o dia mais recente do feed
-        if (ativos.isEmpty()) return d.dias.values.firstOrNull().orEmpty()
-        return ativos.flatMap { d.dias[it].orEmpty() }
+        return if (agora.hour < 6) listOf(hoje.minusDays(1).toString(), hoje.toString()) else listOf(hoje.toString())
+    }
+
+    /** A partir das 6h só vale o dia de hoje (vazio se ainda não houver); os demais dias vão para o histórico. */
+    fun ativas(d: Dados, agora: ZonedDateTime = ZonedDateTime.now(SP)): List<Op> =
+        chavesAtivas(agora).flatMap { d.dias[it].orEmpty() }
+
+    /** Dias fora da noite em andamento, do mais recente para o mais antigo. */
+    fun historico(d: Dados, agora: ZonedDateTime = ZonedDateTime.now(SP)): List<Pair<String, List<Op>>> {
+        val ativos = chavesAtivas(agora)
+        return d.dias.entries.filter { it.key !in ativos }.map { it.key to it.value }
     }
 }

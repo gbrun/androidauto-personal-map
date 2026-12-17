@@ -1,6 +1,6 @@
-# Operações Lei Seca RJ (#ResumoBOLS)
+# Operações Lei Seca RJ
 
-Lê o #ResumoBOLS do leisecarj.rio.br, geocodifica os pontos e publica um JSON + uma página com mapa no GitHub Pages.
+Lê o leisecarj.rio.br, geocodifica os pontos e publica um JSON + uma página com mapa no GitHub Pages.
 O app Android Auto consome o mesmo JSON.
 
 ## Como funciona

@@ -400,5 +400,41 @@
   "lon": -43.3665411,
   "nome": "Rua São João Batista, Centro, São João de Meriti, Rio de Janeiro, Região Sudeste, 21520-310, Brasil",
   "t": 1797467365325
+ },
+ "o|Rua Xavier Curado, Campos dos Afonsos, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797470005676
+ },
+ "o|Campos dos Afonsos, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797470006570
+ },
+ "o|Av. Dr. Plínio Casado, Duque de Caxias, RJ, Brasil": {
+  "lat": -22.7866875,
+  "lon": -43.3096962,
+  "nome": "Avenida Doutor Plínio Casado, Vila Meriti, Centro, Duque de Caxias, Rio de Janeiro, Região Sudeste, 25070-350, Brasil",
+  "t": 1797470007614
+ },
+ "o|Av. Governador Roberto Silveira, Praia de Mauá, Magé, RJ, Brasil": {
+  "miss": true,
+  "t": 1797470009026
+ },
+ "o|Praia de Mauá, Magé, RJ, Brasil": {
+  "lat": -22.7060644,
+  "lon": -43.1558938,
+  "nome": "Posto 24h - Praia de Mauá, 272, Avenida Governador Roberto Silveira, Guia de Pacobaíba, Magé, Rio de Janeiro, Região Sudeste, 20397-110, Brasil",
+  "t": 1797470009789
+ },
+ "o|Rua Dr. Nilo Peçanha, São Gonçalo, RJ, Brasil": {
+  "lat": -22.8219256,
+  "lon": -43.0422235,
+  "nome": "Rua Doutor Nilo Peçanha, Zé Garoto, Centro, São Gonçalo, Rio de Janeiro, Região Sudeste, 24445-300, Brasil",
+  "t": 1797470010960
+ },
+ "o|Av. Brasil, Bangu, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8578133,
+  "lon": -43.4997204,
+  "nome": "Avenida Brasil, Bangu, Rio de Janeiro, Região Sudeste, 23095-700, Brasil",
+  "t": 1797470012067
  }
 }

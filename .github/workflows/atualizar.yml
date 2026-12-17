@@ -4,7 +4,8 @@ on:
   schedule:
     # Janela 18:00–04:00 (horário de Brasília, UTC-3) = 21:00–07:00 UTC, a cada 10 minutos.
     # O GitHub atrasa agendamentos em horários de pico; trate o intervalo como "em geral".
-    - cron: '3-59/10 18-23,0-4 * * *'
+    - cron: '3-59/10 21-23,0-6 * * *'
+    - cron: '3 7 * * *'
   workflow_dispatch: {}   # botão "Run workflow" (sempre publica, mesmo sem mudança)
 
 permissions:

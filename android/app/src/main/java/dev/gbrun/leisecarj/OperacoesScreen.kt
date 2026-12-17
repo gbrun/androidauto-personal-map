@@ -108,6 +108,7 @@ class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
                 val row = Row.Builder()
                     .setTitle("${i + 1} · ${o.titulo}" + if (o.aproximada) " (aprox.)" else "")
                     .addText(o.texto.ifBlank { o.via })
+                    .setBrowsable(true) // exigido pelo PlaceListMapTemplate quando a linha não tem distância
                     .setOnClickListener { screenManager.push(DetalheScreen(carContext, o, i + 1)) }
                 if (o.lat != null && o.lon != null) {
                     val place = Place.Builder(CarLocation.create(o.lat, o.lon))

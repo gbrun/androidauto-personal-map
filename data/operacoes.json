@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-17T01:13:32.068Z",
+ "geradoEm": "2026-12-17T08:44:38.208Z",
  "dias": [
   {
    "data": "2026-12-16",
@@ -651,111 +651,6 @@
      "via": "Av Alfredo Balthazar da Silveira",
      "lon": -43.439942,
      "lat": -23.008819,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-10",
-   "rotulo": "Quinta-feira",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Bonsucesso",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Bruxelas em frente a Auto Escola Trindade, sentido Ramos.",
-     "cancelada": false,
-     "via": "Av Bruxelas",
-     "lon": -43.252368,
-     "lat": -22.866256,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "Lagoa",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Epitácio Pessoa antes do Posto BR em frente ao Parque da Catacumba, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Epitácio Pessoa",
-     "lon": -43.199375,
-     "lat": -22.978197,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Engenho de Dentro",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Arquias Cordeiro após o Engenhão esquina com a Rua Elisa de Albuquerque, sentido Méier.",
-     "cancelada": false,
-     "via": "Rua Arquias Cordeiro",
-     "lon": -43.291229,
-     "lat": -22.895558,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "Padre Miguel",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Santa Cruz esquina da Rua Limites atrás do Supermarket, nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Santa Cruz",
-     "lon": -43.455992,
-     "lat": -22.876031,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Armando Lombardi em frente ao IBMEC e o BRT Jardim Oceânico, nas duas pistas sentido Recreio.",
-     "cancelada": false,
-     "via": "Av Armando Lombardi",
-     "lon": -43.314263,
-     "lat": -23.006923,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "Saúde",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Sacadura Cabral esquina da Rua Camerino em frente ao Hospital dos Servidores do Estado, parando nas duas vias.",
-     "cancelada": false,
-     "via": "Rua Sacadura Cabral",
-     "lon": -43.183228,
-     "lat": -22.89753,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Ilha do Governador",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Cambaúba esquina com a Rua Luis Belart na altura do Procor, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua Cambaúba",
-     "lon": -43.219908,
-     "lat": -22.804841,
-     "precisao": "bairro"
-    },
-    {
-     "n": 8,
-     "bairro": "Flamengo",
-     "cidade": "Rio de Janeiro",
-     "texto": "Praia do Flamengo em frente ao Bar do Zeca Pagodinho, sentido Botafogo.",
-     "cancelada": false,
-     "via": "Praia do Flamengo",
-     "lon": -43.170738,
-     "lat": -22.928048,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "",
-     "cidade": "Nova Iguaçu",
-     "texto": "Rua Lampadosa após a Universidade Estácio em frente a Dinamicar, sentido Rua Marques Rollo.",
-     "cancelada": false,
-     "via": "Rua Lampadosa",
-     "lon": -43.426556,
-     "lat": -22.761786,
      "precisao": "via"
     }
    ]

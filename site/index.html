@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operações Lei Seca RJ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--line:#e2e5ea;--txt:#171a1f;--mut:#667085;--acc:#d4351c}
+@media(prefers-color-scheme:dark){:root{--bg:#12151a;--card:#1b1f26;--line:#2a303a;--txt:#e8eaee;--mut:#98a1b0;--acc:#ff6a4d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 system-ui,sans-serif}
+header{padding:12px 16px 6px}
+h1{font-size:17px;margin:0}
+.sub{color:var(--mut);font-size:12.5px}
+.tabs{display:flex;gap:8px;padding:6px 16px 10px;overflow-x:auto}
+.tabs button{flex:0 0 auto;min-width:92px;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;cursor:pointer}
+.tabs button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc);font-weight:600}
+.tabs small{display:block;color:var(--mut);font-weight:400;font-size:11.5px}
+#map{height:46vh;min-height:280px;margin:0 16px;border:1px solid var(--line);border-radius:12px}
+.pin{width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;font:700 12px/22px system-ui;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px #0006}
+.pin.apx{background:#fff;color:var(--acc);border:2px dashed var(--acc)}
+.pin.on{outline:3px solid var(--txt)}
+.h{padding:12px 16px 0;font-weight:650}
+.list{padding:8px 16px 28px;display:grid;gap:8px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:28px 1fr;gap:10px;cursor:pointer}
+.item.on{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.item.canc{opacity:.55}.item.canc .t{text-decoration:line-through}
+.n{width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;font-size:12px;display:grid;place-items:center}
+.b{font-weight:650}.tag{font-size:11.5px;color:var(--mut);font-weight:400;margin-left:6px}
+.m{margin-top:6px;font-size:13px}.m a{color:var(--acc);text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+<header><h1>Operações Lei Seca RJ</h1><div class="sub" id="sub">Carregando…</div></header>
+<div class="tabs" id="tabs"></div>
+<div id="map"></div>
+<div class="h" id="count"></div>
+<div class="list" id="list"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const map = L.map('map').setView([-22.93, -43.25], 11);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '© OpenStreetMap'}).addTo(map);
+const camada = L.layerGroup().addTo(map);
+let dados = null, dia = 0, sel = -1;
+
+const hojeSP = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Sao_Paulo'}).format(new Date());
+const dm = iso => iso.slice(8) + '/' + iso.slice(5, 7);
+function rotulo(d) {
+  const h = hojeSP(), ontem = new Date(Date.parse(h + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10);
+  return d.data === h ? 'Hoje' : d.data === ontem ? 'Ontem' : d.rotulo.split('-')[0];
+}
+function gmaps(o) {
+  const q = o.lat != null ? `${o.lat},${o.lon}` : `${o.via}, ${o.bairro || ''} ${o.cidade}`;
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+}
+function desenhar() {
+  const d = dados.dias[dia], ops = d.operacoes;
+  $('tabs').innerHTML = dados.dias.map((x, i) =>
+    `<button aria-pressed="${i === dia}" data-i="${i}">${esc(rotulo(x))}<small>${dm(x.data)} · ${x.operacoes.length}</small></button>`).join('');
+  [...$('tabs').children].forEach(b => b.onclick = () => { dia = +b.dataset.i; sel = -1; desenhar(); });
+  camada.clearLayers();
+  const pts = [];
+  ops.forEach((o, i) => {
+    if (o.lat == null || o.cancelada) return;
+    const ic = L.divIcon({className: '', iconSize: [26, 26], iconAnchor: [13, 13],
+      html: `<div class="pin${o.precisao === 'bairro' ? ' apx' : ''}${i === sel ? ' on' : ''}">${o.n}</div>`});
+    L.marker([o.lat, o.lon], {icon: ic}).addTo(camada).on('click', () => escolher(i))
+      .bindPopup(`<b>${esc(o.bairro || o.cidade)}</b><br>${esc(o.texto)}`);
+    pts.push([o.lat, o.lon]);
+  });
+  if (pts.length === 1) map.setView(pts[0], 15); else if (pts.length) map.fitBounds(pts, {padding: [30, 30], maxZoom: 15});
+  $('count').textContent = ops.length ? `${ops.length} ${ops.length === 1 ? 'operação' : 'operações'} · ${dm(d.data)}` : 'Nenhuma operação divulgada neste dia';
+  $('list').innerHTML = ops.map((o, i) => `
+    <div class="item${i === sel ? ' on' : ''}${o.cancelada ? ' canc' : ''}" data-i="${i}">
+      <div class="n">${o.n}</div>
+      <div><div class="b">${esc(o.bairro || o.cidade)}${o.bairro && o.cidade !== 'Rio de Janeiro' ? `<span class="tag">${esc(o.cidade)}</span>` : ''}
+        ${o.cancelada ? '<span class="tag">CANCELADA</span>' : ''}${o.precisao === 'bairro' ? '<span class="tag">posição aproximada (bairro)</span>' : ''}${o.lat == null ? '<span class="tag">não localizado</span>' : ''}</div>
+        <div class="t">${esc(o.texto)}</div>
+        <div class="m"><a href="${gmaps(o)}" target="_blank" rel="noopener">Abrir no Google Maps</a></div></div>
+    </div>`).join('');
+  [...$('list').querySelectorAll('.item')].forEach(e => e.onclick = ev => { if (ev.target.tagName !== 'A') escolher(+e.dataset.i); });
+}
+function escolher(i) {
+  sel = sel === i ? -1 : i; desenhar();
+  const o = dados.dias[dia].operacoes[i];
+  if (sel >= 0 && o.lat != null) map.setView([o.lat, o.lon], 16);
+}
+async function carregar() {
+  try {
+    const r = await fetch('operacoes.json?t=' + Date.now(), {cache: 'no-store'});
+    if (!r.ok) throw new Error(r.status);
+    const novo = await r.json();
+    const mudou = !dados || dados.geradoEm !== novo.geradoEm;
+    dados = novo;
+    const min = Math.round((Date.now() - Date.parse(novo.geradoEm)) / 60000);
+    $('sub').textContent = `Fonte: #ResumoBOLS · dados de ${min < 60 ? min + ' min' : Math.round(min / 60) + ' h'} atrás`;
+    if (mudou) { dia = Math.min(dia, dados.dias.length - 1); desenhar(); }
+  } catch (e) { $('sub').textContent = 'Não foi possível carregar os dados.'; }
+}
+carregar(); setInterval(carregar, 5 * 60 * 1000);
+</script>
+</body>
+</html>

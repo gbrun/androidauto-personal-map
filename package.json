@@ -1,0 +1,10 @@
+{
+  "name": "leisecarj-mapa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "test": "node --test scripts/test/parse.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,92 @@
+name: Atualizar operações
+
+on:
+  schedule:
+    # Janela 18:00–04:00 (horário de Brasília, UTC-3) = 21:00–07:00 UTC, a cada 10 minutos.
+    # O GitHub atrasa agendamentos em horários de pico; trate o intervalo como "em geral".
+    - cron: '*/10 21-23,0-6 * * *'
+    - cron: '0 7 * * *'
+  workflow_dispatch: {}   # botão "Run workflow" (sempre publica, mesmo sem mudança)
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: atualizar
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Ler site e geocodificar (fetch simples)
+        id: simples
+        continue-on-error: true
+        env:
+          GOOGLE_MAPS_KEY: ${{ secrets.GOOGLE_MAPS_KEY }}
+        run: node scripts/update.mjs
+
+      - name: Plano B com navegador (se o HTML veio sem o conteúdo)
+        id: navegador
+        if: steps.simples.outcome == 'failure'
+        env:
+          USE_BROWSER: '1'
+          GOOGLE_MAPS_KEY: ${{ secrets.GOOGLE_MAPS_KEY }}
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          node scripts/update.mjs
+
+      - name: Decidir se publica
+        id: decisao
+        run: |
+          CH="${{ steps.simples.outputs.changed }}${{ steps.navegador.outputs.changed }}"
+          if [ "$CH" = "true" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "publicar=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "publicar=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Gravar dados no repositório
+        if: steps.decisao.outputs.publicar == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m "dados: atualização automática"
+            git push
+          fi
+
+      - name: Montar site
+        if: steps.decisao.outputs.publicar == 'true'
+        run: |
+          mkdir _site
+          cp site/* _site/
+          cp data/operacoes.json _site/operacoes.json
+
+      - uses: actions/configure-pages@v5
+        if: steps.decisao.outputs.publicar == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.decisao.outputs.publicar == 'true'
+        with:
+          path: _site
+      - name: Publicar no Pages
+        id: deploy
+        if: steps.decisao.outputs.publicar == 'true'
+        uses: actions/deploy-pages@v4
+
+      - name: Falhar se as duas tentativas falharam
+        if: steps.simples.outcome == 'failure' && steps.navegador.outcome != 'success'
+        run: exit 1

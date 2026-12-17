@@ -51,6 +51,7 @@ class MapaRenderer(
     private var ny = latY(-22.93)
     private var moveuMapa = false
     private var centrouNoUsuario = false
+    private var centrarQuandoChegar = false
 
     private var usuario: Location? = null
     private var lm: LocationManager? = null
@@ -76,7 +77,10 @@ class MapaRenderer(
     private val ouvinte = object : LocationListener {
         override fun onLocationChanged(l: Location) {
             usuario = l
-            if (!moveuMapa && !centrouNoUsuario) {
+            if (centrarQuandoChegar) {
+                centrarQuandoChegar = false
+                nx = lonX(l.longitude); ny = latY(l.latitude); zoom = max(zoom, 15.0)
+            } else if (!moveuMapa && !centrouNoUsuario) {
                 centrouNoUsuario = true
                 nx = lonX(l.longitude); ny = latY(l.latitude); zoom = 14.0
             }
@@ -124,9 +128,12 @@ class MapaRenderer(
         zoom = (zoom + d).coerceIn(3.0, 19.0); moveuMapa = true; redesenhar()
     }
 
-    fun irParaMim() {
-        val l = usuario ?: return
+    /** Devolve false se ainda não há posição (vai centralizar assim que ela chegar). */
+    fun irParaMim(): Boolean {
+        val l = usuario
+        if (l == null) { centrarQuandoChegar = true; return false }
         nx = lonX(l.longitude); ny = latY(l.latitude); zoom = max(zoom, 15.0); moveuMapa = true; redesenhar()
+        return true
     }
 
     private fun ajustarAosPontos() {

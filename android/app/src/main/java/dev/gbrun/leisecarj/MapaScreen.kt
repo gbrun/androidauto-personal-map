@@ -6,6 +6,7 @@ import android.os.Handler
 import android.os.Looper
 import androidx.car.app.AppManager
 import androidx.car.app.CarContext
+import androidx.car.app.CarToast
 import androidx.car.app.Screen
 import androidx.car.app.model.Action
 import androidx.car.app.model.ActionStrip
@@ -117,9 +118,9 @@ class MapaScreen(carContext: CarContext) : Screen(carContext) {
             else -> ""
         }
 
-        // Cartão mínimo: uma linha só (o Android Auto exige algum conteúdo sobre o mapa).
+        // O Android Auto exige algum conteúdo sobre o mapa: uma linha só, que é o botão da lista.
         val lista = ItemList.Builder().addItem(
-            Row.Builder().setTitle(resumo)
+            Row.Builder().setTitle("Lista · $resumo")
                 .setOnClickListener { screenManager.push(OperacoesScreen(carContext)) }
                 .build()
         ).build()
@@ -129,21 +130,17 @@ class MapaScreen(carContext: CarContext) : Screen(carContext) {
                 ActionStrip.Builder()
                     .addAction(Action.Builder().setIcon(icone(R.drawable.ic_zoom_in)).setOnClickListener { mapa.zoomMais() }.build())
                     .addAction(Action.Builder().setIcon(icone(R.drawable.ic_zoom_out)).setOnClickListener { mapa.zoomMenos() }.build())
-                    .addAction(Action.Builder().setIcon(icone(R.drawable.ic_my_location)).setOnClickListener { pedirLocalizacao(); mapa.irParaMim() }.build())
+                    .addAction(Action.Builder().setIcon(icone(R.drawable.ic_my_location)).setOnClickListener {
+                        pedirLocalizacao()
+                        if (!mapa.irParaMim()) CarToast.makeText(carContext, "Aguardando sua localização…", CarToast.LENGTH_SHORT).show()
+                    }.build())
                     .addAction(Action.PAN)
                     .build()
             )
             .build()
 
-        // Lista e Atualizar viram ícones pequenos no canto superior.
-        val topo = ActionStrip.Builder()
-            .addAction(Action.Builder().setIcon(icone(R.drawable.ic_list)).setOnClickListener { screenManager.push(OperacoesScreen(carContext)) }.build())
-            .addAction(Action.Builder().setIcon(icone(R.drawable.ic_refresh)).setOnClickListener { atualizar() }.build())
-            .build()
-
         return MapWithContentTemplate.Builder()
             .setMapController(controles)
-            .setActionStrip(topo)
             .setContentTemplate(ListTemplate.Builder().setSingleList(lista).build())
             .build()
     }

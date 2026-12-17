@@ -7,13 +7,9 @@ import androidx.car.app.Screen
 import androidx.car.app.constraints.ConstraintManager
 import androidx.car.app.model.Action
 import androidx.car.app.model.ActionStrip
-import androidx.car.app.model.CarLocation
 import androidx.car.app.model.ItemList
+import androidx.car.app.model.ListTemplate
 import androidx.car.app.model.MessageTemplate
-import androidx.car.app.model.Metadata
-import androidx.car.app.model.Place
-import androidx.car.app.model.PlaceListMapTemplate
-import androidx.car.app.model.PlaceMarker
 import androidx.car.app.model.Row
 import androidx.car.app.model.Template
 import androidx.lifecycle.DefaultLifecycleObserver
@@ -24,7 +20,7 @@ import java.time.format.DateTimeFormatter
 import java.util.concurrent.Executors
 
 /** Lista + mapa das operações da noite em andamento; atualiza a cada 5 min enquanto visível. */
-class OperacoesScreen(carContext: CarContext, private val raiz: Boolean = false) : Screen(carContext) {
+class OperacoesScreen(carContext: CarContext) : Screen(carContext) {
 
     private val io = Executors.newSingleThreadExecutor()
     private val main = Handler(Looper.getMainLooper())
@@ -77,8 +73,22 @@ class OperacoesScreen(carContext: CarContext, private val raiz: Boolean = false)
     }
 
     override fun onGetTemplate(): Template {
-        val b = PlaceListMapTemplate.Builder()
-            .setHeaderAction(if (raiz) Action.APP_ICON else Action.BACK)
+        val hora = atualizadoEm?.format(DateTimeFormatter.ofPattern("HH:mm"))
+        val geradoEm = dados?.geradoEm?.let {
+            try {
+                java.time.Instant.parse(it).atZone(ZoneId.of("America/Sao_Paulo")).format(DateTimeFormatter.ofPattern("HH:mm"))
+            } catch (e: Exception) { null }
+        }
+        val titulo = when {
+            falhou -> "Sem rede" + (geradoEm?.let { " · dados de $it" } ?: "")
+            geradoEm != null -> "Atualizado às $geradoEm"
+            hora != null -> "Atualizado às $hora"
+            else -> "Operações"
+        }
+
+        val b = ListTemplate.Builder()
+            .setTitle(titulo)
+            .setHeaderAction(Action.BACK)
             .setActionStrip(
                 ActionStrip.Builder()
                     .addAction(Action.Builder().setTitle("Atualizar").setOnClickListener { atualizar() }.build())
@@ -86,48 +96,30 @@ class OperacoesScreen(carContext: CarContext, private val raiz: Boolean = false)
             )
 
         val d = dados
-        if (carregando && d == null) {
-            return b.setTitle("Lei Seca RJ").setLoading(true).build()
-        }
+        if (carregando && d == null) return b.setLoading(true).build()
 
         val limite = try {
             carContext.getCarService(ConstraintManager::class.java)
-                .getContentLimit(ConstraintManager.CONTENT_LIMIT_TYPE_PLACE_LIST)
+                .getContentLimit(ConstraintManager.CONTENT_LIMIT_TYPE_LIST)
         } catch (e: Exception) {
             6
         }
         val ops = if (d == null) emptyList() else Repo.ativas(d)
-
         val lista = ItemList.Builder()
         if (ops.isEmpty()) {
-            lista.setNoItemsMessage(
-                if (d == null) "Sem dados. Verifique a conexão." else "Nenhuma operação divulgada para agora."
-            )
+            lista.setNoItemsMessage(if (d == null) "Sem dados. Verifique a conexão." else "Nenhuma operação divulgada para agora.")
         } else {
             ops.take(limite).forEachIndexed { i, o ->
-                val row = Row.Builder()
-                    .setTitle("${i + 1} · ${o.titulo}" + if (o.aproximada) " (aprox.)" else "")
-                    .addText(o.texto.ifBlank { o.via })
-                    .setBrowsable(true) // exigido pelo PlaceListMapTemplate quando a linha não tem distância
-                    .setOnClickListener { screenManager.push(DetalheScreen(carContext, o, i + 1)) }
-                if (o.lat != null && o.lon != null) {
-                    val place = Place.Builder(CarLocation.create(o.lat, o.lon))
-                        .setMarker(PlaceMarker.Builder().setLabel("${i + 1}").build())
+                lista.addItem(
+                    Row.Builder()
+                        .setTitle("${i + 1} · ${o.titulo}" + if (o.aproximada) " (aprox.)" else "")
+                        .addText(o.texto.ifBlank { o.via })
+                        .setOnClickListener { screenManager.push(DetalheScreen(carContext, o, i + 1)) }
                         .build()
-                    row.setMetadata(Metadata.Builder().setPlace(place).build())
-                }
-                lista.addItem(row.build())
+                )
             }
         }
-
-        val hora = atualizadoEm?.format(DateTimeFormatter.ofPattern("HH:mm"))
-        val titulo = when {
-            falhou && hora != null -> "Lei Seca · sem rede (últ. $hora)"
-            falhou -> "Lei Seca · sem rede"
-            hora != null -> "Lei Seca · atualizado $hora"
-            else -> "Lei Seca RJ"
-        }
-        return b.setTitle(titulo).setItemList(lista.build()).build()
+        return b.setSingleList(lista.build()).build()
     }
 
     companion object {

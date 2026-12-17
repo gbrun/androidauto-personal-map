@@ -77,7 +77,10 @@ export function splitLocal(raw) {
 export function viaDoTexto(texto) {
   const s = texto.replace(/\s+/g, ' ').trim();
   const corte = s.search(/\s(?:nas?|nos?|em frente|esquina|entre|antes|após|apos|depois|atrás|atras|ao lado|sob|sobre|próximo|proximo|parando|sentido)\b|[,(]/i);
-  return (corte > 0 ? s.slice(0, corte) : s).replace(/[.\s]+$/, '');
+  return (corte > 0 ? s.slice(0, corte) : s)
+    .replace(/^(?:descida|subida|saída|saida|entrada|acesso|retorno)\s+(?:d[oae]s?|para)\s+/i, '') // "Descida do Viaduto X" -> "Viaduto X"
+    .replace(/\s+(?:em|e|ao|a|do|da|de)$/i, '') // texto cortado na origem: "Rua X em"
+    .replace(/[.\s]+$/, '');
 }
 
 export function slugMes(ano, mes /* 1-12 */) {

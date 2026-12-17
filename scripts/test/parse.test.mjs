@@ -54,6 +54,12 @@ test('viaDoTexto corta nos pontos certos', () => {
   assert.equal(viaDoTexto('Rua Nossa Senhora de Copacabana em frente ao X'), 'Rua Nossa Senhora de Copacabana');
 });
 
+test('viaDoTexto tira prefixo de descida/subida e sobra de texto cortado', () => {
+  assert.equal(viaDoTexto('Descida do Viaduto Engenheiro Noronha na entrada do Túnel Santa Bárbara, sentido Centro.'), 'Viaduto Engenheiro Noronha');
+  assert.equal(viaDoTexto('Rua São João Batista em'), 'Rua São João Batista');
+  assert.equal(viaDoTexto('Subida da Av. Niemeyer após o Hotel'), 'Av. Niemeyer');
+});
+
 test('slug do mês bate com as URLs do site', () => {
   assert.equal(slugMes(2026, 12), 'resumobols-dezembro-2026');
   assert.equal(slugMes(2026, 3), 'resumobols-março-2026');

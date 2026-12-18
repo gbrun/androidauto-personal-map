@@ -460,5 +460,23 @@
   "lon": -43.2227394,
   "nome": "Avenida Rei Pelé, Maracanã, Rio de Janeiro, Região Sudeste, 20941-160, Brasil",
   "t": 1797552620333
+ },
+ "o|Rua Cerqueira Daltro, Cascadura, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8768748,
+  "lon": -43.3188079,
+  "nome": "Rua Cerqueira Daltro, Cascadura, Rio de Janeiro, Região Sudeste, 21381-350, Brasil",
+  "t": 1797554947408
+ },
+ "o|Av. Visconde de Albuquerque, Leblon, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9873474,
+  "lon": -43.22903,
+  "nome": "Avenida Visconde de Albuquerque, Leblon, Rio de Janeiro, Região Sudeste, 22450-040, Brasil",
+  "t": 1797554948735
+ },
+ "o|Av. Brasil, Magalhães Bastos, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8644329,
+  "lon": -43.4177752,
+  "nome": "Avenida Brasil, Magalhães Bastos, Rio de Janeiro, Região Sudeste, 21735-011, Brasil",
+  "t": 1797554949600
  }
 }

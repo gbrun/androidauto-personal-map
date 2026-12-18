@@ -436,5 +436,29 @@
   "lon": -43.4997204,
   "nome": "Avenida Brasil, Bangu, Rio de Janeiro, Região Sudeste, 23095-700, Brasil",
   "t": 1797470012067
+ },
+ "o|Av. das Américas, Recreio dos Bandeirantes, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0207466,
+  "lon": -43.4911947,
+  "nome": "Avenida das Américas, Recreio dos Bandeirantes, Rio de Janeiro, Região Sudeste, 22790-587, Brasil",
+  "t": 1797552617487
+ },
+ "o|Av. Automóvel Clube, São João de Meriti, RJ, Brasil": {
+  "lat": -22.7945682,
+  "lon": -43.3659052,
+  "nome": "Avenida Automóvel Clube, Jardim José Bonifácio, São João de Meriti, Rio de Janeiro, Região Sudeste, 25565-172, Brasil",
+  "t": 1797552618324
+ },
+ "o|Rua Equador, Santo Cristo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9001334,
+  "lon": -43.2084805,
+  "nome": "Rua Equador, Santo Cristo, Rio de Janeiro, Região Sudeste, 20220-410, Brasil",
+  "t": 1797552619252
+ },
+ "o|Av. Rei Pelé, São Cristóvão, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9102345,
+  "lon": -43.2227394,
+  "nome": "Avenida Rei Pelé, Maracanã, Rio de Janeiro, Região Sudeste, 20941-160, Brasil",
+  "t": 1797552620333
  }
 }

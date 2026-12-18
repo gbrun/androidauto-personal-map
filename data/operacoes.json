@@ -1,13 +1,58 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-18T00:00:17.507Z",
- "verificadoEm": "2026-12-18T00:00:17.507Z",
+ "geradoEm": "2026-12-18T00:10:20.334Z",
+ "verificadoEm": "2026-12-18T00:10:20.334Z",
  "dias": [
   {
    "data": "2026-12-17",
    "rotulo": "Quinta-feira",
-   "operacoes": []
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Recreio dos Bandeirantes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. das Américas na entrada do Túnel da Grota Funda, sentido Guaratiba.",
+     "cancelada": false,
+     "via": "Av. das Américas",
+     "lon": -43.491195,
+     "lat": -23.020747,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "",
+     "cidade": "São João de Meriti",
+     "texto": "Av. Automóvel Clube em frente ao Restaurante Bauru e à Garagem da Viação Flores, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av. Automóvel Clube",
+     "lon": -43.365905,
+     "lat": -22.794568,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Santo Cristo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Equador antes do Terminal de Desembarque da Rodoviária em frente ao Posto Mega de GNV, sentido Av. Brasil.",
+     "cancelada": false,
+     "via": "Rua Equador",
+     "lon": -43.208481,
+     "lat": -22.900133,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "São Cristóvão",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Rei Pelé em frente à Estação do Metrô embaixo da Passarela, sentido Méier.",
+     "cancelada": false,
+     "via": "Av. Rei Pelé",
+     "lon": -43.222739,
+     "lat": -22.910235,
+     "precisao": "via"
+    }
+   ]
   },
   {
    "data": "2026-12-16",

@@ -26,7 +26,8 @@ export async function fetchHtml(url, { optional = false } = {}) {
     const page = await browser.newPage({ userAgent: UA, locale: 'pt-BR' });
     const resp = await page.goto(url, { waitUntil: 'networkidle', timeout: 60000 });
     if (resp && resp.status() === 404 && optional) return null;
-    await page.waitForSelector('text=ResumoBOLS', { timeout: 30000 });
+    // espera um título de dia visível (o <title> da página também contém ResumoBOLS, mas não conta)
+    await page.waitForSelector('h2:has-text("ResumoBOLS")', { timeout: 30000 });
     return await page.content();
   } finally {
     await browser.close();

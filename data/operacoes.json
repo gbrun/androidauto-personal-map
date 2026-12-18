@@ -1,9 +1,14 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-18T03:00:18.710Z",
- "verificadoEm": "2026-12-18T08:18:45.366Z",
+ "geradoEm": "2026-12-18T21:10:20.545Z",
+ "verificadoEm": "2026-12-18T21:10:20.545Z",
  "dias": [
+  {
+   "data": "2026-12-18",
+   "rotulo": "Sexta-feira",
+   "operacoes": []
+  },
   {
    "data": "2026-12-17",
    "rotulo": "Quinta-feira",

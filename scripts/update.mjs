@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import { fetchHtml } from './lib/fetch.mjs';
 import { parseMes, slugMes, viaDoTexto } from './lib/parse.mjs';
 import { geocodificar, salvarCache } from './lib/geocode.mjs';
+import { agoraSP, copiaPareceAntiga, validarFeed } from './lib/regras.mjs';
 
 const BASE = process.env.LEISECARJ_BASE || 'https://www.leisecarj.rio.br/single-post/';
 const OUT = new URL('../data/operacoes.json', import.meta.url);
@@ -35,13 +36,10 @@ const dias = [...todos.values()]
   .sort((a, b) => (a.data < b.data ? 1 : -1));
 if (!dias.length) { console.error('Nenhum dia encontrado na janela. Layout mudou?'); process.exit(1); }
 
-// Na janela da noite (18h–4h), se a cópia simples ainda não traz o dia de hoje, o HTML pode ser uma
-// versão em cache do Wix: pede ao workflow para tentar com o navegador, que monta a página atual.
-const hora = +new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Sao_Paulo', hour: '2-digit', hour12: false }).format(new Date());
-const ontemSP = new Date(Date.parse(hoje + 'T12:00:00Z') - 86400_000).toISOString().slice(0, 10);
-const esperado = hora < 4 ? ontemSP : hoje; // de madrugada, o "dia" da noite é o anterior
-if (process.env.USE_BROWSER !== '1' && (hora >= 18 || hora < 4) && dias[0].data < esperado) {
-  console.error(`Cópia simples só vai até ${dias[0].data}; tentando com navegador.`);
+// Na janela da noite, se a leitura simples não traz o dia corrente, o HTML pode ser uma cópia em cache do Wix:
+// pede ao workflow para tentar com o navegador, que monta a página atual.
+if (process.env.USE_BROWSER !== '1' && copiaPareceAntiga(dias[0].data, agoraSP())) {
+  console.error(`Leitura simples só vai até ${dias[0].data}; tentando com navegador.`);
   process.exit(3);
 }
 
@@ -70,7 +68,14 @@ const mudou = JSON.stringify(antes?.dias) !== JSON.stringify(dias);
 // geradoEm = quando os dados mudaram pela última vez; verificadoEm = esta verificação (gravado sempre).
 const agora = new Date().toISOString();
 const geradoEm = mudou || !antes?.geradoEm ? agora : antes.geradoEm;
-fs.writeFileSync(OUT, JSON.stringify({ versao: 1, fonte: 'https://www.leisecarj.rio.br/resumobols-1', geradoEm, verificadoEm: agora, dias }, null, 1));
+const feed = { versao: 1, fonte: 'https://www.leisecarj.rio.br/resumobols-1', geradoEm, verificadoEm: agora, dias };
+const problemas = validarFeed(feed);
+if (problemas.length) {
+  // não publica um feed quebrado: o site e o app continuam com o último bom
+  console.error('Feed inválido, nada gravado:\n- ' + problemas.join('\n- '));
+  process.exit(1);
+}
+fs.writeFileSync(OUT, JSON.stringify(feed, null, 1));
 const total = dias.reduce((s, d) => s + d.operacoes.length, 0);
 const semCoord = dias.flatMap((d) => d.operacoes).filter((o) => o.lat == null).length;
 console.log(`${dias.length} dias, ${total} pontos, ${semCoord} sem coordenada. ${mudou ? 'ATUALIZADO' : 'sem mudanças'}`);

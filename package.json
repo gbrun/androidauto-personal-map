@@ -4,7 +4,14 @@
   "type": "module",
   "scripts": {
     "update": "node scripts/update.mjs",
-    "test": "node --test scripts/test/parse.test.mjs"
+    "test": "node --test scripts/test/parse.test.mjs scripts/test/regras.test.mjs",
+    "test:site": "playwright test"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "leaflet": "^1.9.4"
+  }
 }

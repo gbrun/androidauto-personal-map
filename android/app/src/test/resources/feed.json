@@ -1,0 +1,9 @@
+{"versao":1,"geradoEm":"2026-12-18T00:49:09.602Z","verificadoEm":"2026-12-18T01:40:18.223Z","dias":[
+ {"data":"2026-12-17","rotulo":"Quinta-feira","operacoes":[
+  {"n":1,"bairro":"Recreio dos Bandeirantes","cidade":"Rio de Janeiro","texto":"Av. das Américas na entrada do Túnel da Grota Funda, sentido Guaratiba.","cancelada":false,"via":"Av. das Américas","lat":-23.020747,"lon":-43.491195,"precisao":"via"},
+  {"n":2,"bairro":"","cidade":"São João de Meriti","texto":"Av. Automóvel Clube em frente ao Restaurante Bauru, parando nos 2 sentidos.","cancelada":false,"via":"Av. Automóvel Clube","lat":-22.80,"lon":-43.37,"precisao":"bairro"},
+  {"n":3,"bairro":"Santo Cristo","cidade":"Rio de Janeiro","texto":"Rua Equador antes do Terminal, sentido Av. Brasil.","cancelada":false,"via":"Rua Equador","lat":null,"lon":null,"precisao":null},
+  {"n":4,"bairro":"Leblon","cidade":"Rio de Janeiro","texto":"Av. Visconde de Albuquerque.","cancelada":true,"via":"Av. Visconde de Albuquerque","lat":-22.98,"lon":-43.22,"precisao":"via"}]},
+ {"data":"2026-12-16","rotulo":"Quarta-feira","operacoes":[
+  {"n":1,"bairro":"Barra da Tijuca","cidade":"Rio de Janeiro","texto":"Av. Embaixador Abelardo Bueno.","cancelada":false,"via":"Av. Embaixador Abelardo Bueno","lat":-22.97,"lon":-43.38,"precisao":"via"}]},
+ {"data":"2026-12-15","rotulo":"Terça-feira","operacoes":[]}]}

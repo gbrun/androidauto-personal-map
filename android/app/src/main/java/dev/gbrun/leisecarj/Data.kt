@@ -28,6 +28,9 @@ object Repo {
     private const val KEY = "json"
     private val SP: ZoneId = ZoneId.of("America/Sao_Paulo")
 
+    /** Relógio usado pelas regras de dia/noite (trocável nos testes). */
+    @JvmStatic var relogio: () -> ZonedDateTime = { ZonedDateTime.now(SP) }
+
     /** Baixa o JSON; se falhar, devolve null. Chamar fora da thread principal. */
     fun baixar(ctx: Context): Dados? = try {
         val c = URL(BuildConfig.DATA_URL + "?t=" + System.currentTimeMillis()).openConnection() as HttpURLConnection
@@ -93,17 +96,17 @@ object Repo {
      * Mesma regra do site: a "noite em andamento" vai das 18h às 6h.
      * Antes das 6h, as operações de ontem continuam valendo (mais as de hoje, se houver).
      */
-    fun chavesAtivas(agora: ZonedDateTime = ZonedDateTime.now(SP)): List<String> {
+    fun chavesAtivas(agora: ZonedDateTime = relogio()): List<String> {
         val hoje = agora.toLocalDate()
         return if (agora.hour < 6) listOf(hoje.minusDays(1).toString(), hoje.toString()) else listOf(hoje.toString())
     }
 
     /** A partir das 6h só vale o dia de hoje (vazio se ainda não houver); os demais dias vão para o histórico. */
-    fun ativas(d: Dados, agora: ZonedDateTime = ZonedDateTime.now(SP)): List<Op> =
+    fun ativas(d: Dados, agora: ZonedDateTime = relogio()): List<Op> =
         chavesAtivas(agora).flatMap { d.dias[it].orEmpty() }
 
     /** Dias fora da noite em andamento, do mais recente para o mais antigo. */
-    fun historico(d: Dados, agora: ZonedDateTime = ZonedDateTime.now(SP)): List<Pair<String, List<Op>>> {
+    fun historico(d: Dados, agora: ZonedDateTime = relogio()): List<Pair<String, List<Op>>> {
         val ativos = chavesAtivas(agora)
         return d.dias.entries.filter { it.key !in ativos }.map { it.key to it.value }
     }

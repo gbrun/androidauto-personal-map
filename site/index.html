@@ -116,8 +116,11 @@ async function carregar() {
     // Se o feed ainda não tem o dia de hoje, cria um dia vazio: das 6h em diante o dia anterior vai para o histórico.
     const h = hojeSP();
     if (!novo.dias.some(d => d.data === h)) novo.dias.unshift({data: h, rotulo: 'hoje', operacoes: []});
-    const primeira = !dados, mudou = primeira || dados.geradoEm !== novo.geradoEm || ultimoHoje !== h;
-    const virou = ultimoHoje !== h; ultimoHoje = h;
+    // O conjunto de dias ativos muda à meia-noite e às 6h; qualquer das viradas redesenha.
+    const hora = +new Intl.DateTimeFormat('en-GB', {timeZone: 'America/Sao_Paulo', hour: '2-digit', hour12: false}).format(new Date());
+    const periodo = h + (hora < 6 ? '-noite' : '-dia');
+    const virou = ultimoHoje !== periodo; ultimoHoje = periodo;
+    const primeira = !dados, mudou = primeira || dados.geradoEm !== novo.geradoEm || virou;
     dados = novo;
     const g = new Date(novo.geradoEm);
     const fmt = (o) => new Intl.DateTimeFormat('pt-BR', Object.assign({timeZone: 'America/Sao_Paulo'}, o)).format(g);

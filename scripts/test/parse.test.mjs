@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseMes, splitLocal, viaDoTexto, slugMes } from '../lib/parse.mjs';
 
-const html = fs.readFileSync(new URL('./fixture-dezembro.html', import.meta.url), 'utf8');
+const html = fs.readFileSync(new URL('./fixtures/dezembro-16.html', import.meta.url), 'utf8');
 const dias = parseMes(html);
 const por = Object.fromEntries(dias.map((d) => [d.data, d]));
 

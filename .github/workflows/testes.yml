@@ -1,0 +1,30 @@
+name: Testes (leitor, feed e site)
+
+on:
+  push:
+    paths: ['scripts/**', 'site/**', 'tests/**', 'package*.json', 'playwright.config.mjs', '.github/workflows/testes.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Leitor do #ResumoBOLS e contrato do feed
+        run: npm test
+      - name: Site (Playwright)
+        run: |
+          npx playwright install --with-deps chromium
+          npx playwright test
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: relatorio-testes-site
+          path: test-results/

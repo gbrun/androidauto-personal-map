@@ -24,6 +24,9 @@ jobs:
         run: |
           test -n "$KEYSTORE_BASE64" || { echo "::error::Falta o segredo KEYSTORE_BASE64"; exit 1; }
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+      - name: Testes (não gera AAB se falharem)
+        working-directory: android
+        run: gradle --no-daemon testDebugUnitTest
       - name: Compilar AAB assinado
         working-directory: android
         env:

@@ -20,9 +20,17 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.11.1'
+      - name: Testes (Robolectric)
+        working-directory: android
+        run: gradle --no-daemon testDebugUnitTest
       - name: Compilar (debug)
         working-directory: android
         run: gradle --no-daemon assembleDebug
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: relatorio-testes-android
+          path: android/app/build/reports/tests/
       - uses: actions/upload-artifact@v4
         with:
           name: leisecarj-debug-apk

@@ -109,7 +109,7 @@ class MapaScreen(carContext: CarContext) : Screen(carContext) {
         val bmp = android.graphics.Bitmap.createBitmap(px, px, android.graphics.Bitmap.Config.ARGB_8888)
         d.setBounds(0, 0, px, px)
         d.draw(android.graphics.Canvas(bmp))
-        return CarIcon.Builder(IconCompat.createWithBitmap(bmp)).setTint(CarColor.DEFAULT).build()
+        return CarIcon.Builder(IconCompat.createWithResource(carContext, res)).setTint(CarColor.DEFAULT).build()
     }
 
     override fun onGetTemplate(): Template {
@@ -143,6 +143,7 @@ class MapaScreen(carContext: CarContext) : Screen(carContext) {
                         if (!mapa.irParaMim()) CarToast.makeText(carContext, "Aguardando sua localização…", CarToast.LENGTH_SHORT).show()
                     }.build())
                     .addAction(Action.PAN)
+                    .addAction(Action.Builder().setIcon(icone(R.drawable.ic_zoom_in)).setOnClickListener { }.build())
                     .build()
             )
             .build()

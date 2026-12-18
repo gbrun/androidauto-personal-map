@@ -60,7 +60,7 @@ class MainActivity : Activity() {
             isAppearanceLightStatusBars = !noite
             isAppearanceLightNavigationBars = !noite
         }
-        setContentView(caixa)
+        caixa.removeView(web); web.setPadding(0, topo, 0, base); setContentView(web)
         if (savedInstanceState != null) web.restoreState(savedInstanceState) else web.loadUrl(raiz)
     }
 

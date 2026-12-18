@@ -98,7 +98,7 @@ object Repo {
      */
     fun chavesAtivas(agora: ZonedDateTime = relogio()): List<String> {
         val hoje = agora.toLocalDate()
-        return if (agora.hour < 6) listOf(hoje.minusDays(1).toString(), hoje.toString()) else listOf(hoje.toString())
+        return if (agora.hour < 7) listOf(hoje.minusDays(1).toString(), hoje.toString()) else listOf(hoje.toString())
     }
 
     /** A partir das 6h só vale o dia de hoje (vazio se ainda não houver); os demais dias vão para o histórico. */

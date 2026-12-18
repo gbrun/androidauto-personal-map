@@ -60,7 +60,7 @@ function rotulo(d) {
 function diasAtivos() {
   const h = hojeSP(), hora = +new Intl.DateTimeFormat('en-GB', {timeZone: 'America/Sao_Paulo', hour: '2-digit', hour12: false}).format(new Date());
   const ontem = new Date(Date.parse(h + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10);
-  const alvo = hora < 6 ? [ontem, h] : [h];
+  const alvo = hora < 7 ? [ontem, h] : [h];
   const idx = dados.dias.map((d, i) => alvo.includes(d.data) ? i : -1).filter(i => i >= 0);
   return idx;
 }

@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-18T00:49:09.602Z",
- "verificadoEm": "2026-12-18T01:00:23.526Z",
+ "geradoEm": "2026-12-18T01:10:20.980Z",
+ "verificadoEm": "2026-12-18T01:10:20.980Z",
  "dias": [
   {
    "data": "2026-12-17",
@@ -12,7 +12,7 @@
      "n": 1,
      "bairro": "Recreio dos Bandeirantes",
      "cidade": "Rio de Janeiro",
-     "texto": "Av. das Américas na entrada do Túnel da Grota Funda, sentido Guaratiba.",
+     "texto": "Av. das Américas antes da entrada do Túnel da Grota Funda em frente a Estação Pontal do BRT, sentido Guaratiba.",
      "cancelada": false,
      "via": "Av. das Américas",
      "lon": -43.491195,
@@ -64,17 +64,6 @@
      "precisao": "via"
     },
     {
-     "n": 6,
-     "bairro": "Leblon",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Visconde de Albuquerque na altura da Rua Ataulfo de Paiva, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av. Visconde de Albuquerque",
-     "lon": -43.22903,
-     "lat": -22.987347,
-     "precisao": "via"
-    },
-    {
      "n": 7,
      "bairro": "Magalhães Bastos",
      "cidade": "Rio de Janeiro",
@@ -94,6 +83,17 @@
      "via": "Estrada das Capoeiras",
      "lon": -43.558709,
      "lat": -22.894932,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Gávea",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Padre Leonel Franca após a Praça Sibélius entre a PUC e o Planetário, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av. Padre Leonel Franca",
+     "lon": -43.230049,
+     "lat": -22.979328,
      "precisao": "via"
     }
    ]

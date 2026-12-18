@@ -5,7 +5,12 @@ on:
     # Reserva: o gatilho principal é o cron do Mac mini (a cada 10 min, 18:00-04:00 BRT).
     # O agendamento do GitHub é pouco confiável; aqui fica só um disparo por hora na mesma janela.
     - cron: '17 21-23,0-7 * * *'
-  workflow_dispatch: {}   # botão "Run workflow"
+  workflow_dispatch:      # botão "Run workflow" e o cron do Mac mini
+    inputs:
+      monitor:
+        description: 'Rodar o monitor agora (site ao vivo vs feed)'
+        type: boolean
+        default: false
   push:                   # mudança no site: publica no Pages
     branches: [main]
     paths: ['site/**']
@@ -94,6 +99,24 @@ jobs:
         id: deploy
         if: steps.decisao.outputs.publicar == 'true'
         uses: actions/deploy-pages@v4
+
+      - name: Monitor (1x por hora, 20h–3h) — site ao vivo vs feed
+        id: monitor
+        if: always() && (steps.simples.outcome == 'success' || steps.navegador.outcome == 'success')
+        run: |
+          H=$(TZ=America/Sao_Paulo date +%-H); M=$(TZ=America/Sao_Paulo date +%-M)
+          RODAR=false
+          if [ "$H" -ge 20 ] || [ "$H" -lt 4 ]; then
+            if [ "$M" -lt 10 ]; then RODAR=true; fi
+          fi
+          if [ "${{ inputs.monitor }}" = "true" ]; then RODAR=true; fi
+          if [ "$RODAR" = "true" ]; then
+            npm install --no-save playwright
+            npx playwright install --with-deps chromium
+            node scripts/monitor.mjs
+          else
+            echo "fora do horário do monitor"
+          fi
 
       - name: Falhar se as duas tentativas falharam
         if: steps.simples.outcome == 'failure' && steps.navegador.outcome != 'success'

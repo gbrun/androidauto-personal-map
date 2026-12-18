@@ -71,3 +71,16 @@ test('o feed publicado no repositório cumpre o contrato', () => {
   const f = JSON.parse(fs.readFileSync(new URL('../../data/operacoes.json', import.meta.url), 'utf8'));
   assert.deepEqual(validarFeed(f), []);
 });
+
+import { compararComSite } from '../lib/regras.mjs';
+
+test('monitor: feed atrasado em relação ao site é detectado (cenário da noite de 17/12)', () => {
+  const site = parseMes(html17);
+  const feedVelho = { dias: [{ data: '2026-12-16', operacoes: Array(10).fill({}) }] };
+  assert.match(compararComSite(site, feedVelho), /já publicou 2026-12-17 \(8 operações\)/);
+  const feedIncompleto = { dias: [{ data: '2026-12-17', operacoes: Array(3).fill({}) }] };
+  assert.match(compararComSite(site, feedIncompleto), /site tem 8 operações e o feed só 3/);
+  const feedOk = { dias: [{ data: '2026-12-17', operacoes: Array(8).fill({}) }] };
+  assert.equal(compararComSite(site, feedOk), null);
+  assert.match(compararComSite([], feedOk), /layout mudou/);
+});

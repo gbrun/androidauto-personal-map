@@ -63,3 +63,18 @@ export function validarFeed(f) {
   }
   return erros;
 }
+
+/**
+ * Compara o dia mais novo publicado no site (lido ao vivo) com o feed.
+ * Devolve uma descrição do problema, ou null se o feed está em dia.
+ */
+export function compararComSite(diasSite, feed) {
+  if (!diasSite.length) return 'não consegui ler nenhum dia no site ao vivo (layout mudou?)';
+  const s = diasSite[0];
+  const f = feed.dias.find((d) => d.data === s.data);
+  if (!f) return `o site já publicou ${s.data} (${s.operacoes.length} operações), mas o feed não tem esse dia`;
+  if (f.operacoes.length < s.operacoes.length) {
+    return `em ${s.data} o site tem ${s.operacoes.length} operações e o feed só ${f.operacoes.length}`;
+  }
+  return null;
+}

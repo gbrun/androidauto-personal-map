@@ -51,7 +51,7 @@ jobs:
           USE_BROWSER: '1'
           GOOGLE_MAPS_KEY: ${{ secrets.GOOGLE_MAPS_KEY }}
         run: |
-          npm install --no-save playwright
+          npm ci   # versão do Playwright fixada no package-lock (igual à do navegador baixado)
           npx playwright install --with-deps chromium
           node scripts/update.mjs
 
@@ -111,7 +111,7 @@ jobs:
           fi
           if [ "${{ inputs.monitor }}" = "true" ]; then RODAR=true; fi
           if [ "$RODAR" = "true" ]; then
-            npm install --no-save playwright
+            npm ci   # versão do Playwright fixada no package-lock (igual à do navegador baixado)
             npx playwright install --with-deps chromium
             node scripts/monitor.mjs
           else

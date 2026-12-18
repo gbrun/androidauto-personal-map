@@ -35,6 +35,16 @@ const dias = [...todos.values()]
   .sort((a, b) => (a.data < b.data ? 1 : -1));
 if (!dias.length) { console.error('Nenhum dia encontrado na janela. Layout mudou?'); process.exit(1); }
 
+// Na janela da noite (18h–4h), se a cópia simples ainda não traz o dia de hoje, o HTML pode ser uma
+// versão em cache do Wix: pede ao workflow para tentar com o navegador, que monta a página atual.
+const hora = +new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Sao_Paulo', hour: '2-digit', hour12: false }).format(new Date());
+const ontemSP = new Date(Date.parse(hoje + 'T12:00:00Z') - 86400_000).toISOString().slice(0, 10);
+const esperado = hora < 4 ? ontemSP : hoje; // de madrugada, o "dia" da noite é o anterior
+if (process.env.USE_BROWSER !== '1' && (hora >= 18 || hora < 4) && dias[0].data < esperado) {
+  console.error(`Cópia simples só vai até ${dias[0].data}; tentando com navegador.`);
+  process.exit(3);
+}
+
 for (const d of dias) {
   for (const o of d.operacoes) {
     const cidade = `${o.cidade}, RJ, Brasil`;

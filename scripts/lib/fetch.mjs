@@ -4,7 +4,12 @@ const UA = 'Mozilla/5.0 (compatible; leisecarj-mapa/1.0; uso pessoal, 1 consulta
 
 export async function fetchHtml(url, { optional = false } = {}) {
   if (process.env.USE_BROWSER !== '1') {
-    const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pt-BR' }, redirect: 'follow' });
+    // O Wix serve uma cópia em cache da página; o parâmetro e os cabeçalhos pedem a versão atual.
+    const u = url + (url.includes('?') ? '&' : '?') + '_=' + Date.now();
+    const r = await fetch(u, {
+      headers: { 'User-Agent': UA, 'Accept-Language': 'pt-BR', 'Cache-Control': 'no-cache', Pragma: 'no-cache' },
+      redirect: 'follow',
+    });
     if (r.status === 404 && optional) return null;
     if (!r.ok) throw new Error(`HTTP ${r.status} em ${url}`);
     const html = await r.text();

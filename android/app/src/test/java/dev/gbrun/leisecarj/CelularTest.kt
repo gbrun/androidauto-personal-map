@@ -17,7 +17,7 @@ import org.robolectric.annotation.Config
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35])
 class CelularTest {
-    @Test fun `tela do celular: sem barra de título e espaço da barra de status fora do WebView`() {
+    @Test fun `tela do celular sem barra de título e espaço da barra de status fora do WebView`() {
         val act = Robolectric.buildActivity(MainActivity::class.java).setup().get()
         assertNull("barra de título nativa cobria o mapa", act.actionBar)
         val raiz = act.findViewById<android.view.ViewGroup>(android.R.id.content).getChildAt(0)

@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-19T02:00:20.976Z",
- "verificadoEm": "2026-12-19T02:50:35.018Z",
+ "geradoEm": "2026-12-19T03:00:23.050Z",
+ "verificadoEm": "2026-12-19T03:00:23.050Z",
  "dias": [
   {
    "data": "2026-12-18",
@@ -630,122 +630,6 @@
      "via": "Av. Delfim Moreira",
      "lon": -43.225838,
      "lat": -22.987828,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-12",
-   "rotulo": "Sábado",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "",
-     "cidade": "Saquarema",
-     "texto": "Av Saquarema na descida do Morro da Cruz em frente à Casa das Corgas, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Saquarema",
-     "lon": -42.47569,
-     "lat": -22.90777,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "",
-     "cidade": "Petrópolis",
-     "texto": "Rua Treze de Maio esquina com Av Ipiranga em frente a Catedral, parando nas duas vias.",
-     "cancelada": false,
-     "via": "Rua Treze de Maio",
-     "lon": -43.181218,
-     "lat": -22.504991,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "",
-     "cidade": "Vassouras",
-     "texto": "Av Sebastião Manoel Furtado em frente ao Bob's no Posto Shell, na entrada principal de Vassouras parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Sebastião Manoel Furtado",
-     "lon": -43.592331,
-     "lat": -22.370647,
-     "precisao": "bairro"
-    },
-    {
-     "n": 4,
-     "bairro": "",
-     "cidade": "Resende",
-     "texto": "Rua Dorival Marcondes Godói em frente a Class Car no Montese, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua Dorival Marcondes Godói",
-     "lon": -44.420485,
-     "lat": -22.44187,
-     "precisao": "bairro"
-    },
-    {
-     "n": 5,
-     "bairro": "Campo Grande",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada do Cabuçu na esquina da Rua Itápolis em frente a Supergasbrás, nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada do Cabuçu",
-     "lon": -43.52746,
-     "lat": -22.921656,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "Penha",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Lobo Júnior na descida do Viaduto que vem da Av Brasil em frente a 22ª DP, sentido Igreja da Penha.",
-     "cancelada": false,
-     "via": "Av Lobo Júnior",
-     "lon": -43.284139,
-     "lat": -22.83707,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Campo Grande",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada das Capoeiras em frente a Loja Nova Peças, sentido Estrada do Mendanha.",
-     "cancelada": false,
-     "via": "Estrada das Capoeiras",
-     "lon": -43.558709,
-     "lat": -22.894932,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Ayrton Senna em frente ao Condomínio Alfa Barra, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Ayrton Senna",
-     "lon": -43.363877,
-     "lat": -22.97629,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "São Francisco Xavier",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Vinte e Quatro de Maio após o Hotel Flor de Maio, sentido Méier.",
-     "cancelada": false,
-     "via": "Rua Vinte e Quatro de Maio",
-     "lon": -43.256776,
-     "lat": -22.902291,
-     "precisao": "via"
-    },
-    {
-     "n": 10,
-     "bairro": "São Conrado",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Niemeyer após o Hotel Nacional em frente ao Residence Paradiso, sentido Rocinha.",
-     "cancelada": false,
-     "via": "Av Niemeyer",
-     "lon": -43.252818,
-     "lat": -22.998594,
      "precisao": "via"
     }
    ]

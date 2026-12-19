@@ -532,5 +532,25 @@
   "lon": -43.204492,
   "nome": "Avenida Prefeito Alberto da Silva Lavinas, Triângulo, Três Rios, Rio de Janeiro, Região Sudeste, 25802-200, Brasil",
   "t": 1797645620964
+ },
+ "o|Via Expressa, Olaria, Nova Friburgo, RJ, Brasil": {
+  "miss": true,
+  "t": 1797723643280
+ },
+ "o|Olaria, Nova Friburgo, RJ, Brasil": {
+  "lat": -22.3045957,
+  "lon": -42.5406267,
+  "nome": "Olaria, Nova Friburgo, Rio de Janeiro, Região Sudeste, 28620-050, Brasil",
+  "t": 1797723644329
+ },
+ "o|Av Sávio Gama, Retiro, Volta Redonda, RJ, Brasil": {
+  "miss": true,
+  "t": 1797723645529
+ },
+ "o|Retiro, Volta Redonda, RJ, Brasil": {
+  "lat": -22.5001758,
+  "lon": -44.1262997,
+  "nome": "Retiro, Volta Redonda, Rio de Janeiro, Região Sudeste, 27277-330, Brasil",
+  "t": 1797723646551
  }
 }

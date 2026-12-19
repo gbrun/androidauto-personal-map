@@ -1,13 +1,36 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-19T23:30:34.408Z",
- "verificadoEm": "2026-12-19T23:30:34.408Z",
+ "geradoEm": "2026-12-19T23:40:46.553Z",
+ "verificadoEm": "2026-12-19T23:40:46.553Z",
  "dias": [
   {
    "data": "2026-12-19",
    "rotulo": "Sábado",
-   "operacoes": []
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Olaria",
+     "cidade": "Nova Friburgo",
+     "texto": "Via Expressa em frente ao Posto Mega, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Via Expressa",
+     "lon": -42.540627,
+     "lat": -22.304596,
+     "precisao": "bairro"
+    },
+    {
+     "n": 2,
+     "bairro": "Retiro",
+     "cidade": "Volta Redonda",
+     "texto": "Av Sávio Gama após a Cervejaria Bacará em frente ao Posto Ipiranga, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Sávio Gama",
+     "lon": -44.1263,
+     "lat": -22.500176,
+     "precisao": "bairro"
+    }
+   ]
   },
   {
    "data": "2026-12-18",

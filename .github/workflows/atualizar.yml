@@ -42,7 +42,13 @@ jobs:
         continue-on-error: true
         env:
           GOOGLE_MAPS_KEY: ${{ secrets.GOOGLE_MAPS_KEY }}
-        run: node scripts/update.mjs
+        run: |
+          # Na janela da noite o script pode conferir com o navegador: deixa o Playwright pronto.
+          H=$(TZ=America/Sao_Paulo date +%-H)
+          if [ "$H" -ge 18 ] || [ "$H" -lt 4 ]; then
+            npm ci && npx playwright install --with-deps chromium || echo "::warning::sem navegador nesta execução"
+          fi
+          node scripts/update.mjs
 
       - name: Plano B com navegador (se o HTML veio sem o conteúdo)
         id: navegador

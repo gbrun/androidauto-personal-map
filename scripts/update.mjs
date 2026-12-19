@@ -36,11 +36,25 @@ const dias = [...todos.values()]
   .sort((a, b) => (a.data < b.data ? 1 : -1));
 if (!dias.length) { console.error('Nenhum dia encontrado na janela. Layout mudou?'); process.exit(1); }
 
-// Na janela da noite, se a leitura simples não traz o dia corrente, o HTML pode ser uma cópia em cache do Wix:
-// pede ao workflow para tentar com o navegador, que monta a página atual.
+// Na janela da noite, se a leitura simples não traz o dia corrente, pode ser uma cópia em cache do Wix
+// — ou o site ainda não publicou. Tenta o navegador; se ele falhar ou não trouxer nada mais novo,
+// segue com o que a leitura simples trouxe (nunca deixa de publicar por causa desta conferência).
 if (process.env.USE_BROWSER !== '1' && copiaPareceAntiga(dias[0].data, agoraSP())) {
-  console.error(`Leitura simples só vai até ${dias[0].data}; tentando com navegador.`);
-  process.exit(3);
+  console.log(`Leitura simples vai até ${dias[0].data}; conferindo com navegador.`);
+  try {
+    const nav = parseMes(await fetchHtml(paginas[0].url, { navegador: true }))
+      .filter((d) => d.data >= limite && d.data <= hoje);
+    const novos = nav.filter((d) => d.data > dias[0].data);
+    if (novos.length) {
+      console.log(`Navegador trouxe ${novos.map((d) => d.data).join(', ')}.`);
+      for (const d of novos) dias.unshift(d);
+      dias.sort((x, y) => (x.data < y.data ? 1 : -1));
+    } else {
+      console.log('Navegador também não tem dia mais novo: o site ainda não publicou.');
+    }
+  } catch (e) {
+    console.warn(`::warning::Navegador falhou (${e.message.split('\n')[0]}); seguindo com a leitura simples.`);
+  }
 }
 
 for (const d of dias) {

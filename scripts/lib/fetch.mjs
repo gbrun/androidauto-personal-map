@@ -2,8 +2,8 @@
 // (site montado por JavaScript), cai para um navegador headless (Playwright), quando USE_BROWSER=1.
 const UA = 'Mozilla/5.0 (compatible; leisecarj-mapa/1.0; uso pessoal, 1 consulta a cada 10 min)';
 
-export async function fetchHtml(url, { optional = false } = {}) {
-  if (process.env.USE_BROWSER !== '1') {
+export async function fetchHtml(url, { optional = false, navegador = process.env.USE_BROWSER === '1' } = {}) {
+  if (!navegador) {
     // O Wix serve uma cópia em cache da página; o parâmetro e os cabeçalhos pedem a versão atual.
     const u = url + (url.includes('?') ? '&' : '?') + '_=' + Date.now();
     const r = await fetch(u, {
@@ -24,10 +24,10 @@ export async function fetchHtml(url, { optional = false } = {}) {
   const browser = await chromium.launch();
   try {
     const page = await browser.newPage({ userAgent: UA, locale: 'pt-BR' });
-    const resp = await page.goto(url, { waitUntil: 'networkidle', timeout: 60000 });
+    const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
     if (resp && resp.status() === 404 && optional) return null;
     // espera um título de dia visível (o <title> da página também contém ResumoBOLS, mas não conta)
-    await page.waitForSelector('h2:has-text("ResumoBOLS")', { timeout: 30000 });
+    await page.waitForSelector('h2:has-text("ResumoBOLS")', { timeout: 45000 });
     return await page.content();
   } finally {
     await browser.close();

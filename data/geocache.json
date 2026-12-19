@@ -526,5 +526,11 @@
   "lon": -43.3443957,
   "nome": "Avenida das Américas, Barra da Tijuca, Rio de Janeiro, Região Sudeste, 22631-002, Brasil",
   "t": 1797642023655
+ },
+ "o|Av Prefeito Alberto da Silva Lavinas, Três Rios, RJ, Brasil": {
+  "lat": -22.1178644,
+  "lon": -43.204492,
+  "nome": "Avenida Prefeito Alberto da Silva Lavinas, Triângulo, Três Rios, Rio de Janeiro, Região Sudeste, 25802-200, Brasil",
+  "t": 1797645620964
  }
 }

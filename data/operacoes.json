@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-19T01:00:23.657Z",
- "verificadoEm": "2026-12-19T01:50:16.824Z",
+ "geradoEm": "2026-12-19T02:00:20.976Z",
+ "verificadoEm": "2026-12-19T02:00:20.976Z",
  "dias": [
   {
    "data": "2026-12-18",
@@ -75,17 +75,6 @@
      "precisao": "via"
     },
     {
-     "n": 7,
-     "bairro": "",
-     "cidade": "São João de Meriti",
-     "texto": "Rua Gessyr Gonçalves Fontes em frente a Igreja de São João Batista, na Praça da Matriz.",
-     "cancelada": false,
-     "via": "Rua Gessyr Gonçalves Fontes",
-     "lon": -43.370379,
-     "lat": -22.80262,
-     "precisao": "via"
-    },
-    {
      "n": 8,
      "bairro": "",
      "cidade": "São João de Meriti",
@@ -105,6 +94,17 @@
      "via": "Av das Américas",
      "lon": -43.344396,
      "lat": -23.000493,
+     "precisao": "via"
+    },
+    {
+     "n": 10,
+     "bairro": "",
+     "cidade": "Três Rios",
+     "texto": "Av Prefeito Alberto da Silva Lavinas entre a UFRRJ e o Posto Shell, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Prefeito Alberto da Silva Lavinas",
+     "lon": -43.204492,
+     "lat": -22.117864,
      "precisao": "via"
     }
    ]

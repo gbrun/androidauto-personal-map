@@ -1,13 +1,47 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-18T21:10:20.545Z",
- "verificadoEm": "2026-12-19T00:00:20.274Z",
+ "geradoEm": "2026-12-19T00:10:20.076Z",
+ "verificadoEm": "2026-12-19T00:10:20.076Z",
  "dias": [
   {
    "data": "2026-12-18",
    "rotulo": "Sexta-feira",
-   "operacoes": []
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Raul Pompéia esquina com a Rua Francisco Sá em frente ao Parque Peter Pan, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua Raul Pompéia",
+     "lon": -43.19215,
+     "lat": -22.982518,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Padre Miguel",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Santa Cruz na descida do Viaduto de Padre Miguel após o McDonald's, sentido Bangu.",
+     "cancelada": false,
+     "via": "Av Santa Cruz",
+     "lon": -43.455992,
+     "lat": -22.876031,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Inoã",
+     "cidade": "Maricá",
+     "texto": "Av Gilberto Carvalho na entrada nova para Itaipuaçu em frente ao Vivendas, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Gilberto Carvalho",
+     "lon": -42.94394,
+     "lat": -22.904782,
+     "precisao": "via"
+    }
+   ]
   },
   {
    "data": "2026-12-17",

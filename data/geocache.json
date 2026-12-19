@@ -478,5 +478,17 @@
   "lon": -43.4177752,
   "nome": "Avenida Brasil, Magalhães Bastos, Rio de Janeiro, Região Sudeste, 21735-011, Brasil",
   "t": 1797554949600
+ },
+ "o|Rua Raul Pompéia, Copacabana, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.982518,
+  "lon": -43.1921499,
+  "nome": "Rua Raul Pompéia, Copacabana, Rio de Janeiro, Região Sudeste, 22080-010, Brasil",
+  "t": 1797639018727
+ },
+ "o|Av Gilberto Carvalho, Inoã, Maricá, RJ, Brasil": {
+  "lat": -22.9047821,
+  "lon": -42.9439396,
+  "nome": "Avenida Gilberto de Carvalho, Calaboca, Inoã, Maricá, Rio de Janeiro, Região Sudeste, 24944-256, Brasil",
+  "t": 1797639020075
  }
 }

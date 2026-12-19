@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-19T00:10:20.076Z",
- "verificadoEm": "2026-12-19T00:31:34.819Z",
+ "geradoEm": "2026-12-19T00:40:22.451Z",
+ "verificadoEm": "2026-12-19T00:40:22.451Z",
  "dias": [
   {
    "data": "2026-12-18",
@@ -39,6 +39,50 @@
      "via": "Av Gilberto Carvalho",
      "lon": -42.94394,
      "lat": -22.904782,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "",
+     "cidade": "Nova Friburgo",
+     "texto": "Alameda Barão de Nova Friburgo em frente a Inter TV, sentido Olaria.",
+     "cancelada": false,
+     "via": "Alameda Barão de Nova Friburgo",
+     "lon": -42.544289,
+     "lat": -22.296402,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "",
+     "cidade": "Belford Roxo",
+     "texto": "Av Joaquim da Costa Lima em frente ao 39º BPM, nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Joaquim da Costa Lima",
+     "lon": -43.325038,
+     "lat": -22.714638,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Engenho de Dentro",
+     "cidade": "Rio de Janeiro",
+     "texto": "LINHA AMARELA entre a saída 3 e a saída 4, sentido Av Brasil.",
+     "cancelada": false,
+     "via": "LINHA AMARELA",
+     "lon": -43.292986,
+     "lat": -22.887202,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "",
+     "cidade": "São João de Meriti",
+     "texto": "Rua Gessyr Gonçalves Fontes em frente a Igreja de São João Batista, na Praça da Matriz.",
+     "cancelada": false,
+     "via": "Rua Gessyr Gonçalves Fontes",
+     "lon": -43.370379,
+     "lat": -22.80262,
      "precisao": "via"
     }
    ]

@@ -490,5 +490,29 @@
   "lon": -42.9439396,
   "nome": "Avenida Gilberto de Carvalho, Calaboca, Inoã, Maricá, Rio de Janeiro, Região Sudeste, 24944-256, Brasil",
   "t": 1797639020075
+ },
+ "o|Alameda Barão de Nova Friburgo, Nova Friburgo, RJ, Brasil": {
+  "lat": -22.2964023,
+  "lon": -42.5442895,
+  "nome": "Alameda Barão de Cerro Largo, Parque São Clemente, Olaria, Nova Friburgo, Rio de Janeiro, Região Sudeste, 28625-180, Brasil",
+  "t": 1797640819327
+ },
+ "o|Av Joaquim da Costa Lima, Belford Roxo, RJ, Brasil": {
+  "lat": -22.7146382,
+  "lon": -43.3250379,
+  "nome": "Avenida Joaquim da Costa Lima, Lote XV, Parque dos Ferreiras, Belford Roxo, Rio de Janeiro, Região Sudeste, 25045-366, Brasil",
+  "t": 1797640819899
+ },
+ "o|LINHA AMARELA, Engenho de Dentro, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8872018,
+  "lon": -43.2929858,
+  "nome": "Linha Amarela, Engenho de Dentro, Rio de Janeiro, Região Sudeste, 20771-004, Brasil",
+  "t": 1797640820965
+ },
+ "o|Rua Gessyr Gonçalves Fontes, São João de Meriti, RJ, Brasil": {
+  "lat": -22.8026197,
+  "lon": -43.3703795,
+  "nome": "Rua Gessyr Gonçalves Fontes, Centro, São João de Meriti, Rio de Janeiro, Região Sudeste, 25520-570, Brasil",
+  "t": 1797640822450
  }
 }

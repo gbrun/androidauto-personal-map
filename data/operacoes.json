@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-19T00:40:22.451Z",
- "verificadoEm": "2026-12-19T00:50:20.970Z",
+ "geradoEm": "2026-12-19T01:00:23.657Z",
+ "verificadoEm": "2026-12-19T01:00:23.657Z",
  "dias": [
   {
    "data": "2026-12-18",
@@ -83,6 +83,28 @@
      "via": "Rua Gessyr Gonçalves Fontes",
      "lon": -43.370379,
      "lat": -22.80262,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "",
+     "cidade": "São João de Meriti",
+     "texto": "Av Automóvel Clube em frente ao 21º BPM, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Automóvel Clube",
+     "lon": -43.364388,
+     "lat": -22.790248,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av das Américas nas duas pistas em frente ao Shopping Downtown, sentido Recreio.",
+     "cancelada": false,
+     "via": "Av das Américas",
+     "lon": -43.344396,
+     "lat": -23.000493,
      "precisao": "via"
     }
    ]

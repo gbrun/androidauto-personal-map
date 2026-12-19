@@ -514,5 +514,17 @@
   "lon": -43.3703795,
   "nome": "Rua Gessyr Gonçalves Fontes, Centro, São João de Meriti, Rio de Janeiro, Região Sudeste, 25520-570, Brasil",
   "t": 1797640822450
+ },
+ "o|Av Automóvel Clube, São João de Meriti, RJ, Brasil": {
+  "lat": -22.7902483,
+  "lon": -43.3643881,
+  "nome": "Avenida Automóvel Clube, Jardim José Bonifácio, São João de Meriti, Rio de Janeiro, Região Sudeste, 25565-172, Brasil",
+  "t": 1797642022354
+ },
+ "o|Av das Américas, Barra da Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0004933,
+  "lon": -43.3443957,
+  "nome": "Avenida das Américas, Barra da Tijuca, Rio de Janeiro, Região Sudeste, 22631-002, Brasil",
+  "t": 1797642023655
  }
 }

@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T00:50:36.034Z",
- "verificadoEm": "2026-12-20T01:10:35.993Z",
+ "geradoEm": "2026-12-20T01:20:39.281Z",
+ "verificadoEm": "2026-12-20T01:20:39.281Z",
  "dias": [
   {
    "data": "2026-12-19",
@@ -72,6 +72,28 @@
      "via": "Av Expedicionário José Amaro",
      "lon": -43.294093,
      "lat": -22.773334,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Freguesia-Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Tirol na esquina da Rua Antônio Cordeiro em frente a Droga Raia, sentido Estrada do Bananal.",
+     "cancelada": false,
+     "via": "Rua Tirol",
+     "lon": -43.338983,
+     "lat": -22.940484,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "",
+     "cidade": "Niterói",
+     "texto": "Av Jansen de Melo em frente ao 12º BPM e a Concessionária Hyundai, parando nos 2 sentidos",
+     "cancelada": false,
+     "via": "Av Jansen de Melo",
+     "lon": -43.115309,
+     "lat": -22.885345,
      "precisao": "via"
     }
    ]

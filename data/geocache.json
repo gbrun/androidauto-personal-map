@@ -403,11 +403,11 @@
  },
  "o|Rua Xavier Curado, Campos dos Afonsos, Rio de Janeiro, RJ, Brasil": {
   "miss": true,
-  "t": 1797470005676
+  "t": 1797729636877
  },
  "o|Campos dos Afonsos, Rio de Janeiro, RJ, Brasil": {
   "miss": true,
-  "t": 1797470006570
+  "t": 1797729637704
  },
  "o|Av. Dr. Plínio Casado, Duque de Caxias, RJ, Brasil": {
   "lat": -22.7866875,
@@ -417,7 +417,7 @@
  },
  "o|Av. Governador Roberto Silveira, Praia de Mauá, Magé, RJ, Brasil": {
   "miss": true,
-  "t": 1797470009026
+  "t": 1797729639280
  },
  "o|Praia de Mauá, Magé, RJ, Brasil": {
   "lat": -22.7060644,
@@ -580,5 +580,17 @@
   "lon": -43.2940928,
   "nome": "Avenida Expedicionário José Amaro, Itatiaia, Vila São Luiz, Duque de Caxias, Rio de Janeiro, Região Sudeste, 25065-100, Brasil",
   "t": 1797727836032
+ },
+ "o|Rua Tirol, Freguesia-Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.940484,
+  "lon": -43.3389828,
+  "nome": "Rua Tirol, Freguesia (Jacarepaguá), Rio de Janeiro, Região Sudeste, 22750-008, Brasil",
+  "t": 1797729634780
+ },
+ "o|Av Jansen de Melo, Niterói, RJ, Brasil": {
+  "lat": -22.8853451,
+  "lon": -43.1153092,
+  "nome": "Avenida Jansen de Melo, Centro, Região Praias da Baía, Niterói, Rio de Janeiro, Região Sudeste, 24030-220, Brasil",
+  "t": 1797729635776
  }
 }

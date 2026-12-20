@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T23:10:37.287Z",
- "verificadoEm": "2026-12-20T23:20:38.522Z",
+ "geradoEm": "2026-12-20T23:30:44.393Z",
+ "verificadoEm": "2026-12-20T23:30:44.393Z",
  "dias": [
   {
    "data": "2026-12-20",
@@ -34,11 +34,11 @@
      "n": 3,
      "bairro": "Lagoa",
      "cidade": "Rio de Janeiro",
-     "texto": "Av Borges de Medeiros em frente a Igreja de Vidro e ao Hospital da Lagoa, parando nos 2 sentidos.",
+     "texto": "Av Lineu de Paula Machado em frente ao Hospital da Lagoa e a Hípica, parando nos 2 sentidos.",
      "cancelada": false,
-     "via": "Av Borges de Medeiros",
-     "lon": -43.204251,
-     "lat": -22.961832,
+     "via": "Av Lineu de Paula Machado",
+     "lon": -43.217248,
+     "lat": -22.96538,
      "precisao": "via"
     },
     {
@@ -61,6 +61,28 @@
      "via": "Av Dom Helder Câmara",
      "lon": -43.278722,
      "lat": -22.885422,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "",
+     "cidade": "São João de Meriti",
+     "texto": "Av Automóvel Clube em frente a Yamaha Motos na Praça Gil, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Automóvel Clube",
+     "lon": -43.364388,
+     "lat": -22.790248,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "",
+     "cidade": "Nova Iguaçu",
+     "texto": "Via Light esquina da Av Nilo Peçanha em frente ao Banco Santander, sentido Comendador Soares",
+     "cancelada": false,
+     "via": "Via Light",
+     "lon": -43.449587,
+     "lat": -22.757097,
      "precisao": "via"
     }
    ]

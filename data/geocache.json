@@ -636,5 +636,17 @@
   "lon": -43.278722,
   "nome": "Avenida Dom Hélder Câmara, Cachambi, Rio de Janeiro, Região Sudeste, 20771-580, Brasil",
   "t": 1797808237285
+ },
+ "o|Av Lineu de Paula Machado, Lagoa, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9653803,
+  "lon": -43.2172478,
+  "nome": "Avenida Lineu de Paula Machado, Lagoa, Rio de Janeiro, Região Sudeste, 22470-130, Brasil",
+  "t": 1797809442615
+ },
+ "o|Via Light, Nova Iguaçu, RJ, Brasil": {
+  "lat": -22.7570973,
+  "lon": -43.4495874,
+  "nome": "Via Light, Centro, Nova Iguaçu, Rio de Janeiro, Região Sudeste, 26210-012, Brasil",
+  "t": 1797809444392
  }
 }

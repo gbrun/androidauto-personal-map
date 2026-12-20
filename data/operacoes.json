@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T02:30:43.420Z",
- "verificadoEm": "2026-12-20T02:50:38.318Z",
+ "geradoEm": "2026-12-20T03:01:06.166Z",
+ "verificadoEm": "2026-12-20T03:01:06.166Z",
  "dias": [
   {
    "data": "2026-12-19",
@@ -653,111 +653,6 @@
      "lon": -43.3996,
      "lat": -22.7636,
      "precisao": "bairro"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-13",
-   "rotulo": "Domingo",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Recreio dos Bandeirantes",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av das Américas após a Av Guiomar de Novaes em frente a Concessionária Toyota, sentido Barra da Tijuca.",
-     "cancelada": false,
-     "via": "Av das Américas",
-     "lon": -43.491195,
-     "lat": -23.020747,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "Ponta Negra",
-     "cidade": "Maricá",
-     "texto": "Rua São Pedro Apóstolo em frente ao DPO de Ponta Negra, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua São Pedro Apóstolo",
-     "lon": -42.697773,
-     "lat": -22.947037,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "",
-     "cidade": "Guapimirim",
-     "texto": "Av Dedo de Deus em frente ao Supermercado Rede Economia, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Dedo de Deus",
-     "lon": -42.989468,
-     "lat": -22.532248,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "",
-     "cidade": "Vassouras",
-     "texto": "Av Sebastião Manoel Furtado em frente ao Bob's no Posto Shell, na entrada principal de Vassouras parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Sebastião Manoel Furtado",
-     "lon": -43.592331,
-     "lat": -22.370647,
-     "precisao": "bairro"
-    },
-    {
-     "n": 5,
-     "bairro": "Vicente de Carvalho",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Vicente de Carvalho, em frente ao Carioca Shopping, sentido Irajá.",
-     "cancelada": false,
-     "via": "Av. Vicente de Carvalho",
-     "lon": -43.318963,
-     "lat": -22.853397,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "Engenho Novo",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Maria Antônia, esquina com Rua General Belegarde, parando nas duas vias.",
-     "cancelada": false,
-     "via": "Rua Maria Antônia",
-     "lon": -43.273464,
-     "lat": -22.908034,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Santa Cruz",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Padre Guilherme Decaminada, no retorno em frente ao Condomínio Verona, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av. Padre Guilherme Decaminada",
-     "lon": -43.679564,
-     "lat": -22.899544,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Laranjeiras",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Soares Cabral na subida do Viaduto Jardel Filho em frente à Clínica Ênio Serra, sentido Flamengo.",
-     "cancelada": false,
-     "via": "Rua Soares Cabral",
-     "lon": -43.187139,
-     "lat": -22.93485,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "Leblon",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Delfim Moreira na esquina da Av. Visconde de Albuquerque na subida da Av. Niemeyer, parando nos 2 sentidos",
-     "cancelada": false,
-     "via": "Av. Delfim Moreira",
-     "lon": -43.225838,
-     "lat": -22.987828,
-     "precisao": "via"
     }
    ]
   }

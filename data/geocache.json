@@ -624,5 +624,11 @@
   "lon": -43.6723936,
   "nome": "Rua Felipe Cardoso, Rollas, Santa Cruz, Rio de Janeiro, Região Sudeste, 23520-572, Brasil",
   "t": 1797804039347
+ },
+ "o|Av Borges de Medeiros, Lagoa, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9618321,
+  "lon": -43.204251,
+  "nome": "Avenida Borges de Medeiros, Lagoa, Rio de Janeiro, Região Sudeste, 22471-350, Brasil",
+  "t": 1797805837404
  }
 }

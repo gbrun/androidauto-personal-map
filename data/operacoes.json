@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T22:00:39.348Z",
- "verificadoEm": "2026-12-20T22:20:32.406Z",
+ "geradoEm": "2026-12-20T22:30:37.406Z",
+ "verificadoEm": "2026-12-20T22:30:37.406Z",
  "dias": [
   {
    "data": "2026-12-20",
@@ -28,6 +28,17 @@
      "via": "Rua Felipe Cardoso",
      "lon": -43.672394,
      "lat": -22.931756,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Lagoa",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Borges de Medeiros em frente a Igreja de Vidro e ao Hospital da Lagoa, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Borges de Medeiros",
+     "lon": -43.204251,
+     "lat": -22.961832,
      "precisao": "via"
     }
    ]

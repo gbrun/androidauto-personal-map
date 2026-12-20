@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T00:20:42.061Z",
- "verificadoEm": "2026-12-20T00:40:36.492Z",
+ "geradoEm": "2026-12-20T00:50:36.034Z",
+ "verificadoEm": "2026-12-20T00:50:36.034Z",
  "dias": [
   {
    "data": "2026-12-19",
@@ -50,6 +50,28 @@
      "via": "Rua Ângelo Dantas",
      "lon": -43.330104,
      "lat": -22.881396,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Botafogo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Lauro Sodré em frente ao Shopping Rio Sul, sentido Copacabana.",
+     "cancelada": false,
+     "via": "Av Lauro Sodré",
+     "lon": -43.17875,
+     "lat": -22.954139,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "",
+     "cidade": "Duque de Caxias",
+     "texto": "Av Expedicionário José Amaro entre o Carrefour da Vila São Luiz e o Rei do Cozido, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Expedicionário José Amaro",
+     "lon": -43.294093,
+     "lat": -22.773334,
      "precisao": "via"
     }
    ]

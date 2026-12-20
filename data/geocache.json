@@ -568,5 +568,17 @@
   "lon": -43.3301043,
   "nome": "Rua Angelo Dantas, Cascadura, Rio de Janeiro, Região Sudeste, 21311-050, Brasil",
   "t": 1797726042059
+ },
+ "o|Av Lauro Sodré, Botafogo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9541393,
+  "lon": -43.17875,
+  "nome": "Avenida Lauro Sodré, Botafogo, Rio de Janeiro, Região Sudeste, 22290-050, Brasil",
+  "t": 1797727835000
+ },
+ "o|Av Expedicionário José Amaro, Duque de Caxias, RJ, Brasil": {
+  "lat": -22.7733336,
+  "lon": -43.2940928,
+  "nome": "Avenida Expedicionário José Amaro, Itatiaia, Vila São Luiz, Duque de Caxias, Rio de Janeiro, Região Sudeste, 25065-100, Brasil",
+  "t": 1797727836032
  }
 }

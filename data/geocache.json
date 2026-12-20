@@ -630,5 +630,11 @@
   "lon": -43.204251,
   "nome": "Avenida Borges de Medeiros, Lagoa, Rio de Janeiro, Região Sudeste, 22471-350, Brasil",
   "t": 1797805837404
+ },
+ "o|Av Dom Helder Câmara, Cachambi, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8854223,
+  "lon": -43.278722,
+  "nome": "Avenida Dom Hélder Câmara, Cachambi, Rio de Janeiro, Região Sudeste, 20771-580, Brasil",
+  "t": 1797808237285
  }
 }

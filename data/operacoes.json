@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-19T23:40:46.553Z",
- "verificadoEm": "2026-12-20T00:10:33.719Z",
+ "geradoEm": "2026-12-20T00:20:42.061Z",
+ "verificadoEm": "2026-12-20T00:20:42.061Z",
  "dias": [
   {
    "data": "2026-12-19",
@@ -29,6 +29,28 @@
      "lon": -44.1263,
      "lat": -22.500176,
      "precisao": "bairro"
+    },
+    {
+     "n": 3,
+     "bairro": "Ponte das Garças",
+     "cidade": "Três Rios",
+     "texto": "Av Zoelo Sola próximo ao Pórtico e à Ponte das Garças, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Zoelo Sola",
+     "lon": -43.177,
+     "lat": -22.12291,
+     "precisao": "bairro"
+    },
+    {
+     "n": 4,
+     "bairro": "Cascadura",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Ângelo Dantas na descida do Viaduto em frente ao Motel Classic, sentido Madureira.",
+     "cancelada": false,
+     "via": "Rua Ângelo Dantas",
+     "lon": -43.330104,
+     "lat": -22.881396,
+     "precisao": "via"
     }
    ]
   },

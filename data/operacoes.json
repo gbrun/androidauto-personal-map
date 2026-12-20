@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T01:20:39.281Z",
- "verificadoEm": "2026-12-20T02:20:45.776Z",
+ "geradoEm": "2026-12-20T02:30:43.420Z",
+ "verificadoEm": "2026-12-20T02:30:43.420Z",
  "dias": [
   {
    "data": "2026-12-19",
@@ -89,12 +89,45 @@
      "n": 8,
      "bairro": "",
      "cidade": "Niterói",
-     "texto": "Av Jansen de Melo em frente ao 12º BPM e a Concessionária Hyundai, parando nos 2 sentidos",
+     "texto": "Av Jansen de Melo em frente ao 12º BPM e a Concessionária Hyundai, parando nos 2 sentidos.",
      "cancelada": false,
      "via": "Av Jansen de Melo",
      "lon": -43.115309,
      "lat": -22.885345,
      "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Penedo",
+     "cidade": "Itatiaia",
+     "texto": "Av Casa das Pedras em frente ao Posto Shell no Portal de Penedo, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Casa das Pedras",
+     "lon": -44.516079,
+     "lat": -22.441486,
+     "precisao": "via"
+    },
+    {
+     "n": 10,
+     "bairro": "Recreio dos Bandeirantes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Pedro Moura logo após a saída da Praia da Reserva, antes da antiga Ponte de Madeira, com a Av Lúcio Costa fechada no sentido Pontal, sentido Av das Américas.",
+     "cancelada": false,
+     "via": "Av Pedro Moura logo",
+     "lon": -43.463402,
+     "lat": -23.018515,
+     "precisao": "bairro"
+    },
+    {
+     "n": 11,
+     "bairro": "São Conrado",
+     "cidade": "Rio de Janeiro",
+     "texto": "Auto Estrada Lagoa-Barra em frente ao Mercado Zona Sul e ao Posto Shell, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Auto Estrada Lagoa-Barra",
+     "lon": -43.267533,
+     "lat": -22.991359,
+     "precisao": "bairro"
     }
    ]
   },

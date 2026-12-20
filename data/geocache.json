@@ -592,5 +592,31 @@
   "lon": -43.1153092,
   "nome": "Avenida Jansen de Melo, Centro, Região Praias da Baía, Niterói, Rio de Janeiro, Região Sudeste, 24030-220, Brasil",
   "t": 1797729635776
+ },
+ "o|Av Casa das Pedras, Penedo, Itatiaia, RJ, Brasil": {
+  "lat": -22.4414863,
+  "lon": -44.5160791,
+  "nome": "Avenida Casa das Pedras, Nova Penedo, Penedo, Itatiaia, Rio de Janeiro, Região Sudeste, 27580-970, Brasil",
+  "t": 1797733838986
+ },
+ "o|Av Pedro Moura logo, Recreio dos Bandeirantes, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797733839910
+ },
+ "o|Recreio dos Bandeirantes, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0185151,
+  "lon": -43.4634021,
+  "nome": "Recreio dos Bandeirantes, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797733840997
+ },
+ "o|Auto Estrada Lagoa-Barra, São Conrado, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797733842435
+ },
+ "o|São Conrado, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9913592,
+  "lon": -43.2675329,
+  "nome": "São Conrado, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797733843419
  }
 }

@@ -618,5 +618,11 @@
   "lon": -43.2675329,
   "nome": "São Conrado, Rio de Janeiro, Região Sudeste, Brasil",
   "t": 1797733843419
+ },
+ "o|Rua Felipe Cardoso, Santa Cruz, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.931756,
+  "lon": -43.6723936,
+  "nome": "Rua Felipe Cardoso, Rollas, Santa Cruz, Rio de Janeiro, Região Sudeste, 23520-572, Brasil",
+  "t": 1797804039347
  }
 }

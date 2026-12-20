@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T21:00:35.912Z",
- "verificadoEm": "2026-12-20T21:50:37.463Z",
+ "geradoEm": "2026-12-20T22:00:39.348Z",
+ "verificadoEm": "2026-12-20T22:00:39.348Z",
  "dias": [
   {
    "data": "2026-12-20",
@@ -17,6 +17,17 @@
      "via": "Av Alfredo Balthazar da Silveira",
      "lon": -43.439942,
      "lat": -23.008819,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Santa Cruz",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Felipe Cardoso após o Supermercado Guanabara em frente ao Material de Construção Bons Vizinhos, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Felipe Cardoso",
+     "lon": -43.672394,
+     "lat": -22.931756,
      "precisao": "via"
     }
    ]

@@ -1,9 +1,26 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T03:01:06.166Z",
- "verificadoEm": "2026-12-20T10:51:43.116Z",
+ "geradoEm": "2026-12-20T21:00:35.912Z",
+ "verificadoEm": "2026-12-20T21:00:35.912Z",
  "dias": [
+  {
+   "data": "2026-12-20",
+   "rotulo": "Domingo",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Recreio dos Bandeirantes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Alfredo Balthazar da Silveira entre o Shopping Barra World e o Santuário de Fátima, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Alfredo Balthazar da Silveira",
+     "lon": -43.439942,
+     "lat": -23.008819,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-19",
    "rotulo": "Sábado",

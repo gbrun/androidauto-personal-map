@@ -1,9 +1,26 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-21T03:00:35.452Z",
- "verificadoEm": "2026-12-21T07:17:38.323Z",
+ "geradoEm": "2026-12-21T21:00:42.981Z",
+ "verificadoEm": "2026-12-21T21:00:42.981Z",
  "dias": [
+  {
+   "data": "2026-12-21",
+   "rotulo": "Segunda-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Ipanema",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Vieira Souto antes da entrada para a Rua Francisco Otaviano, parando nos 2 sentidos. (MONTADA AS 15:30h)",
+     "cancelada": false,
+     "via": "Av Vieira Souto",
+     "lon": -43.195383,
+     "lat": -22.987708,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-20",
    "rotulo": "Domingo",

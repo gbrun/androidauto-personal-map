@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-21T00:24:38.633Z",
- "verificadoEm": "2026-12-21T02:50:31.061Z",
+ "geradoEm": "2026-12-21T03:00:35.452Z",
+ "verificadoEm": "2026-12-21T03:00:35.452Z",
  "dias": [
   {
    "data": "2026-12-20",
@@ -653,111 +653,6 @@
      "lon": -43.360948,
      "lat": -22.773989,
      "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-14",
-   "rotulo": "Segunda-feira",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "",
-     "cidade": "Paracambi",
-     "texto": "Estrada Paracambi-Vassouras entre o Trem Bão de Minas e o Posto do Detran, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada Paracambi-Vassouras",
-     "lon": -43.697378,
-     "lat": -22.603092,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "",
-     "cidade": "Itaboraí",
-     "texto": "Av Vinte e Dois de Maio em frente ao Banco Itaú, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Vinte e Dois de Maio",
-     "lon": -42.857403,
-     "lat": -22.746834,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Sulacap",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Marechal Fontenele em frente a 33ª DP e ao Carrefour, parando nos dois sentidos.",
-     "cancelada": false,
-     "via": "Av Marechal Fontenele",
-     "lon": -43.392997,
-     "lat": -22.89568,
-     "precisao": "bairro"
-    },
-    {
-     "n": 4,
-     "bairro": "Copacabana",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Pompeu Loureiro na Praça Eugênio Jardim em frente a estação do Metrô do Cantagalo, sentido Lagoa.",
-     "cancelada": false,
-     "via": "Rua Pompeu Loureiro",
-     "lon": -43.192907,
-     "lat": -22.974306,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua São Francisco Xavier entre o Colégio Militar e o Colégio Pedro II, sentido Largo da Segunda Feira.",
-     "cancelada": false,
-     "via": "Rua São Francisco Xavier",
-     "lon": -43.222132,
-     "lat": -22.921198,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "Benfica",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua São Luiz Gonzaga esquina da Rua Prefeito Olímpio de Melo em frente ao Bar do Adonis, parando nas duas vias.",
-     "cancelada": false,
-     "via": "Rua São Luiz Gonzaga",
-     "lon": -43.236496,
-     "lat": -22.898484,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Ministro Ivan Lins em frente a Churrascaria Barra Grill, sentido São Conrado.",
-     "cancelada": false,
-     "via": "Av Ministro Ivan Lins",
-     "lon": -43.301075,
-     "lat": -23.010924,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Gávea",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Padre Leonel Franca, após a Praça Sibélius entre a PUC e o Planetário, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av. Padre Leonel Franca",
-     "lon": -43.230049,
-     "lat": -22.979328,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "",
-     "cidade": "Belford Roxo",
-     "texto": "Av. Jorge Júlio da Costa dos Santos, em frente ao Atacadão (antigo Carrefour), parando nos 2 sentidos",
-     "cancelada": false,
-     "via": "Av. Jorge Júlio da Costa dos Santos",
-     "lon": -43.3996,
-     "lat": -22.7636,
-     "precisao": "bairro"
     }
    ]
   }

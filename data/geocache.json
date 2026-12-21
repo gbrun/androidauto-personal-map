@@ -654,5 +654,21 @@
   "lon": -44.0887728,
   "nome": "Avenida Amaral Peixoto, Centro Velho, Centro, São João, Volta Redonda, Rio de Janeiro, Região Sudeste, 27253-410, Brasil",
   "t": 1797812678631
+ },
+ "o|Rua Itapera, Vista Alegre, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1797897042506
+ },
+ "o|Vista Alegre, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8296244,
+  "lon": -43.3151276,
+  "nome": "Vista Alegre, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797897043636
+ },
+ "o|Rua Senador Vergueiro, Flamengo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9373432,
+  "lon": -43.1759334,
+  "nome": "Rua Senador Vergueiro, Flamengo, Rio de Janeiro, Região Sudeste, 22230-000, Brasil",
+  "t": 1797897044612
  }
 }

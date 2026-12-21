@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-21T21:00:42.981Z",
- "verificadoEm": "2026-12-21T23:40:36.940Z",
+ "geradoEm": "2026-12-21T23:50:44.647Z",
+ "verificadoEm": "2026-12-21T23:50:44.647Z",
  "dias": [
   {
    "data": "2026-12-21",
@@ -17,6 +17,39 @@
      "via": "Av Vieira Souto",
      "lon": -43.195383,
      "lat": -22.987708,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Vista Alegre",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Itapera ao lado do Shopping Via Brasil, sentido Largo de Vista Alegre.",
+     "cancelada": false,
+     "via": "Rua Itapera",
+     "lon": -43.315128,
+     "lat": -22.829624,
+     "precisao": "bairro"
+    },
+    {
+     "n": 3,
+     "bairro": "Cachambi",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Dom Helder Câmara na Cabine da PM em frente a entrada principal do Norte Shopping, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Dom Helder Câmara",
+     "lon": -43.278722,
+     "lat": -22.885422,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Flamengo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Senador Vergueiro em frente ao Planalto do Chopp na Praça José de Alencar, parando nos 2 sentidos",
+     "cancelada": false,
+     "via": "Rua Senador Vergueiro",
+     "lon": -43.175933,
+     "lat": -22.937343,
      "precisao": "via"
     }
    ]

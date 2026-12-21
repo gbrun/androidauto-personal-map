@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-20T23:30:44.393Z",
- "verificadoEm": "2026-12-21T00:11:05.913Z",
+ "geradoEm": "2026-12-21T00:24:38.633Z",
+ "verificadoEm": "2026-12-21T00:24:38.633Z",
  "dias": [
   {
    "data": "2026-12-20",
@@ -56,7 +56,7 @@
      "n": 5,
      "bairro": "Cachambi",
      "cidade": "Rio de Janeiro",
-     "texto": "Av Dom Helder Câmara na Cabine da PM em frente a entrada principal do Norte Shopping, parando nos 2 sentidos.",
+     "texto": "Av Dom Helder Câmara na subida da Rua Gandavo em frente ao Norte Shopping e a Norte Grill, parando nos 2 sentidos.",
      "cancelada": false,
      "via": "Av Dom Helder Câmara",
      "lon": -43.278722,
@@ -78,11 +78,33 @@
      "n": 7,
      "bairro": "",
      "cidade": "Nova Iguaçu",
-     "texto": "Via Light esquina da Av Nilo Peçanha em frente ao Banco Santander, sentido Comendador Soares",
+     "texto": "Via Light esquina da Av Nilo Peçanha em frente ao Banco Santander, sentido Comendador Soares.",
      "cancelada": false,
      "via": "Via Light",
      "lon": -43.449587,
      "lat": -22.757097,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Penedo",
+     "cidade": "Itatiaia",
+     "texto": "Av Casa das Pedras em frente ao Posto Shell no Portal de Penedo, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Casa das Pedras",
+     "lon": -44.516079,
+     "lat": -22.441486,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "",
+     "cidade": "Volta Redonda",
+     "texto": "Av Amaral Peixoto em frente ao Supermarket e à Light, sentido Centro.",
+     "cancelada": false,
+     "via": "Av Amaral Peixoto",
+     "lon": -44.088773,
+     "lat": -22.512542,
      "precisao": "via"
     }
    ]

@@ -648,5 +648,11 @@
   "lon": -43.4495874,
   "nome": "Via Light, Centro, Nova Iguaçu, Rio de Janeiro, Região Sudeste, 26210-012, Brasil",
   "t": 1797809444392
+ },
+ "o|Av Amaral Peixoto, Volta Redonda, RJ, Brasil": {
+  "lat": -22.5125423,
+  "lon": -44.0887728,
+  "nome": "Avenida Amaral Peixoto, Centro Velho, Centro, São João, Volta Redonda, Rio de Janeiro, Região Sudeste, 27253-410, Brasil",
+  "t": 1797812678631
  }
 }

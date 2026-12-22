@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-22T00:40:53.523Z",
- "verificadoEm": "2026-12-22T02:50:51.158Z",
+ "geradoEm": "2026-12-22T03:00:38.331Z",
+ "verificadoEm": "2026-12-22T03:00:38.331Z",
  "dias": [
   {
    "data": "2026-12-21",
@@ -641,111 +641,6 @@
      "via": "Av. Brasil",
      "lon": -43.49972,
      "lat": -22.857813,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-15",
-   "rotulo": "Terça-feira",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Centro",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Mem de Sá esquina da Rua do Senado em frente à Concessionária Mitsubishi, sentido Rua Frei Caneca.",
-     "cancelada": false,
-     "via": "Av. Mem de Sá",
-     "lon": -42.53253,
-     "lat": -22.28,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "Copacabana",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Henrique Oswald na saída do Túnel Velho, sentido Rua Santa Clara.",
-     "cancelada": false,
-     "via": "Rua Henrique Oswald",
-     "lon": -43.193162,
-     "lat": -22.96479,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Icaraí",
-     "cidade": "Niterói",
-     "texto": "Rua Lopes Trovão antes da Rua Gavião Peixoto em frente as Lojas Rener, sentido São Francisco.",
-     "cancelada": false,
-     "via": "Rua Lopes Trovão",
-     "lon": -43.105256,
-     "lat": -22.900772,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "São Cristóvão",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua São Luiz Gonzaga em frente ao Supermercado Extra no Largo da Cancela, sentido Benfica.",
-     "cancelada": false,
-     "via": "Rua São Luiz Gonzaga",
-     "lon": -43.23183,
-     "lat": -22.900571,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "Largo do Machado",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Conde de Baependi na esquina da Rua Ministro Tavares Lira antes da Praça José de Alencar, sentido Flamengo.",
-     "cancelada": false,
-     "via": "Rua Conde de Baependi",
-     "lon": -43.178549,
-     "lat": -22.930799,
-     "precisao": "bairro"
-    },
-    {
-     "n": 6,
-     "bairro": "Vila Valqueire",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada Intendente Magalhães em frente ao Habib's e à Garagem da Novacap, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada Intendente Magalhães",
-     "lon": -43.36928,
-     "lat": -22.87732,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Curicica-Jacarepaguá",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Salvador Allende na subida da TransOlímpica em frente ao Condomínio Minha Praia, sentido Av. Brasil.",
-     "cancelada": false,
-     "via": "Av. Salvador Allende",
-     "lon": -43.392641,
-     "lat": -22.960734,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Ayrton Senna nas duas pistas entre a Churrascaria Rio Brasa e a Concessionária Megafor, sentido Praia.",
-     "cancelada": false,
-     "via": "Av. Ayrton Senna",
-     "lon": -43.364365,
-     "lat": -23.001695,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "Vilar dos Teles",
-     "cidade": "São João de Meriti",
-     "texto": "Av. Automóvel Clube entre o Prezunic e a Drogaria Pacheco, sentido Lote XV.",
-     "cancelada": false,
-     "via": "Av. Automóvel Clube",
-     "lon": -43.360948,
-     "lat": -22.773989,
      "precisao": "via"
     }
    ]

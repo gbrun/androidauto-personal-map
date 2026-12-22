@@ -535,7 +535,7 @@
  },
  "o|Via Expressa, Olaria, Nova Friburgo, RJ, Brasil": {
   "miss": true,
-  "t": 1797723643280
+  "t": 1797983434905
  },
  "o|Olaria, Nova Friburgo, RJ, Brasil": {
   "lat": -22.3045957,
@@ -545,7 +545,7 @@
  },
  "o|Av Sávio Gama, Retiro, Volta Redonda, RJ, Brasil": {
   "miss": true,
-  "t": 1797723645529
+  "t": 1797983436114
  },
  "o|Retiro, Volta Redonda, RJ, Brasil": {
   "lat": -22.5001758,
@@ -712,5 +712,11 @@
   "lon": -43.4516104,
   "nome": "Rua Francisco Real, Padre Miguel, Rio de Janeiro, Região Sudeste, Brasil",
   "t": 1797982239509
+ },
+ "o|Viaduto São João-Caxias, São João de Meriti, RJ, Brasil": {
+  "lat": -22.8002611,
+  "lon": -43.3539415,
+  "nome": "Viaduto São João-Caxias, Jardim José Bonifácio, São João de Meriti, Rio de Janeiro, Região Sudeste, 25515-420, Brasil",
+  "t": 1797983433700
  }
 }

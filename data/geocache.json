@@ -670,5 +670,17 @@
   "lon": -43.1759334,
   "nome": "Rua Senador Vergueiro, Flamengo, Rio de Janeiro, Região Sudeste, 22230-000, Brasil",
   "t": 1797897044612
+ },
+ "o|Rua Francisco Portela, São Gonçalo, RJ, Brasil": {
+  "lat": -22.832259,
+  "lon": -43.0720691,
+  "nome": "Rua Francisco Portela, Patronato, Neves, São Gonçalo, Rio de Janeiro, Região Sudeste, 24435-260, Brasil",
+  "t": 1797898238113
+ },
+ "o|Av Abílio Augusto Távora, Nova Iguaçu, RJ, Brasil": {
+  "lat": -22.7603221,
+  "lon": -43.4718624,
+  "nome": "Avenida Abílio Augusto Távora, Bairro Faculdade, Bairro da Luz, Nova Iguaçu, Rio de Janeiro, Região Sudeste, 26260-050, Brasil",
+  "t": 1797898239053
  }
 }

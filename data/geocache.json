@@ -682,5 +682,17 @@
   "lon": -43.4718624,
   "nome": "Avenida Abílio Augusto Távora, Bairro Faculdade, Bairro da Luz, Nova Iguaçu, Rio de Janeiro, Região Sudeste, 26260-050, Brasil",
   "t": 1797898239053
+ },
+ "o|Estrada Caetano Monteiro, Maria Paula, Niterói, RJ, Brasil": {
+  "lat": -22.8830186,
+  "lon": -43.0307173,
+  "nome": "Estrada Caetano Monteiro, Maria Paula, Niterói, Rio de Janeiro, Região Sudeste, 24325-090, Brasil",
+  "t": 1797900052380
+ },
+ "o|Estrada da Pedra, Santa Cruz, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9396624,
+  "lon": -43.6660543,
+  "nome": "Estrada da Pedra, Cesarão, Santa Cruz, Rio de Janeiro, Região Sudeste, 23595-330, Brasil",
+  "t": 1797900053520
  }
 }

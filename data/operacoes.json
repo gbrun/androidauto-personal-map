@@ -1,24 +1,13 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-22T00:10:39.055Z",
- "verificadoEm": "2026-12-22T00:31:14.508Z",
+ "geradoEm": "2026-12-22T00:40:53.523Z",
+ "verificadoEm": "2026-12-22T00:40:53.523Z",
  "dias": [
   {
    "data": "2026-12-21",
    "rotulo": "Segunda-feira",
    "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Ipanema",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Vieira Souto antes da entrada para a Rua Francisco Otaviano, parando nos 2 sentidos. (MONTADA AS 15:30h)",
-     "cancelada": false,
-     "via": "Av Vieira Souto",
-     "lon": -43.195383,
-     "lat": -22.987708,
-     "precisao": "via"
-    },
     {
      "n": 2,
      "bairro": "Vista Alegre",
@@ -72,6 +61,39 @@
      "via": "Av Abílio Augusto Távora",
      "lon": -43.471862,
      "lat": -22.760322,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Maria Paula",
+     "cidade": "Niterói",
+     "texto": "Estrada Caetano Monteiro antes do DPO do Trevo de Maria Paula na altura da Subestação da Enel, nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada Caetano Monteiro",
+     "lon": -43.030717,
+     "lat": -22.883019,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Santa Cruz",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada da Pedra na altura do Clube Campestre, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada da Pedra",
+     "lon": -43.666054,
+     "lat": -22.939662,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av das Américas nas duas pistas em frente à Cidade das Artes, sentido São Conrado.",
+     "cancelada": false,
+     "via": "Av das Américas",
+     "lon": -43.344396,
+     "lat": -23.000493,
      "precisao": "via"
     }
    ]

@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-22T21:00:44.457Z",
- "verificadoEm": "2026-12-22T23:20:34.733Z",
+ "geradoEm": "2026-12-22T23:30:39.548Z",
+ "verificadoEm": "2026-12-22T23:30:39.548Z",
  "dias": [
   {
    "data": "2026-12-22",
@@ -17,6 +17,28 @@
      "via": "Av Edison Passos",
      "lon": -43.260302,
      "lat": -22.949285,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "São Francisco Xavier",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Marechal Rondon em frente à Concessionária Recreio, sentido Maracanã.",
+     "cancelada": false,
+     "via": "Av Marechal Rondon",
+     "lon": -43.240521,
+     "lat": -22.906385,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Padre Miguel",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Francisco Real em frente ao McDonald's e a Imports, sentido Realengo.",
+     "cancelada": false,
+     "via": "Rua Francisco Real",
+     "lon": -43.45161,
+     "lat": -22.883166,
      "precisao": "via"
     }
    ]

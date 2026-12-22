@@ -700,5 +700,17 @@
   "lon": -43.2603021,
   "nome": "Avenida Edison Passos, Alto da Boa Vista, Rio de Janeiro, Região Sudeste, 20531-080, Brasil",
   "t": 1797973244455
+ },
+ "o|Av Marechal Rondon, São Francisco Xavier, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9063849,
+  "lon": -43.2405213,
+  "nome": "Avenida Marechal Rondon, São Francisco Xavier, Rio de Janeiro, Região Sudeste, 20550-011, Brasil",
+  "t": 1797982238735
+ },
+ "o|Rua Francisco Real, Padre Miguel, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8831664,
+  "lon": -43.4516104,
+  "nome": "Rua Francisco Real, Padre Miguel, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1797982239509
  }
 }

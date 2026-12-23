@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-22T23:50:36.115Z",
- "verificadoEm": "2026-12-23T00:00:45.948Z",
+ "geradoEm": "2026-12-23T00:11:18.550Z",
+ "verificadoEm": "2026-12-23T00:11:18.550Z",
  "dias": [
   {
    "data": "2026-12-22",
@@ -45,7 +45,7 @@
      "n": 4,
      "bairro": "Barra da Tijuca",
      "cidade": "Rio de Janeiro",
-     "texto": "Av das Américas em frente a Unimed e ao Downtown, sentido São Conrado.",
+     "texto": "Av das Américas em frente a Unimed e ao Downtown nas duas pistas, sentido São Conrado.",
      "cancelada": false,
      "via": "Av das Américas",
      "lon": -43.344396,
@@ -61,6 +61,39 @@
      "via": "Viaduto São João-Caxias",
      "lon": -43.353941,
      "lat": -22.800261,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "",
+     "cidade": "Belford Roxo",
+     "texto": "Rua José Hadad em frente a Cabine da PM na Praça Eliaquim Batista, sentido Miguel Couto.",
+     "cancelada": false,
+     "via": "Rua José Hadad",
+     "lon": -43.3996,
+     "lat": -22.7636,
+     "precisao": "bairro"
+    },
+    {
+     "n": 7,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Barata Ribeiro esquina com a Rua Figueiredo de Magalhães, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua Barata Ribeiro",
+     "lon": -43.183459,
+     "lat": -22.96716,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "",
+     "cidade": "São Gonçalo",
+     "texto": "Av Presidente Kennedy em frente à Ponte Seca / Praça da Ponte Seca, sentido Alcântara.",
+     "cancelada": false,
+     "via": "Av Presidente Kennedy",
+     "lon": -43.034986,
+     "lat": -22.819448,
      "precisao": "via"
     }
    ]

@@ -718,5 +718,21 @@
   "lon": -43.3539415,
   "nome": "Viaduto São João-Caxias, Jardim José Bonifácio, São João de Meriti, Rio de Janeiro, Região Sudeste, 25515-420, Brasil",
   "t": 1797983433700
+ },
+ "o|Rua José Hadad, Belford Roxo, RJ, Brasil": {
+  "miss": true,
+  "t": 1797984676339
+ },
+ "o|Rua Barata Ribeiro, Copacabana, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9671598,
+  "lon": -43.1834588,
+  "nome": "Rua Barata Ribeiro, Copacabana, Rio de Janeiro, Região Sudeste, 22040-010, Brasil",
+  "t": 1797984677446
+ },
+ "o|Av Presidente Kennedy, São Gonçalo, RJ, Brasil": {
+  "lat": -22.8194482,
+  "lon": -43.0349858,
+  "nome": "Avenida Presidente Kennedy, Estrela do Norte, São Gonçalo, Rio de Janeiro, Região Sudeste, 24445-540, Brasil",
+  "t": 1797984678549
  }
 }

@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-23T21:00:38.479Z",
- "verificadoEm": "2026-12-23T23:20:30.586Z",
+ "geradoEm": "2026-12-23T23:31:09.342Z",
+ "verificadoEm": "2026-12-23T23:31:09.342Z",
  "dias": [
   {
    "data": "2026-12-23",
@@ -18,6 +18,28 @@
      "lon": -43.371583,
      "lat": -22.953173,
      "precisao": "bairro"
+    },
+    {
+     "n": 2,
+     "bairro": "Marechal Hermes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua João Vicente entre a FAETEC e a Rio Luz, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua João Vicente",
+     "lon": -43.366683,
+     "lat": -22.863108,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "",
+     "cidade": "Itaboraí",
+     "texto": "Av Vinte e Dois de Maio em frente a Agência dos Correios, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Vinte e Dois de Maio",
+     "lon": -42.857403,
+     "lat": -22.746834,
+     "precisao": "via"
     }
    ]
   },

@@ -750,5 +750,11 @@
   "lon": -43.3715825,
   "nome": "Jacarepaguá, Rio de Janeiro, Região Sudeste, Brasil",
   "t": 1798059638477
+ },
+ "o|Rua João Vicente, Marechal Hermes, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.863108,
+  "lon": -43.3666825,
+  "nome": "Rua João Vicente, Marechal Hermes, Rio de Janeiro, Região Sudeste, 21331-260, Brasil",
+  "t": 1798068669341
  }
 }

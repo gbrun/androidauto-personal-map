@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-23T00:31:29.125Z",
- "verificadoEm": "2026-12-23T02:50:36.042Z",
+ "geradoEm": "2026-12-23T03:00:35.495Z",
+ "verificadoEm": "2026-12-23T03:00:35.495Z",
  "dias": [
   {
    "data": "2026-12-22",
@@ -619,122 +619,6 @@
      "via": "Av. Padre Leonel Franca",
      "lon": -43.230049,
      "lat": -22.979328,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-16",
-   "rotulo": "Quarta-feira",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Embaixador Abelardo Bueno nas duas pistas antes do Shopping Metropolitano em frente à Perinatal, sentido Rio Centro.",
-     "cancelada": false,
-     "via": "Av. Embaixador Abelardo Bueno",
-     "lon": -43.38229,
-     "lat": -22.973481,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "Laranjeiras",
-     "cidade": "Rio de Janeiro",
-     "texto": "Descida do Viaduto Engenheiro Noronha na entrada do Túnel Santa Bárbara, sentido Centro.",
-     "cancelada": false,
-     "via": "Viaduto Engenheiro Noronha",
-     "lon": -43.185631,
-     "lat": -22.93134,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Campo Grande",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada do Mato Alto esquina da Rua Campo Formoso em frente à Clínica da Família, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada do Mato Alto",
-     "lon": -43.567426,
-     "lat": -22.936615,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "Estácio",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua João Paulo I em frente ao Posto do Detran, sentido Tijuca.",
-     "cancelada": false,
-     "via": "Rua João Paulo I",
-     "lon": -43.2087,
-     "lat": -22.915267,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "Camorim-Jacarepaguá",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada dos Bandeirantes na esquina da Av. Olof Palme, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada dos Bandeirantes",
-     "lon": -43.41482,
-     "lat": -22.974791,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "Campos dos Afonsos",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Xavier Curado esquina da Rua General Savaget ao lado da Base Aérea dos Afonsos, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua Xavier Curado",
-     "lon": null,
-     "lat": null,
-     "precisao": null
-    },
-    {
-     "n": 7,
-     "bairro": "",
-     "cidade": "Duque de Caxias",
-     "texto": "Av. Dr. Plínio Casado ao lado do Teatro Raul Cortez na Praça do Pacificador, sentido Gramacho.",
-     "cancelada": false,
-     "via": "Av. Dr. Plínio Casado",
-     "lon": -43.309696,
-     "lat": -22.786687,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Praia de Mauá",
-     "cidade": "Magé",
-     "texto": "Av. Governador Roberto Silveira esquina da Estrada Nova de Mauá na Praia da Figueira, parando nas duas vias.",
-     "cancelada": false,
-     "via": "Av. Governador Roberto Silveira",
-     "lon": -43.155894,
-     "lat": -22.706064,
-     "precisao": "bairro"
-    },
-    {
-     "n": 9,
-     "bairro": "",
-     "cidade": "São Gonçalo",
-     "texto": "Rua Dr. Nilo Peçanha em frente ao Hospital Samcordis, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua Dr. Nilo Peçanha",
-     "lon": -43.042223,
-     "lat": -22.821926,
-     "precisao": "via"
-    },
-    {
-     "n": 10,
-     "bairro": "Bangu",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Brasil em frente à Churrascaria Laço de Ouro e ao Motel Palazzo, sentido Centro",
-     "cancelada": false,
-     "via": "Av. Brasil",
-     "lon": -43.49972,
-     "lat": -22.857813,
      "precisao": "via"
     }
    ]

@@ -734,5 +734,11 @@
   "lon": -43.0349858,
   "nome": "Avenida Presidente Kennedy, Estrela do Norte, São Gonçalo, Rio de Janeiro, Região Sudeste, 24445-540, Brasil",
   "t": 1797984678549
+ },
+ "o|Av General San Martin, Leblon, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9860765,
+  "lon": -43.2252231,
+  "nome": "Avenida General San Martin, Leblon, Rio de Janeiro, Região Sudeste, 22441-090, Brasil",
+  "t": 1797985240141
  }
 }

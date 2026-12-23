@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-23T00:11:18.550Z",
- "verificadoEm": "2026-12-23T00:11:18.550Z",
+ "geradoEm": "2026-12-23T00:20:40.142Z",
+ "verificadoEm": "2026-12-23T00:20:40.142Z",
  "dias": [
   {
    "data": "2026-12-22",
@@ -94,6 +94,17 @@
      "via": "Av Presidente Kennedy",
      "lon": -43.034986,
      "lat": -22.819448,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Leblon",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av General San Martin esquina da Av Bartolomeu Mitre, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Av General San Martin",
+     "lon": -43.225223,
+     "lat": -22.986076,
      "precisao": "via"
     }
    ]

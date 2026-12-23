@@ -740,5 +740,15 @@
   "lon": -43.2252231,
   "nome": "Avenida General San Martin, Leblon, Rio de Janeiro, Região Sudeste, 22441-090, Brasil",
   "t": 1797985240141
+ },
+ "o|Estrada do Cafundá, Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1798059637517
+ },
+ "o|Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9531726,
+  "lon": -43.3715825,
+  "nome": "Jacarepaguá, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1798059638477
  }
 }

@@ -1,9 +1,14 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-24T03:02:45.744Z",
- "verificadoEm": "2026-12-24T08:53:15.515Z",
+ "geradoEm": "2026-12-24T21:00:34.362Z",
+ "verificadoEm": "2026-12-24T21:00:34.362Z",
  "dias": [
+  {
+   "data": "2026-12-24",
+   "rotulo": "Quinta-feira",
+   "operacoes": []
+  },
   {
    "data": "2026-12-23",
    "rotulo": "Quarta-feira",
@@ -12,7 +17,7 @@
      "n": 1,
      "bairro": "Jacarepaguá",
      "cidade": "Rio de Janeiro",
-     "texto": "Estrada do Cafundá após a antiga Sendas em frente a Casa de Festas Aquarius, sentido Taquara.",
+     "texto": "Estrada do Cafundá após a antiga Sendas em frente a Casa de Festas Aquarius, sentido Taquara. (Montada as 16:30h)",
      "cancelada": false,
      "via": "Estrada do Cafundá",
      "lon": -43.371583,

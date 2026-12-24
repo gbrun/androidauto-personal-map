@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-23T23:31:09.342Z",
- "verificadoEm": "2026-12-23T23:50:33.315Z",
+ "geradoEm": "2026-12-24T00:00:39.239Z",
+ "verificadoEm": "2026-12-24T00:00:39.239Z",
  "dias": [
   {
    "data": "2026-12-23",
@@ -39,6 +39,28 @@
      "via": "Av Vinte e Dois de Maio",
      "lon": -42.857403,
      "lat": -22.746834,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Glória",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua do Catete esquina da Rua Santo Amaro em frente ao Restaurante Chimeninho, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua do Catete",
+     "lon": -43.176924,
+     "lat": -22.921237,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Lagoa",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Epitácio Pessoa antes do Posto BR em frente ao Parque da Catacumba, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Epitácio Pessoa",
+     "lon": -43.199375,
+     "lat": -22.978197,
      "precisao": "via"
     }
    ]

@@ -756,5 +756,11 @@
   "lon": -43.3666825,
   "nome": "Rua João Vicente, Marechal Hermes, Rio de Janeiro, Região Sudeste, 21331-260, Brasil",
   "t": 1798068669341
+ },
+ "o|Rua do Catete, Glória, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9212369,
+  "lon": -43.1769236,
+  "nome": "Rua do Catete, Glória, Rio de Janeiro, Região Sudeste, 22211-140, Brasil",
+  "t": 1798070439237
  }
 }

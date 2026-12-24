@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-24T00:00:39.239Z",
- "verificadoEm": "2026-12-24T00:00:39.239Z",
+ "geradoEm": "2026-12-24T00:10:35.512Z",
+ "verificadoEm": "2026-12-24T00:10:35.512Z",
  "dias": [
   {
    "data": "2026-12-23",
@@ -61,6 +61,17 @@
      "via": "Av Epitácio Pessoa",
      "lon": -43.199375,
      "lat": -22.978197,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Recreio dos Bandeirantes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av das Américas nas duas pistas após o Cartório em frente ao Prezunic, sentido Barra da Tijuca.",
+     "cancelada": false,
+     "via": "Av das Américas",
+     "lon": -43.491195,
+     "lat": -23.020747,
      "precisao": "via"
     }
    ]

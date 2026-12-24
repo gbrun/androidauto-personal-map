@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-24T00:39:38.177Z",
- "verificadoEm": "2026-12-24T02:50:35.662Z",
+ "geradoEm": "2026-12-24T03:02:45.744Z",
+ "verificadoEm": "2026-12-24T03:02:45.744Z",
  "dias": [
   {
    "data": "2026-12-23",
@@ -630,100 +630,6 @@
      "via": "Av Prefeito Alberto da Silva Lavinas",
      "lon": -43.204492,
      "lat": -22.117864,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-17",
-   "rotulo": "Quinta-feira",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Recreio dos Bandeirantes",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. das Américas antes da entrada do Túnel da Grota Funda em frente a Estação Pontal do BRT, sentido Guaratiba.",
-     "cancelada": false,
-     "via": "Av. das Américas",
-     "lon": -43.491195,
-     "lat": -23.020747,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "",
-     "cidade": "São João de Meriti",
-     "texto": "Av. Automóvel Clube em frente ao Restaurante Bauru e à Garagem da Viação Flores, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av. Automóvel Clube",
-     "lon": -43.365905,
-     "lat": -22.794568,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Santo Cristo",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Equador antes do Terminal de Desembarque da Rodoviária em frente ao Posto Mega de GNV, sentido Av. Brasil.",
-     "cancelada": false,
-     "via": "Rua Equador",
-     "lon": -43.208481,
-     "lat": -22.900133,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "São Cristóvão",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Rei Pelé em frente à Estação do Metrô embaixo da Passarela, sentido Méier.",
-     "cancelada": false,
-     "via": "Av. Rei Pelé",
-     "lon": -43.222739,
-     "lat": -22.910235,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "Cascadura",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Cerqueira Daltro ao lado do Supermarket antes do Colégio Santa Mônica, sentido Cavalcante com a Av. Dom Helder Câmara fechada no sentido Viaduto.",
-     "cancelada": false,
-     "via": "Rua Cerqueira Daltro",
-     "lon": -43.318808,
-     "lat": -22.876875,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Magalhães Bastos",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Brasil após a saída da TransOlímpica na altura do Stand Nacional de Tiro, sentido Centro.",
-     "cancelada": false,
-     "via": "Av. Brasil",
-     "lon": -43.417775,
-     "lat": -22.864433,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Campo Grande",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada das Capoeiras em frente a Loja Nova Peças, sentido Estrada do Mendanha.",
-     "cancelada": false,
-     "via": "Estrada das Capoeiras",
-     "lon": -43.558709,
-     "lat": -22.894932,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "Gávea",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av. Padre Leonel Franca após a Praça Sibélius entre a PUC e o Planetário, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av. Padre Leonel Franca",
-     "lon": -43.230049,
-     "lat": -22.979328,
      "precisao": "via"
     }
    ]

@@ -762,5 +762,27 @@
   "lon": -43.1769236,
   "nome": "Rua do Catete, Glória, Rio de Janeiro, Região Sudeste, 22211-140, Brasil",
   "t": 1798070439237
+ },
+ "o|Lagoa - Epitácio Pessoa, Lagoa, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9724587,
+  "lon": -43.2025951,
+  "nome": "Lagoa, Avenida Epitácio Pessoa, Lagoa, Rio de Janeiro, Região Sudeste, 22471-004, Brasil",
+  "t": 1798072774990
+ },
+ "o|Estrada do Galeão, Ilha do Governador, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1798072775957
+ },
+ "o|Av Coelho da Rocha, Belford Roxo, RJ, Brasil": {
+  "lat": -22.7717054,
+  "lon": -43.3995972,
+  "nome": "Avenida Coelho da Rocha, DistributionPark Dutra, Centro, Belford Roxo, Rio de Janeiro, Região Sudeste, 26130-130, Brasil",
+  "t": 1798072776911
+ },
+ "o|Estrada do Mendanha, Campo Grande, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8873286,
+  "lon": -43.5593147,
+  "nome": "Estrada do Mendanha, Pedra Angular, Magali, Campo Grande, Rio de Janeiro, Região Sudeste, 23087-285, Brasil",
+  "t": 1798072778175
  }
 }

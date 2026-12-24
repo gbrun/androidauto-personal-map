@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-24T00:10:35.512Z",
- "verificadoEm": "2026-12-24T00:20:37.349Z",
+ "geradoEm": "2026-12-24T00:39:38.177Z",
+ "verificadoEm": "2026-12-24T00:39:38.177Z",
  "dias": [
   {
    "data": "2026-12-23",
@@ -56,11 +56,11 @@
      "n": 5,
      "bairro": "Lagoa",
      "cidade": "Rio de Janeiro",
-     "texto": "Av Epitácio Pessoa antes do Posto BR em frente ao Parque da Catacumba, parando nos 2 sentidos.",
+     "texto": "Lagoa - Epitácio Pessoa entre o Bar da Lagoa e a entrada do Metrô, parando nos 2 sentidos.",
      "cancelada": false,
-     "via": "Av Epitácio Pessoa",
-     "lon": -43.199375,
-     "lat": -22.978197,
+     "via": "Lagoa - Epitácio Pessoa",
+     "lon": -43.202595,
+     "lat": -22.972459,
      "precisao": "via"
     },
     {
@@ -72,6 +72,39 @@
      "via": "Av das Américas",
      "lon": -43.491195,
      "lat": -23.020747,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Ilha do Governador",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Galeão em frente ao Habib's, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada do Galeão",
+     "lon": -43.219908,
+     "lat": -22.804841,
+     "precisao": "bairro"
+    },
+    {
+     "n": 8,
+     "bairro": "",
+     "cidade": "Belford Roxo",
+     "texto": "Av Coelho da Rocha na subida do viaduto para Mesquita esquina da Rua Vinte e Oito de Setembro em frente ao antiga Itapemirim, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Coelho da Rocha",
+     "lon": -43.399597,
+     "lat": -22.771705,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Campo Grande",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Mendanha em frente ao Colégio Esplanada e ao Posto Shell, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada do Mendanha",
+     "lon": -43.559315,
+     "lat": -22.887329,
      "precisao": "via"
     }
    ]

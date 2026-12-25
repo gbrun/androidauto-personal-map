@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-24T21:00:34.362Z",
- "verificadoEm": "2026-12-25T02:50:38.630Z",
+ "geradoEm": "2026-12-25T03:00:59.562Z",
+ "verificadoEm": "2026-12-25T03:00:59.562Z",
  "dias": [
   {
    "data": "2026-12-24",
@@ -531,111 +531,6 @@
      "lon": -43.267533,
      "lat": -22.991359,
      "precisao": "bairro"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-18",
-   "rotulo": "Sexta-feira",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Copacabana",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Raul Pompéia esquina com a Rua Francisco Sá em frente ao Parque Peter Pan, parando nas duas vias.",
-     "cancelada": false,
-     "via": "Rua Raul Pompéia",
-     "lon": -43.19215,
-     "lat": -22.982518,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "Padre Miguel",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Santa Cruz na descida do Viaduto de Padre Miguel após o McDonald's, sentido Bangu.",
-     "cancelada": false,
-     "via": "Av Santa Cruz",
-     "lon": -43.455992,
-     "lat": -22.876031,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Inoã",
-     "cidade": "Maricá",
-     "texto": "Av Gilberto Carvalho na entrada nova para Itaipuaçu em frente ao Vivendas, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Gilberto Carvalho",
-     "lon": -42.94394,
-     "lat": -22.904782,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "",
-     "cidade": "Nova Friburgo",
-     "texto": "Alameda Barão de Nova Friburgo em frente a Inter TV, sentido Olaria.",
-     "cancelada": false,
-     "via": "Alameda Barão de Nova Friburgo",
-     "lon": -42.544289,
-     "lat": -22.296402,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "",
-     "cidade": "Belford Roxo",
-     "texto": "Av Joaquim da Costa Lima em frente ao 39º BPM, nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Joaquim da Costa Lima",
-     "lon": -43.325038,
-     "lat": -22.714638,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "Engenho de Dentro",
-     "cidade": "Rio de Janeiro",
-     "texto": "LINHA AMARELA entre a saída 3 e a saída 4, sentido Av Brasil.",
-     "cancelada": false,
-     "via": "LINHA AMARELA",
-     "lon": -43.292986,
-     "lat": -22.887202,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "",
-     "cidade": "São João de Meriti",
-     "texto": "Av Automóvel Clube em frente ao 21º BPM, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Automóvel Clube",
-     "lon": -43.364388,
-     "lat": -22.790248,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av das Américas nas duas pistas em frente ao Shopping Downtown, sentido Recreio.",
-     "cancelada": false,
-     "via": "Av das Américas",
-     "lon": -43.344396,
-     "lat": -23.000493,
-     "precisao": "via"
-    },
-    {
-     "n": 10,
-     "bairro": "",
-     "cidade": "Três Rios",
-     "texto": "Av Prefeito Alberto da Silva Lavinas entre a UFRRJ e o Posto Shell, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Prefeito Alberto da Silva Lavinas",
-     "lon": -43.204492,
-     "lat": -22.117864,
-     "precisao": "via"
     }
    ]
   }

@@ -1,13 +1,113 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-25T03:00:59.562Z",
- "verificadoEm": "2026-12-25T03:40:39.223Z",
+ "geradoEm": "2026-12-25T03:50:58.750Z",
+ "verificadoEm": "2026-12-25T03:50:58.750Z",
  "dias": [
   {
    "data": "2026-12-24",
    "rotulo": "Quinta-feira",
-   "operacoes": []
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "São Conrado",
+     "cidade": "Rio de Janeiro",
+     "texto": "Auto Estrada Lagoa-Barra em frente ao Mercado Zona Sul e ao Posto Shell, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Auto Estrada Lagoa-Barra",
+     "lon": -43.267533,
+     "lat": -22.991359,
+     "precisao": "bairro"
+    },
+    {
+     "n": 2,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Atlântica em frente ao Hotel Copacabana Palace, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Atlântica",
+     "lon": -43.184051,
+     "lat": -22.971209,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Humaitá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Humaitá em frente a Agência dos Correios, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Humaitá",
+     "lon": -43.202539,
+     "lat": -22.960163,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av das Américas em frente ao Centro Empresarial Mário Henrique Simonsen, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av das Américas",
+     "lon": -43.344396,
+     "lat": -23.000493,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Campo Grande",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Mendanha em frente ao Clube dos Aliados, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada do Mendanha",
+     "lon": -43.559315,
+     "lat": -22.887329,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Conde de Bonfim após a UPA em frente ao Tijuca Medical Center, sentido Estácio.",
+     "cancelada": false,
+     "via": "Rua Conde de Bonfim",
+     "lon": -43.22808,
+     "lat": -22.924118,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Cascadura",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Dom Helder Camara na descida do Viaduto em frente ao Mercado Vienense, sentido Abolição.",
+     "cancelada": false,
+     "via": "Av Dom Helder Camara",
+     "lon": -43.327039,
+     "lat": -22.882372,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "",
+     "cidade": "Duque de Caxias",
+     "texto": "Rua Silva Fernandes em frente a Sede da Guarda Municipal, sentido Rio de Janeiro.",
+     "cancelada": false,
+     "via": "Rua Silva Fernandes",
+     "lon": -43.294444,
+     "lat": -22.798855,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "",
+     "cidade": "Niterói",
+     "texto": "Rua Marques de Paraná em frente ao Hortifruti e ao Hospital Antônio Pedro, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Marques de Paraná",
+     "lon": -43.034489,
+     "lat": -22.918395,
+     "precisao": "bairro"
+    }
+   ]
   },
   {
    "data": "2026-12-23",

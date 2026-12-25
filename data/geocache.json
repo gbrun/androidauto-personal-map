@@ -784,5 +784,45 @@
   "lon": -43.5593147,
   "nome": "Estrada do Mendanha, Pedra Angular, Magali, Campo Grande, Rio de Janeiro, Região Sudeste, 23087-285, Brasil",
   "t": 1798072778175
+ },
+ "o|Av Atlântica, Copacabana, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.971209,
+  "lon": -43.1840513,
+  "nome": "Avenida Atlântica, Copacabana, Rio de Janeiro, Região Sudeste, 22030-012, Brasil",
+  "t": 1798170651915
+ },
+ "o|Rua Humaitá, Humaitá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9601632,
+  "lon": -43.2025388,
+  "nome": "Rua Humaitá, Humaitá, Rio de Janeiro, Região Sudeste, 22471-340, Brasil",
+  "t": 1798170653227
+ },
+ "o|Rua Conde de Bonfim, Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9241175,
+  "lon": -43.2280796,
+  "nome": "Rua Conde de Bonfim, Tijuca, Rio de Janeiro, Região Sudeste, 20520-050, Brasil",
+  "t": 1798170654335
+ },
+ "o|Av Dom Helder Camara, Cascadura, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8823721,
+  "lon": -43.3270392,
+  "nome": "Avenida Dom Hélder Câmara, Cascadura, Rio de Janeiro, Região Sudeste, 21350-031, Brasil",
+  "t": 1798170655354
+ },
+ "o|Rua Silva Fernandes, Duque de Caxias, RJ, Brasil": {
+  "lat": -22.7988546,
+  "lon": -43.294444,
+  "nome": "Rua Silva Fernandes, Parque Duque, Jardim 25 de Agosto, Duque de Caxias, Rio de Janeiro, Região Sudeste, 25071-182, Brasil",
+  "t": 1798170656341
+ },
+ "o|Rua Marques de Paraná, Niterói, RJ, Brasil": {
+  "miss": true,
+  "t": 1798170657714
+ },
+ "o|Niterói, RJ, Brasil": {
+  "lat": -22.9183948,
+  "lon": -43.0344895,
+  "nome": "Niterói, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1798170658748
  }
 }

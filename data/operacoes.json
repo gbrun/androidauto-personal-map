@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-26T00:30:40.495Z",
- "verificadoEm": "2026-12-26T02:50:31.941Z",
+ "geradoEm": "2026-12-26T03:00:47.704Z",
+ "verificadoEm": "2026-12-26T03:00:47.704Z",
  "dias": [
   {
    "data": "2026-12-25",
@@ -609,133 +609,6 @@
      "lon": -44.088773,
      "lat": -22.512542,
      "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-19",
-   "rotulo": "Sábado",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Olaria",
-     "cidade": "Nova Friburgo",
-     "texto": "Via Expressa em frente ao Posto Mega, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Via Expressa",
-     "lon": -42.540627,
-     "lat": -22.304596,
-     "precisao": "bairro"
-    },
-    {
-     "n": 2,
-     "bairro": "Retiro",
-     "cidade": "Volta Redonda",
-     "texto": "Av Sávio Gama após a Cervejaria Bacará em frente ao Posto Ipiranga, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Sávio Gama",
-     "lon": -44.1263,
-     "lat": -22.500176,
-     "precisao": "bairro"
-    },
-    {
-     "n": 3,
-     "bairro": "Ponte das Garças",
-     "cidade": "Três Rios",
-     "texto": "Av Zoelo Sola próximo ao Pórtico e à Ponte das Garças, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Zoelo Sola",
-     "lon": -43.177,
-     "lat": -22.12291,
-     "precisao": "bairro"
-    },
-    {
-     "n": 4,
-     "bairro": "Cascadura",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Ângelo Dantas na descida do Viaduto em frente ao Motel Classic, sentido Madureira.",
-     "cancelada": false,
-     "via": "Rua Ângelo Dantas",
-     "lon": -43.330104,
-     "lat": -22.881396,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "Botafogo",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Lauro Sodré em frente ao Shopping Rio Sul, sentido Copacabana.",
-     "cancelada": false,
-     "via": "Av Lauro Sodré",
-     "lon": -43.17875,
-     "lat": -22.954139,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "",
-     "cidade": "Duque de Caxias",
-     "texto": "Av Expedicionário José Amaro entre o Carrefour da Vila São Luiz e o Rei do Cozido, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Expedicionário José Amaro",
-     "lon": -43.294093,
-     "lat": -22.773334,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Freguesia-Jacarepaguá",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Tirol na esquina da Rua Antônio Cordeiro em frente a Droga Raia, sentido Estrada do Bananal.",
-     "cancelada": false,
-     "via": "Rua Tirol",
-     "lon": -43.338983,
-     "lat": -22.940484,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "",
-     "cidade": "Niterói",
-     "texto": "Av Jansen de Melo em frente ao 12º BPM e a Concessionária Hyundai, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Jansen de Melo",
-     "lon": -43.115309,
-     "lat": -22.885345,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "Penedo",
-     "cidade": "Itatiaia",
-     "texto": "Av Casa das Pedras em frente ao Posto Shell no Portal de Penedo, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Casa das Pedras",
-     "lon": -44.516079,
-     "lat": -22.441486,
-     "precisao": "via"
-    },
-    {
-     "n": 10,
-     "bairro": "Recreio dos Bandeirantes",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Pedro Moura logo após a saída da Praia da Reserva, antes da antiga Ponte de Madeira, com a Av Lúcio Costa fechada no sentido Pontal, sentido Av das Américas.",
-     "cancelada": false,
-     "via": "Av Pedro Moura logo",
-     "lon": -43.463402,
-     "lat": -23.018515,
-     "precisao": "bairro"
-    },
-    {
-     "n": 11,
-     "bairro": "São Conrado",
-     "cidade": "Rio de Janeiro",
-     "texto": "Auto Estrada Lagoa-Barra em frente ao Mercado Zona Sul e ao Posto Shell, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Auto Estrada Lagoa-Barra",
-     "lon": -43.267533,
-     "lat": -22.991359,
-     "precisao": "bairro"
     }
    ]
   }

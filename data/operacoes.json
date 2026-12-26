@@ -1,9 +1,37 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-26T03:00:47.704Z",
- "verificadoEm": "2026-12-26T07:18:20.264Z",
+ "geradoEm": "2026-12-26T21:01:15.775Z",
+ "verificadoEm": "2026-12-26T21:01:15.775Z",
  "dias": [
+  {
+   "data": "2026-12-26",
+   "rotulo": "Sábado",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Vila de Cava",
+     "cidade": "Nova Iguaçu",
+     "texto": "Estrada Zumbi dos Palmares em frente ao Auto Posto Portal de Tinguá e ao Delícias da Roça, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada Zumbi dos Palmares",
+     "lon": -43.445192,
+     "lat": -22.680347,
+     "precisao": "bairro"
+    },
+    {
+     "n": 2,
+     "bairro": "",
+     "cidade": "Arraial do Cabo",
+     "texto": "Rodovia General Bruno Martins no Trevo da Canoa em frente a 132ª DP, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rodovia General Bruno Martins",
+     "lon": -42.048482,
+     "lat": -22.948853,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-25",
    "rotulo": "Sexta-feira",

@@ -743,7 +743,7 @@
  },
  "o|Estrada do Cafundá, Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
   "miss": true,
-  "t": 1798059637517
+  "t": 1798318875774
  },
  "o|Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
   "lat": -22.9531726,
@@ -854,5 +854,21 @@
   "lon": -43.2911702,
   "nome": "Avenida Dom Hélder Câmara, Pilares, Rio de Janeiro, Região Sudeste, 20771-005, Brasil",
   "t": 1798245040494
+ },
+ "o|Estrada Zumbi dos Palmares, Vila de Cava, Nova Iguaçu, RJ, Brasil": {
+  "miss": true,
+  "t": 1798318873254
+ },
+ "o|Vila de Cava, Nova Iguaçu, RJ, Brasil": {
+  "lat": -22.6803473,
+  "lon": -43.4451917,
+  "nome": "Vila de Cava, Nova Iguaçu, Rio de Janeiro, Região Sudeste, 26031-570, Brasil",
+  "t": 1798318873626
+ },
+ "o|Rodovia General Bruno Martins, Arraial do Cabo, RJ, Brasil": {
+  "lat": -22.9488532,
+  "lon": -42.0484824,
+  "nome": "Rodovia General Bruno Martins, Arraial do Cabo, Rio de Janeiro, Região Sudeste, 28930-000, Brasil",
+  "t": 1798318874619
  }
 }

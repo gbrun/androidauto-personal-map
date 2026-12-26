@@ -1,9 +1,59 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-25T03:50:58.750Z",
- "verificadoEm": "2026-12-25T23:50:47.405Z",
+ "geradoEm": "2026-12-26T00:00:44.332Z",
+ "verificadoEm": "2026-12-26T00:00:44.332Z",
  "dias": [
+  {
+   "data": "2026-12-25",
+   "rotulo": "Sexta-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Recreio dos Bandeirantes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Salvador Allende nas duas pistas em frente ao BRT Ilha Pura e a entrada do 31º BPM, sentido Jacarepaguá.",
+     "cancelada": false,
+     "via": "Av Salvador Allende",
+     "lon": -43.434126,
+     "lat": -23.004173,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Centro",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Alfred Agache antes da entrada e da saída do Túnel Marcelo Alencar, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Alfred Agache",
+     "lon": -43.171956,
+     "lat": -22.904496,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "",
+     "cidade": "Niterói",
+     "texto": "Estrada Caetano Monteiro após o Largo da Batalha em frente ao Fórum de Pendotiba, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada Caetano Monteiro",
+     "lon": -43.044754,
+     "lat": -22.90251,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Botafogo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Lauro Sodré em frente ao Shopping Rio Sul, sentido Copacabana.",
+     "cancelada": false,
+     "via": "Av Lauro Sodré",
+     "lon": -43.17875,
+     "lat": -22.954139,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-24",
    "rotulo": "Quinta-feira",

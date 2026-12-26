@@ -824,5 +824,23 @@
   "lon": -43.0344895,
   "nome": "Niterói, Rio de Janeiro, Região Sudeste, Brasil",
   "t": 1798170658748
+ },
+ "o|Av Salvador Allende, Recreio dos Bandeirantes, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0041734,
+  "lon": -43.4341255,
+  "nome": "Avenida Salvador Allende, Recreio dos Bandeirantes, Rio de Janeiro, Região Sudeste, 22790-790, Brasil",
+  "t": 1798243242560
+ },
+ "o|Av Alfred Agache, Centro, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9044961,
+  "lon": -43.1719561,
+  "nome": "Avenida Alfred Agache, Castelo, Centro, Rio de Janeiro, Região Sudeste, 20010-090, Brasil",
+  "t": 1798243243451
+ },
+ "o|Estrada Caetano Monteiro, Niterói, RJ, Brasil": {
+  "lat": -22.9025102,
+  "lon": -43.0447539,
+  "nome": "Estrada Caetano Monteiro, Vila Progresso, Niterói, Rio de Janeiro, Região Sudeste, 24320-570, Brasil",
+  "t": 1798243244330
  }
 }

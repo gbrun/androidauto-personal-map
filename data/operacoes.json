@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-26T00:00:44.332Z",
- "verificadoEm": "2026-12-26T00:20:44.148Z",
+ "geradoEm": "2026-12-26T00:30:40.495Z",
+ "verificadoEm": "2026-12-26T00:30:40.495Z",
  "dias": [
   {
    "data": "2026-12-25",
@@ -50,6 +50,61 @@
      "via": "Av Lauro Sodré",
      "lon": -43.17875,
      "lat": -22.954139,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "",
+     "cidade": "Nilópolis",
+     "texto": "Av Getúlio de Moura em frente ao Terminal Rodoviário, sentido Mesquita.",
+     "cancelada": false,
+     "via": "Av Getúlio de Moura",
+     "lon": -43.409751,
+     "lat": -22.819061,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Pilares",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Dom Helder Câmara entre a antiga DRF e a Escola de Samba Difícil é o Nome, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Dom Helder Câmara",
+     "lon": -43.29117,
+     "lat": -22.884217,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Lagoa",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Borges de Medeiros no Posto BR em frente ao Clube Monte Líbano, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Borges de Medeiros",
+     "lon": -43.204251,
+     "lat": -22.961832,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Freguesia-Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Tirol na esquina da Rua Antônio Cordeiro em frente a Droga Raia, sentido Estrada do Bananal.",
+     "cancelada": false,
+     "via": "Rua Tirol",
+     "lon": -43.338983,
+     "lat": -22.940484,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Atlântica esquina da Av Rainha Elizabeth no Posto 6, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Atlântica",
+     "lon": -43.184051,
+     "lat": -22.971209,
      "precisao": "via"
     }
    ]

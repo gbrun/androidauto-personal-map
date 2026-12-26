@@ -842,5 +842,17 @@
   "lon": -43.0447539,
   "nome": "Estrada Caetano Monteiro, Vila Progresso, Niterói, Rio de Janeiro, Região Sudeste, 24320-570, Brasil",
   "t": 1798243244330
+ },
+ "o|Av Getúlio de Moura, Nilópolis, RJ, Brasil": {
+  "lat": -22.8190614,
+  "lon": -43.4097505,
+  "nome": "Avenida Getulio de Moura, Olinda, Nilópolis, Rio de Janeiro, Região Sudeste, 26545-770, Brasil",
+  "t": 1798245039723
+ },
+ "o|Av Dom Helder Câmara, Pilares, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8842166,
+  "lon": -43.2911702,
+  "nome": "Avenida Dom Hélder Câmara, Pilares, Rio de Janeiro, Região Sudeste, 20771-005, Brasil",
+  "t": 1798245040494
  }
 }

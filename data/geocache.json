@@ -870,5 +870,11 @@
   "lon": -42.0484824,
   "nome": "Rodovia General Bruno Martins, Arraial do Cabo, Rio de Janeiro, Região Sudeste, 28930-000, Brasil",
   "t": 1798318874619
+ },
+ "o|Av Caravelas, Angra dos Reis, RJ, Brasil": {
+  "lat": -23.0019909,
+  "lon": -44.3044613,
+  "nome": "Avenida Almirante Jair Carneiro Toscano de Brito, Balnéario, Angra dos Reis, Rio de Janeiro, Região Sudeste, 23906-805, Brasil",
+  "t": 1798325436890
  }
 }

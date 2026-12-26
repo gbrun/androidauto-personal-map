@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-26T21:01:15.775Z",
- "verificadoEm": "2026-12-26T22:40:34.273Z",
+ "geradoEm": "2026-12-26T22:50:36.892Z",
+ "verificadoEm": "2026-12-26T22:50:36.892Z",
  "dias": [
   {
    "data": "2026-12-26",
@@ -28,6 +28,17 @@
      "via": "Rodovia General Bruno Martins",
      "lon": -42.048482,
      "lat": -22.948853,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "",
+     "cidade": "Angra dos Reis",
+     "texto": "Av Caravelas entre o Dom Atacadista e a Rodoviária, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Caravelas",
+     "lon": -44.304461,
+     "lat": -23.001991,
      "precisao": "via"
     }
    ]

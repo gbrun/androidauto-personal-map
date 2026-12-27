@@ -1,9 +1,70 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-27T03:00:36.319Z",
- "verificadoEm": "2026-12-27T14:41:18.572Z",
+ "geradoEm": "2026-12-27T21:00:42.618Z",
+ "verificadoEm": "2026-12-27T21:00:42.618Z",
  "dias": [
+  {
+   "data": "2026-12-27",
+   "rotulo": "Domingo",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Flamengo",
+     "cidade": "Maricá",
+     "texto": "Av. Roberto Silveira, entre o Supermercado Bonanza e a Arena Flamengo, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av. Roberto Silveira",
+     "lon": -42.804282,
+     "lat": -22.909319,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "",
+     "cidade": "Arraial do Cabo",
+     "texto": "Rodovia General Bruno Martins no Trevo da Canoa em frente a 132ª DP, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rodovia General Bruno Martins",
+     "lon": -42.048482,
+     "lat": -22.948853,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "",
+     "cidade": "Angra dos Reis",
+     "texto": "Av Ayrton Senna em frente ao Clube Aquidabã na Praia do Anil, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Ayrton Senna",
+     "lon": -44.310655,
+     "lat": -23.005184,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Vargem Pequena",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada dos Bandeirantes entre o Santuário e o Hortifruti, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada dos Bandeirantes",
+     "lon": -43.434141,
+     "lat": -22.988287,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Parada Modelo",
+     "cidade": "Guapimirim",
+     "texto": "Rua Irineu Alves dos Santos em frente ao Supermercado Rio Sul, nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Irineu Alves dos Santos",
+     "lon": -42.985108,
+     "lat": -22.545966,
+     "precisao": "bairro"
+    }
+   ]
+  },
   {
    "data": "2026-12-26",
    "rotulo": "Sábado",

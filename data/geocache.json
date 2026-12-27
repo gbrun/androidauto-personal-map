@@ -922,5 +922,33 @@
   "lon": -43.4376943,
   "nome": "Avenida Lúcio Costa, Barra da Tijuca, Rio de Janeiro, Região Sudeste, 22790-710, Brasil",
   "t": 1798336861130
+ },
+ "o|Av. Roberto Silveira, Flamengo, Maricá, RJ, Brasil": {
+  "lat": -22.9093191,
+  "lon": -42.8042825,
+  "nome": "Avenida Roberto Silveira, Flamengo, Maricá, Rio de Janeiro, Região Sudeste, 24903-815, Brasil",
+  "t": 1798405238267
+ },
+ "o|Av Ayrton Senna, Angra dos Reis, RJ, Brasil": {
+  "lat": -23.005184,
+  "lon": -44.3106548,
+  "nome": "Avenida Airton Senna, Balnéario, Angra dos Reis, Rio de Janeiro, Região Sudeste, 23900-620, Brasil",
+  "t": 1798405239530
+ },
+ "o|Estrada dos Bandeirantes, Vargem Pequena, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9882872,
+  "lon": -43.4341406,
+  "nome": "Estrada dos Bandeirantes, Vargem Pequena, Rio de Janeiro, Região Sudeste, 22783-560, Brasil",
+  "t": 1798405240578
+ },
+ "o|Rua Irineu Alves dos Santos, Parada Modelo, Guapimirim, RJ, Brasil": {
+  "miss": true,
+  "t": 1798405241709
+ },
+ "o|Parada Modelo, Guapimirim, RJ, Brasil": {
+  "lat": -22.5459658,
+  "lon": -42.985108,
+  "nome": "Parada Modelo, Praça de Parada Modelo, Parada Modelo, Guapimirim, Rio de Janeiro, Região Sudeste, 25943-548, Brasil",
+  "t": 1798405242616
  }
 }

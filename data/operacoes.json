@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-27T22:20:40.656Z",
- "verificadoEm": "2026-12-27T23:30:42.152Z",
+ "geradoEm": "2026-12-27T23:40:34.813Z",
+ "verificadoEm": "2026-12-27T23:40:34.813Z",
  "dias": [
   {
    "data": "2026-12-27",
@@ -12,7 +12,7 @@
      "n": 1,
      "bairro": "Flamengo",
      "cidade": "Maricá",
-     "texto": "Av. Roberto Silveira, entre o Supermercado Bonanza e a Arena Flamengo, parando nos 2 sentidos.",
+     "texto": "Av. Roberto Silveira, entre o Supermercado Bonanza e a Arena Flamengo, parando nos 2 sentidos.(MONTADA as 15:30)",
      "cancelada": false,
      "via": "Av. Roberto Silveira",
      "lon": -42.804282,
@@ -23,7 +23,7 @@
      "n": 2,
      "bairro": "",
      "cidade": "Arraial do Cabo",
-     "texto": "Rodovia General Bruno Martins no Trevo da Canoa em frente a 132ª DP, parando nos 2 sentidos.",
+     "texto": "Rodovia General Bruno Martins no Trevo da Canoa em frente a 132ª DP, parando nos 2 sentidos.(MONTADA as 15:30)",
      "cancelada": false,
      "via": "Rodovia General Bruno Martins",
      "lon": -42.048482,
@@ -34,7 +34,7 @@
      "n": 3,
      "bairro": "",
      "cidade": "Angra dos Reis",
-     "texto": "Av Ayrton Senna em frente ao Clube Aquidabã na Praia do Anil, parando nos 2 sentidos.",
+     "texto": "Av Ayrton Senna em frente ao Clube Aquidabã na Praia do Anil, parando nos 2 sentidos.(MONTADA as 15:30)",
      "cancelada": false,
      "via": "Av Ayrton Senna",
      "lon": -44.310655,
@@ -45,7 +45,7 @@
      "n": 4,
      "bairro": "Vargem Pequena",
      "cidade": "Rio de Janeiro",
-     "texto": "Estrada dos Bandeirantes entre o Santuário e o Hortifruti, parando nos 2 sentidos.",
+     "texto": "Estrada dos Bandeirantes entre o Santuário e o Hortifruti, parando nos 2 sentidos.(MONTADA as 16:00)",
      "cancelada": false,
      "via": "Estrada dos Bandeirantes",
      "lon": -43.434141,
@@ -56,7 +56,7 @@
      "n": 5,
      "bairro": "Parada Modelo",
      "cidade": "Guapimirim",
-     "texto": "Rua Irineu Alves dos Santos em frente ao Supermercado Rio Sul, nos 2 sentidos.",
+     "texto": "Rua Irineu Alves dos Santos em frente ao Supermercado Rio Sul, nos 2 sentidos.(MONTADA as 16:00)",
      "cancelada": false,
      "via": "Rua Irineu Alves dos Santos",
      "lon": -42.985108,
@@ -73,6 +73,28 @@
      "lon": -43.034489,
      "lat": -22.918395,
      "precisao": "bairro"
+    },
+    {
+     "n": 7,
+     "bairro": "Gávea",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Rodrigo Otávio em frente ao Jóquei na Praça Santos Dumont, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Rodrigo Otávio",
+     "lon": -43.22635,
+     "lat": -22.97471,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av. Embaixador Abelardo Bueno nas duas pistas antes do Shopping Metropolitano em frente à Perinatal, sentido Rio Centro.",
+     "cancelada": false,
+     "via": "Av. Embaixador Abelardo Bueno",
+     "lon": -43.38229,
+     "lat": -22.973481,
+     "precisao": "via"
     }
    ]
   },

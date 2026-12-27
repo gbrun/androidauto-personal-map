@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-27T02:01:01.132Z",
- "verificadoEm": "2026-12-27T02:50:59.809Z",
+ "geradoEm": "2026-12-27T03:00:36.319Z",
+ "verificadoEm": "2026-12-27T03:00:36.319Z",
  "dias": [
   {
    "data": "2026-12-26",
@@ -608,111 +608,6 @@
      "via": "Av das Américas",
      "lon": -43.344396,
      "lat": -23.000493,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-20",
-   "rotulo": "Domingo",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Recreio dos Bandeirantes",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Alfredo Balthazar da Silveira entre o Shopping Barra World e o Santuário de Fátima, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Alfredo Balthazar da Silveira",
-     "lon": -43.439942,
-     "lat": -23.008819,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "Santa Cruz",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Felipe Cardoso após o Supermercado Guanabara em frente ao Material de Construção Bons Vizinhos, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua Felipe Cardoso",
-     "lon": -43.672394,
-     "lat": -22.931756,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Lagoa",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Lineu de Paula Machado em frente ao Hospital da Lagoa e a Hípica, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Lineu de Paula Machado",
-     "lon": -43.217248,
-     "lat": -22.96538,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "Sulacap",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Marechal Fontenele em frente a 33ª DP e ao Carrefour, parando nos dois sentidos.",
-     "cancelada": false,
-     "via": "Av Marechal Fontenele",
-     "lon": -43.392997,
-     "lat": -22.89568,
-     "precisao": "bairro"
-    },
-    {
-     "n": 5,
-     "bairro": "Cachambi",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Dom Helder Câmara na subida da Rua Gandavo em frente ao Norte Shopping e a Norte Grill, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Dom Helder Câmara",
-     "lon": -43.278722,
-     "lat": -22.885422,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "",
-     "cidade": "São João de Meriti",
-     "texto": "Av Automóvel Clube em frente a Yamaha Motos na Praça Gil, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Automóvel Clube",
-     "lon": -43.364388,
-     "lat": -22.790248,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "",
-     "cidade": "Nova Iguaçu",
-     "texto": "Via Light esquina da Av Nilo Peçanha em frente ao Banco Santander, sentido Comendador Soares.",
-     "cancelada": false,
-     "via": "Via Light",
-     "lon": -43.449587,
-     "lat": -22.757097,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Penedo",
-     "cidade": "Itatiaia",
-     "texto": "Av Casa das Pedras em frente ao Posto Shell no Portal de Penedo, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Casa das Pedras",
-     "lon": -44.516079,
-     "lat": -22.441486,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "",
-     "cidade": "Volta Redonda",
-     "texto": "Av Amaral Peixoto em frente ao Supermarket e à Light, sentido Centro.",
-     "cancelada": false,
-     "via": "Av Amaral Peixoto",
-     "lon": -44.088773,
-     "lat": -22.512542,
      "precisao": "via"
     }
    ]

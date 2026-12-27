@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-27T21:00:42.618Z",
- "verificadoEm": "2026-12-27T22:10:40.920Z",
+ "geradoEm": "2026-12-27T22:20:40.656Z",
+ "verificadoEm": "2026-12-27T22:20:40.656Z",
  "dias": [
   {
    "data": "2026-12-27",
@@ -61,6 +61,17 @@
      "via": "Rua Irineu Alves dos Santos",
      "lon": -42.985108,
      "lat": -22.545966,
+     "precisao": "bairro"
+    },
+    {
+     "n": 6,
+     "bairro": "",
+     "cidade": "Niterói",
+     "texto": "PONTE RIO-NITERÓI LOGO APÓS O PEDÁGIO JUNTO COM A PRF, parando no sentido Região dos Lagos, Alameda, Icaraí e Centro.",
+     "cancelada": false,
+     "via": "PONTE RIO-NITERÓI LOGO",
+     "lon": -43.034489,
+     "lat": -22.918395,
      "precisao": "bairro"
     }
    ]

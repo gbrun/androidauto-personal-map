@@ -950,5 +950,9 @@
   "lon": -42.985108,
   "nome": "Parada Modelo, Praça de Parada Modelo, Parada Modelo, Guapimirim, Rio de Janeiro, Região Sudeste, 25943-548, Brasil",
   "t": 1798405242616
+ },
+ "o|PONTE RIO-NITERÓI LOGO, Niterói, RJ, Brasil": {
+  "miss": true,
+  "t": 1798410040650
  }
 }

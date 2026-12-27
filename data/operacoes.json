@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-27T01:11:16.208Z",
- "verificadoEm": "2026-12-27T01:20:35.953Z",
+ "geradoEm": "2026-12-27T01:30:37.479Z",
+ "verificadoEm": "2026-12-27T01:30:37.479Z",
  "dias": [
   {
    "data": "2026-12-26",
@@ -62,6 +62,39 @@
      "lon": -43.22635,
      "lat": -22.97471,
      "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Campo Grande",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Cesário de Melo na esquina da Estrada do Cabuçu em frente a Honda Motos e a Drogasil na esquina do Pecado, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Cesário de Melo",
+     "lon": -43.547706,
+     "lat": -22.896879,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "São Cristóvão",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Bartolomeu Gusmão em frente ao Corpo de Bombeiros, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Bartolomeu Gusmão",
+     "lon": -43.227764,
+     "lat": -22.907828,
+     "precisao": "via"
+    },
+    {
+     "n": 10,
+     "bairro": "",
+     "cidade": "Itaguaí",
+     "texto": "Estrada Deputado Octávio Cabral em frente a Light e a Fukamati, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada Deputado Octávio Cabral",
+     "lon": -43.823563,
+     "lat": -22.81227,
+     "precisao": "bairro"
     }
    ]
   },

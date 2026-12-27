@@ -894,5 +894,27 @@
   "lon": -43.22635,
   "nome": "Avenida Rodrigo Otávio, Gávea, Rio de Janeiro, Região Sudeste, 22470-060, Brasil",
   "t": 1798333876207
+ },
+ "o|Av Cesário de Melo, Campo Grande, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8968786,
+  "lon": -43.5477061,
+  "nome": "Avenida Cesário de Melo, Campo Grande, Rio de Janeiro, Região Sudeste, 23052-350, Brasil",
+  "t": 1798335034408
+ },
+ "o|Rua Bartolomeu Gusmão, São Cristóvão, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9078281,
+  "lon": -43.2277636,
+  "nome": "Rua Bartolomeu de Gusmão, São Cristóvão, Rio de Janeiro, Região Sudeste, 20940-040, Brasil",
+  "t": 1798335035592
+ },
+ "o|Estrada Deputado Octávio Cabral, Itaguaí, RJ, Brasil": {
+  "miss": true,
+  "t": 1798335036504
+ },
+ "o|Itaguaí, RJ, Brasil": {
+  "lat": -22.8122697,
+  "lon": -43.823563,
+  "nome": "Itaguaí, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1798335037478
  }
 }

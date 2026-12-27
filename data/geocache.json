@@ -876,5 +876,11 @@
   "lon": -44.3044613,
   "nome": "Avenida Almirante Jair Carneiro Toscano de Brito, Balnéario, Angra dos Reis, Rio de Janeiro, Região Sudeste, 23906-805, Brasil",
   "t": 1798325436890
+ },
+ "o|Rua Dona Elvira, Piabetá, Magé, RJ, Brasil": {
+  "lat": -22.6224959,
+  "lon": -43.1816085,
+  "nome": "Rua Dona Elvira, Piabetá, Inhomirim, Magé, Rio de Janeiro, Região Sudeste, 25930-000, Brasil",
+  "t": 1798332638651
  }
 }

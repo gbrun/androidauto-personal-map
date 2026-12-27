@@ -916,5 +916,11 @@
   "lon": -43.823563,
   "nome": "Itaguaí, Rio de Janeiro, Região Sudeste, Brasil",
   "t": 1798335037478
+ },
+ "o|Av Lúcio Costa, Barra da Tijuca, Rio de Janeiro, RJ, Brasil": {
+  "lat": -23.0201735,
+  "lon": -43.4376943,
+  "nome": "Avenida Lúcio Costa, Barra da Tijuca, Rio de Janeiro, Região Sudeste, 22790-710, Brasil",
+  "t": 1798336861130
  }
 }

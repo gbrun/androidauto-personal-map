@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-27T01:30:37.479Z",
- "verificadoEm": "2026-12-27T01:50:53.533Z",
+ "geradoEm": "2026-12-27T02:01:01.132Z",
+ "verificadoEm": "2026-12-27T02:01:01.132Z",
  "dias": [
   {
    "data": "2026-12-26",
@@ -95,6 +95,17 @@
      "lon": -43.823563,
      "lat": -22.81227,
      "precisao": "bairro"
+    },
+    {
+     "n": 11,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Lúcio Costa na saída da Av Érico Veríssimo esquina da Rua General Ivan Raposo, sentido Recreio dos Bandeirantes.",
+     "cancelada": false,
+     "via": "Av Lúcio Costa",
+     "lon": -43.437694,
+     "lat": -23.020173,
+     "precisao": "via"
     }
    ]
   },

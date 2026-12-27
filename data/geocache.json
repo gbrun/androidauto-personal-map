@@ -882,5 +882,17 @@
   "lon": -43.1816085,
   "nome": "Rua Dona Elvira, Piabetá, Inhomirim, Magé, Rio de Janeiro, Região Sudeste, 25930-000, Brasil",
   "t": 1798332638651
+ },
+ "o|Praia de Botafogo, Botafogo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9454037,
+  "lon": -43.180818,
+  "nome": "Praia de Botafogo, Botafogo, Rio de Janeiro, Região Sudeste, 22250-150, Brasil",
+  "t": 1798333875104
+ },
+ "o|Av Rodrigo Otávio, Gávea, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9747096,
+  "lon": -43.22635,
+  "nome": "Avenida Rodrigo Otávio, Gávea, Rio de Janeiro, Região Sudeste, 22470-060, Brasil",
+  "t": 1798333876207
  }
 }

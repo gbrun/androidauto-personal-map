@@ -1,35 +1,13 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-27T00:50:38.653Z",
- "verificadoEm": "2026-12-27T01:00:41.072Z",
+ "geradoEm": "2026-12-27T01:11:16.208Z",
+ "verificadoEm": "2026-12-27T01:11:16.208Z",
  "dias": [
   {
    "data": "2026-12-26",
    "rotulo": "Sábado",
    "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Vila de Cava",
-     "cidade": "Nova Iguaçu",
-     "texto": "Estrada Zumbi dos Palmares em frente ao Auto Posto Portal de Tinguá e ao Delícias da Roça, parando nos 2 sentidos.(MONTADA AS 15:30)",
-     "cancelada": false,
-     "via": "Estrada Zumbi dos Palmares",
-     "lon": -43.445192,
-     "lat": -22.680347,
-     "precisao": "bairro"
-    },
-    {
-     "n": 2,
-     "bairro": "",
-     "cidade": "Arraial do Cabo",
-     "texto": "Rodovia General Bruno Martins no Trevo da Canoa em frente a 132ª DP, parando nos 2 sentidos.(MONTADA AS 15:30)",
-     "cancelada": false,
-     "via": "Rodovia General Bruno Martins",
-     "lon": -42.048482,
-     "lat": -22.948853,
-     "precisao": "via"
-    },
     {
      "n": 3,
      "bairro": "",
@@ -61,6 +39,28 @@
      "via": "Av Presidente Kennedy",
      "lon": -43.034986,
      "lat": -22.819448,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Botafogo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Praia de Botafogo na descida do Viaduto em frente a Rua São Clemente, sentido Centro.",
+     "cancelada": false,
+     "via": "Praia de Botafogo",
+     "lon": -43.180818,
+     "lat": -22.945404,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Gávea",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Rodrigo Otávio em frente ao Jóquei na Praça Santos Dumont, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Rodrigo Otávio",
+     "lon": -43.22635,
+     "lat": -22.97471,
      "precisao": "via"
     }
    ]

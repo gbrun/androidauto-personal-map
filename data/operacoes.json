@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-28T00:10:56.676Z",
- "verificadoEm": "2026-12-28T02:50:37.767Z",
+ "geradoEm": "2026-12-28T03:00:30.925Z",
+ "verificadoEm": "2026-12-28T03:00:30.925Z",
  "dias": [
   {
    "data": "2026-12-27",
@@ -619,100 +619,6 @@
      "via": "Av General San Martin",
      "lon": -43.225223,
      "lat": -22.986076,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-21",
-   "rotulo": "Segunda-feira",
-   "operacoes": [
-    {
-     "n": 2,
-     "bairro": "Vista Alegre",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Itapera ao lado do Shopping Via Brasil, sentido Largo de Vista Alegre.",
-     "cancelada": false,
-     "via": "Rua Itapera",
-     "lon": -43.315128,
-     "lat": -22.829624,
-     "precisao": "bairro"
-    },
-    {
-     "n": 3,
-     "bairro": "Cachambi",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Dom Helder Câmara na Cabine da PM em frente a entrada principal do Norte Shopping, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Dom Helder Câmara",
-     "lon": -43.278722,
-     "lat": -22.885422,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "Flamengo",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Senador Vergueiro em frente ao Planalto do Chopp na Praça José de Alencar, parando nos 2 sentidos",
-     "cancelada": false,
-     "via": "Rua Senador Vergueiro",
-     "lon": -43.175933,
-     "lat": -22.937343,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "",
-     "cidade": "São Gonçalo",
-     "texto": "Rua Francisco Portela entre o antigo Fórum e o ICEBEU, sentido Alcântara.",
-     "cancelada": false,
-     "via": "Rua Francisco Portela",
-     "lon": -43.072069,
-     "lat": -22.832259,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "",
-     "cidade": "Nova Iguaçu",
-     "texto": "Av Abílio Augusto Távora em frente ao Shopping Pedreira, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Abílio Augusto Távora",
-     "lon": -43.471862,
-     "lat": -22.760322,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Maria Paula",
-     "cidade": "Niterói",
-     "texto": "Estrada Caetano Monteiro antes do DPO do Trevo de Maria Paula na altura da Subestação da Enel, nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada Caetano Monteiro",
-     "lon": -43.030717,
-     "lat": -22.883019,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Santa Cruz",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada da Pedra na altura do Clube Campestre, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada da Pedra",
-     "lon": -43.666054,
-     "lat": -22.939662,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av das Américas nas duas pistas em frente à Cidade das Artes, sentido São Conrado.",
-     "cancelada": false,
-     "via": "Av das Américas",
-     "lon": -43.344396,
-     "lat": -23.000493,
      "precisao": "via"
     }
    ]

@@ -1,9 +1,26 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-28T03:00:30.925Z",
- "verificadoEm": "2026-12-28T08:08:34.877Z",
+ "geradoEm": "2026-12-28T21:00:40.125Z",
+ "verificadoEm": "2026-12-28T21:00:40.125Z",
  "dias": [
+  {
+   "data": "2026-12-28",
+   "rotulo": "Segunda-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Inoã",
+     "cidade": "Maricá",
+     "texto": "Estrada dos Cajueiros na altura do Solaris Residencial Club, parando nos 2 sentidos.(MONTADA as 16:00)",
+     "cancelada": false,
+     "via": "Estrada dos Cajueiros",
+     "lon": -42.922017,
+     "lat": -22.933033,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-27",
    "rotulo": "Domingo",

@@ -960,5 +960,11 @@
   "lon": -43.1750185,
   "nome": "Avenida Princesa Isabel, Copacabana, Rio de Janeiro, Região Sudeste, 22011-970, Brasil",
   "t": 1798416655627
+ },
+ "o|Estrada dos Cajueiros, Inoã, Maricá, RJ, Brasil": {
+  "lat": -22.9330331,
+  "lon": -42.9220166,
+  "nome": "Estrada Oscar Vieira da Costa Júnior, Inoã, Maricá, Rio de Janeiro, Região Sudeste, 24900-065, Brasil",
+  "t": 1798491640122
  }
 }

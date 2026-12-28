@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-27T23:40:34.813Z",
- "verificadoEm": "2026-12-28T00:00:32.747Z",
+ "geradoEm": "2026-12-28T00:10:56.676Z",
+ "verificadoEm": "2026-12-28T00:10:56.676Z",
  "dias": [
   {
    "data": "2026-12-27",
@@ -94,6 +94,17 @@
      "via": "Av. Embaixador Abelardo Bueno",
      "lon": -43.38229,
      "lat": -22.973481,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Princesa Isabel na saída do Túnel Novo esquina da Rua Barata Ribeiro, sentido Praia.",
+     "cancelada": false,
+     "via": "Av Princesa Isabel",
+     "lon": -43.175019,
+     "lat": -22.961894,
      "precisao": "via"
     }
    ]

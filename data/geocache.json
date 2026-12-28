@@ -657,7 +657,7 @@
  },
  "o|Rua Itapera, Vista Alegre, Rio de Janeiro, RJ, Brasil": {
   "miss": true,
-  "t": 1798156832750
+  "t": 1798416656676
  },
  "o|Vista Alegre, Rio de Janeiro, RJ, Brasil": {
   "lat": -22.8296244,
@@ -954,5 +954,11 @@
  "o|PONTE RIO-NITERÓI LOGO, Niterói, RJ, Brasil": {
   "miss": true,
   "t": 1798410040650
+ },
+ "o|Av Princesa Isabel, Copacabana, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9618943,
+  "lon": -43.1750185,
+  "nome": "Avenida Princesa Isabel, Copacabana, Rio de Janeiro, Região Sudeste, 22011-970, Brasil",
+  "t": 1798416655627
  }
 }

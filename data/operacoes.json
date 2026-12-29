@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-29T01:30:55.689Z",
- "verificadoEm": "2026-12-29T02:50:31.746Z",
+ "geradoEm": "2026-12-29T03:00:41.325Z",
+ "verificadoEm": "2026-12-29T03:00:41.325Z",
  "dias": [
   {
    "data": "2026-12-28",
@@ -608,100 +608,6 @@
      "via": "Estrada do Mendanha",
      "lon": -43.559315,
      "lat": -22.887329,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-22",
-   "rotulo": "Terça-feira",
-   "operacoes": [
-    {
-     "n": 2,
-     "bairro": "São Francisco Xavier",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Marechal Rondon em frente à Concessionária Recreio, sentido Maracanã.",
-     "cancelada": false,
-     "via": "Av Marechal Rondon",
-     "lon": -43.240521,
-     "lat": -22.906385,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Padre Miguel",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Francisco Real em frente ao McDonald's e a Imports, sentido Realengo.",
-     "cancelada": false,
-     "via": "Rua Francisco Real",
-     "lon": -43.45161,
-     "lat": -22.883166,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av das Américas em frente a Unimed e ao Downtown nas duas pistas, sentido São Conrado.",
-     "cancelada": false,
-     "via": "Av das Américas",
-     "lon": -43.344396,
-     "lat": -23.000493,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "",
-     "cidade": "São João de Meriti",
-     "texto": "Descida do Viaduto São João-Caxias esquina da Rua do Trevo com a Rua São João Batista, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Viaduto São João-Caxias",
-     "lon": -43.353941,
-     "lat": -22.800261,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "",
-     "cidade": "Belford Roxo",
-     "texto": "Rua José Hadad em frente a Cabine da PM na Praça Eliaquim Batista, sentido Miguel Couto.",
-     "cancelada": false,
-     "via": "Rua José Hadad",
-     "lon": -43.3996,
-     "lat": -22.7636,
-     "precisao": "bairro"
-    },
-    {
-     "n": 7,
-     "bairro": "Copacabana",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Barata Ribeiro esquina com a Rua Figueiredo de Magalhães, parando nas duas vias.",
-     "cancelada": false,
-     "via": "Rua Barata Ribeiro",
-     "lon": -43.183459,
-     "lat": -22.96716,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "",
-     "cidade": "São Gonçalo",
-     "texto": "Av Presidente Kennedy em frente à Ponte Seca / Praça da Ponte Seca, sentido Alcântara.",
-     "cancelada": false,
-     "via": "Av Presidente Kennedy",
-     "lon": -43.034986,
-     "lat": -22.819448,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "Leblon",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av General San Martin esquina da Av Bartolomeu Mitre, parando nas duas vias.",
-     "cancelada": false,
-     "via": "Av General San Martin",
-     "lon": -43.225223,
-     "lat": -22.986076,
      "precisao": "via"
     }
    ]

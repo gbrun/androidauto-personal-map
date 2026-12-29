@@ -1,9 +1,26 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-29T03:00:41.325Z",
- "verificadoEm": "2026-12-29T12:35:38.312Z",
+ "geradoEm": "2026-12-29T21:00:40.392Z",
+ "verificadoEm": "2026-12-29T21:00:40.392Z",
  "dias": [
+  {
+   "data": "2026-12-29",
+   "rotulo": "Terça-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Ayrton Senna em frente ao Condomínio Alfa Barra, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Ayrton Senna",
+     "lon": -43.363877,
+     "lat": -22.97629,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-28",
    "rotulo": "Segunda-feira",

@@ -966,5 +966,43 @@
   "lon": -42.9220166,
   "nome": "Estrada Oscar Vieira da Costa Júnior, Inoã, Maricá, Rio de Janeiro, Região Sudeste, 24900-065, Brasil",
   "t": 1798491640122
+ },
+ "o|Rua Dr Curvello Cavalcante, Itaguaí, RJ, Brasil": {
+  "miss": true,
+  "t": 1798507849045
+ },
+ "o|Rua Teodoro da Silva, Vila Isabel, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9201678,
+  "lon": -43.2593296,
+  "nome": "Rua Teodoro da Silva, Vila Isabel, Rio de Janeiro, Região Sudeste, 20561-116, Brasil",
+  "t": 1798507850293
+ },
+ "o|Estrada dos Bandeirantes, Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.959567,
+  "lon": -43.3868675,
+  "nome": "Estrada dos Bandeirantes, Jacarepaguá, Rio de Janeiro, Região Sudeste, 22780-080, Brasil",
+  "t": 1798507850896
+ },
+ "o|Rua Ministro Raul Machado, Gávea, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1798507852302
+ },
+ "o|Gávea, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9814243,
+  "lon": -43.2383245,
+  "nome": "Gávea, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1798507853118
+ },
+ "o|Estrada dos Bandeirantes, Taquara-Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9502203,
+  "lon": -43.3732459,
+  "nome": "Estrada dos Bandeirantes, Jacarepaguá, Rio de Janeiro, Região Sudeste, 22775-903, Brasil",
+  "t": 1798507854637
+ },
+ "o|Estrada do Portela, Madureira, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8703752,
+  "lon": -43.3423489,
+  "nome": "Estrada do Portela, Madureira, Rio de Janeiro, Região Sudeste, 21351-900, Brasil",
+  "t": 1798507855687
  }
 }

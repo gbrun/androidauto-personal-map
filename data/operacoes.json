@@ -1,22 +1,88 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-28T21:00:40.125Z",
- "verificadoEm": "2026-12-29T01:20:32.783Z",
+ "geradoEm": "2026-12-29T01:30:55.689Z",
+ "verificadoEm": "2026-12-29T01:30:55.689Z",
  "dias": [
   {
    "data": "2026-12-28",
    "rotulo": "Segunda-feira",
    "operacoes": [
     {
-     "n": 1,
-     "bairro": "Inoã",
-     "cidade": "Maricá",
-     "texto": "Estrada dos Cajueiros na altura do Solaris Residencial Club, parando nos 2 sentidos.(MONTADA as 16:00)",
+     "n": 2,
+     "bairro": "",
+     "cidade": "Itaguaí",
+     "texto": "Rua Dr Curvello Cavalcante em frente ao Banco Itaú do Calçadão, parando sentido Guanabara e sentido Prefeitura.",
      "cancelada": false,
-     "via": "Estrada dos Cajueiros",
-     "lon": -42.922017,
-     "lat": -22.933033,
+     "via": "Rua Dr Curvello Cavalcante",
+     "lon": -43.823563,
+     "lat": -22.81227,
+     "precisao": "bairro"
+    },
+    {
+     "n": 3,
+     "bairro": "Vila Isabel",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Teodoro da Silva em frente a Academia XN esquina da Rua Emília Sampaio, sentido Maracanã.",
+     "cancelada": false,
+     "via": "Rua Teodoro da Silva",
+     "lon": -43.25933,
+     "lat": -22.920168,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada dos Bandeirantes em frente ao Shopping Map Band, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada dos Bandeirantes",
+     "lon": -43.386868,
+     "lat": -22.959567,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Barata Ribeiro esquina com a Rua Figueiredo de Magalhães, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua Barata Ribeiro",
+     "lon": -43.183459,
+     "lat": -22.96716,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Gávea",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Ministro Raul Machado esquina da Rua Mário Ribeiro ao lado do Clube do Flamengo, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua Ministro Raul Machado",
+     "lon": -43.238324,
+     "lat": -22.981424,
+     "precisao": "bairro"
+    },
+    {
+     "n": 8,
+     "bairro": "Taquara-Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada dos Bandeirantes em frente à Merck, sentido Cidade de Deus.",
+     "cancelada": false,
+     "via": "Estrada dos Bandeirantes",
+     "lon": -43.373246,
+     "lat": -22.95022,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Madureira",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Portela após o Império Serrano em frente a Loja da C & A, sentido Shopping.",
+     "cancelada": false,
+     "via": "Estrada do Portela",
+     "lon": -43.342349,
+     "lat": -22.870375,
      "precisao": "via"
     }
    ]

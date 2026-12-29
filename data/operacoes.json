@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-29T21:00:40.392Z",
- "verificadoEm": "2026-12-29T23:40:35.048Z",
+ "geradoEm": "2026-12-29T23:50:43.929Z",
+ "verificadoEm": "2026-12-29T23:50:43.929Z",
  "dias": [
   {
    "data": "2026-12-29",
@@ -17,6 +17,39 @@
      "via": "Av Ayrton Senna",
      "lon": -43.363877,
      "lat": -22.97629,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Realengo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Bernardo de Vasconcelos na esquina da Rua Dr Lessa em frente a Praça do Canhão, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua Bernardo de Vasconcelos",
+     "lon": -43.425302,
+     "lat": -22.876679,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Lagoa",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Borges de Medeiros em frente a Igreja de Vidro e ao Hospital da Lagoa, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Borges de Medeiros",
+     "lon": -43.204251,
+     "lat": -22.961832,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Irajá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Monsenhor Félix em frente ao Supermercado Guanabara e ao Habib's, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Monsenhor Félix",
+     "lon": -43.323396,
+     "lat": -22.843313,
      "precisao": "via"
     }
    ]

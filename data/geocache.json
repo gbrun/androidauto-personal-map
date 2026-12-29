@@ -1004,5 +1004,17 @@
   "lon": -43.3423489,
   "nome": "Estrada do Portela, Madureira, Rio de Janeiro, Região Sudeste, 21351-900, Brasil",
   "t": 1798507855687
+ },
+ "o|Rua Bernardo de Vasconcelos, Realengo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8766787,
+  "lon": -43.4253023,
+  "nome": "Rua Bernardo de Vasconcelos, Realengo, Rio de Janeiro, Região Sudeste, 27715-252, Brasil",
+  "t": 1798588242787
+ },
+ "o|Av Monsenhor Félix, Irajá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8433133,
+  "lon": -43.323396,
+  "nome": "Avenida Monsenhor Félix, Irajá, Rio de Janeiro, Região Sudeste, 21235-110, Brasil",
+  "t": 1798588243928
  }
 }

@@ -943,7 +943,7 @@
  },
  "o|Rua Irineu Alves dos Santos, Parada Modelo, Guapimirim, RJ, Brasil": {
   "miss": true,
-  "t": 1798405241709
+  "t": 1798664444483
  },
  "o|Parada Modelo, Guapimirim, RJ, Brasil": {
   "lat": -22.5459658,
@@ -1034,5 +1034,11 @@
   "lon": -43.3079704,
   "nome": "Viaduto Brigadeiro Eduardo Gomes, Vila Meriti, Centenário, Duque de Caxias, Rio de Janeiro, Região Sudeste, 25070-050, Brasil",
   "t": 1798590042181
+ },
+ "o|Estrada do Mato Alto, Guaratiba, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9622737,
+  "lon": -43.5843385,
+  "nome": "Estrada do Mato Alto, Guaratiba, Rio de Janeiro, Região Sudeste, 23032-740, Brasil",
+  "t": 1798664443414
  }
 }

@@ -1,9 +1,26 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-30T03:01:13.944Z",
- "verificadoEm": "2026-12-30T09:22:07.400Z",
+ "geradoEm": "2026-12-30T21:00:44.484Z",
+ "verificadoEm": "2026-12-30T21:00:44.484Z",
  "dias": [
+  {
+   "data": "2026-12-30",
+   "rotulo": "Quarta-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Guaratiba",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Mato Alto após a Fazenda Modelo em frente ao Posto BR, sentido Campo Grande.",
+     "cancelada": false,
+     "via": "Estrada do Mato Alto",
+     "lon": -43.584339,
+     "lat": -22.962274,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-29",
    "rotulo": "Terça-feira",

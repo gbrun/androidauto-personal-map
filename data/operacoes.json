@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-30T00:20:42.183Z",
- "verificadoEm": "2026-12-30T02:50:38.584Z",
+ "geradoEm": "2026-12-30T03:01:13.944Z",
+ "verificadoEm": "2026-12-30T03:01:13.944Z",
  "dias": [
   {
    "data": "2026-12-29",
@@ -609,111 +609,6 @@
      "lon": -43.034489,
      "lat": -22.918395,
      "precisao": "bairro"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-23",
-   "rotulo": "Quarta-feira",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Jacarepaguá",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada do Cafundá após a antiga Sendas em frente a Casa de Festas Aquarius, sentido Taquara. (Montada as 16:30h)",
-     "cancelada": false,
-     "via": "Estrada do Cafundá",
-     "lon": -43.371583,
-     "lat": -22.953173,
-     "precisao": "bairro"
-    },
-    {
-     "n": 2,
-     "bairro": "Marechal Hermes",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua João Vicente entre a FAETEC e a Rio Luz, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua João Vicente",
-     "lon": -43.366683,
-     "lat": -22.863108,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "",
-     "cidade": "Itaboraí",
-     "texto": "Av Vinte e Dois de Maio em frente a Agência dos Correios, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Vinte e Dois de Maio",
-     "lon": -42.857403,
-     "lat": -22.746834,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "Glória",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua do Catete esquina da Rua Santo Amaro em frente ao Restaurante Chimeninho, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua do Catete",
-     "lon": -43.176924,
-     "lat": -22.921237,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "Lagoa",
-     "cidade": "Rio de Janeiro",
-     "texto": "Lagoa - Epitácio Pessoa entre o Bar da Lagoa e a entrada do Metrô, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Lagoa - Epitácio Pessoa",
-     "lon": -43.202595,
-     "lat": -22.972459,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "Recreio dos Bandeirantes",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av das Américas nas duas pistas após o Cartório em frente ao Prezunic, sentido Barra da Tijuca.",
-     "cancelada": false,
-     "via": "Av das Américas",
-     "lon": -43.491195,
-     "lat": -23.020747,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Ilha do Governador",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada do Galeão em frente ao Habib's, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada do Galeão",
-     "lon": -43.219908,
-     "lat": -22.804841,
-     "precisao": "bairro"
-    },
-    {
-     "n": 8,
-     "bairro": "",
-     "cidade": "Belford Roxo",
-     "texto": "Av Coelho da Rocha na subida do viaduto para Mesquita esquina da Rua Vinte e Oito de Setembro em frente ao antiga Itapemirim, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Coelho da Rocha",
-     "lon": -43.399597,
-     "lat": -22.771705,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "Campo Grande",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada do Mendanha em frente ao Colégio Esplanada e ao Posto Shell, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada do Mendanha",
-     "lon": -43.559315,
-     "lat": -22.887329,
-     "precisao": "via"
     }
    ]
   }

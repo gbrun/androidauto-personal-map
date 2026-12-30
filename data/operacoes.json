@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-29T23:50:43.929Z",
- "verificadoEm": "2026-12-30T00:10:36.394Z",
+ "geradoEm": "2026-12-30T00:20:42.183Z",
+ "verificadoEm": "2026-12-30T00:20:42.183Z",
  "dias": [
   {
    "data": "2026-12-29",
@@ -50,6 +50,61 @@
      "via": "Av Monsenhor Félix",
      "lon": -43.323396,
      "lat": -22.843313,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Copacabana",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Henrique Oswald na saída do Túnel Velho, sentido Rua Santa Clara.",
+     "cancelada": false,
+     "via": "Rua Henrique Oswald",
+     "lon": -43.193162,
+     "lat": -22.96479,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Taquara-Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua André Rocha na esquina da Estrada do Tindiba em frente a Universidade R9, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua André Rocha",
+     "lon": -43.384335,
+     "lat": -22.942078,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Centro",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Presidente Vargas nas duas pistas entre os Correios e a Prefeitura, sentido Méier.",
+     "cancelada": false,
+     "via": "Av Presidente Vargas",
+     "lon": -43.190953,
+     "lat": -22.904856,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "",
+     "cidade": "Itaboraí",
+     "texto": "Av Vinte e Dois de Maio em frente ao Supermercado Rainha da Várzea, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Vinte e Dois de Maio",
+     "lon": -42.857403,
+     "lat": -22.746834,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "",
+     "cidade": "Duque de Caxias",
+     "texto": "Descida do Viaduto Brigadeiro Eduardo Gomes (Viaduto do Centenário) em frente ao Sinuca's na Itatiaia, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Viaduto Brigadeiro Eduardo Gomes",
+     "lon": -43.30797,
+     "lat": -22.779637,
      "precisao": "via"
     }
    ]

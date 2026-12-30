@@ -1016,5 +1016,23 @@
   "lon": -43.323396,
   "nome": "Avenida Monsenhor Félix, Irajá, Rio de Janeiro, Região Sudeste, 21235-110, Brasil",
   "t": 1798588243928
+ },
+ "o|Rua André Rocha, Taquara-Jacarepaguá, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9420784,
+  "lon": -43.3843352,
+  "nome": "Rua André Rocha, Complexo da Texeira Brandão, Jacarepaguá, Rio de Janeiro, Região Sudeste, 22710-520, Brasil",
+  "t": 1798590040432
+ },
+ "o|Av Presidente Vargas, Centro, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9048564,
+  "lon": -43.1909535,
+  "nome": "Avenida Presidente Vargas, Centro, Rio de Janeiro, Região Sudeste, 20221-901, Brasil",
+  "t": 1798590041077
+ },
+ "o|Viaduto Brigadeiro Eduardo Gomes, Duque de Caxias, RJ, Brasil": {
+  "lat": -22.779637,
+  "lon": -43.3079704,
+  "nome": "Viaduto Brigadeiro Eduardo Gomes, Vila Meriti, Centenário, Duque de Caxias, Rio de Janeiro, Região Sudeste, 25070-050, Brasil",
+  "t": 1798590042181
  }
 }

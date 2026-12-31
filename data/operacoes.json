@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-31T00:30:39.029Z",
- "verificadoEm": "2026-12-31T00:50:30.268Z",
+ "geradoEm": "2026-12-31T01:00:37.853Z",
+ "verificadoEm": "2026-12-31T01:00:37.853Z",
  "dias": [
   {
    "data": "2026-12-30",
@@ -95,6 +95,17 @@
      "lon": -42.930575,
      "lat": -22.914416,
      "precisao": "bairro"
+    },
+    {
+     "n": 9,
+     "bairro": "",
+     "cidade": "São Gonçalo",
+     "texto": "Rua Dr Alfredo Backer em frente ao Carrefour de Alcântara, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Dr Alfredo Backer",
+     "lon": -43.006151,
+     "lat": -22.819156,
+     "precisao": "via"
     }
    ]
   },

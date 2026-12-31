@@ -1040,5 +1040,21 @@
   "lon": -43.5843385,
   "nome": "Estrada do Mato Alto, Guaratiba, Rio de Janeiro, Região Sudeste, 23032-740, Brasil",
   "t": 1798664443414
+ },
+ "o|Rua Professor Abelardo Lobo, Lagoa, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9613387,
+  "lon": -43.2048425,
+  "nome": "Rua Professor Abelardo Lôbo, Lagoa, Rio de Janeiro, Região Sudeste, 22471-350, Brasil",
+  "t": 1798675236861
+ },
+ "o|Av Teixeira de Castro, Bonsucesso, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8572404,
+  "lon": -43.2524224,
+  "nome": "Avenida Teixeira de Castro, Bonsucesso, Rio de Janeiro, Região Sudeste, 21040-135, Brasil",
+  "t": 1798675238150
+ },
+ "o|Rua das Laranjeiras, Largo do Machado, Rio de Janeiro, RJ, Brasil": {
+  "miss": true,
+  "t": 1798675238992
  }
 }

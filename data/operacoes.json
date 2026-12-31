@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-30T21:00:44.484Z",
- "verificadoEm": "2026-12-30T23:50:35.261Z",
+ "geradoEm": "2026-12-31T00:00:38.993Z",
+ "verificadoEm": "2026-12-31T00:00:38.993Z",
  "dias": [
   {
    "data": "2026-12-30",
@@ -12,12 +12,45 @@
      "n": 1,
      "bairro": "Guaratiba",
      "cidade": "Rio de Janeiro",
-     "texto": "Estrada do Mato Alto após a Fazenda Modelo em frente ao Posto BR, sentido Campo Grande.",
+     "texto": "Estrada do Mato Alto após a Fazenda Modelo em frente ao Posto BR, sentido Campo Grande. (MONTADA AS 16:30)",
      "cancelada": false,
      "via": "Estrada do Mato Alto",
      "lon": -43.584339,
      "lat": -22.962274,
      "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Lagoa",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Professor Abelardo Lobo em frente ao ProntoCor e ao Campo do Maconhão, nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Rua Professor Abelardo Lobo",
+     "lon": -43.204842,
+     "lat": -22.961339,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Bonsucesso",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Teixeira de Castro na esquina da Rua Barreiros em frente a Escola Municipal Dilermando Cruz, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Av Teixeira de Castro",
+     "lon": -43.252422,
+     "lat": -22.85724,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Largo do Machado",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua das Laranjeiras esquina com Rua Tavares Lira ao lado da Igreja N Srª da Glória, parando nas duas vias.",
+     "cancelada": false,
+     "via": "Rua das Laranjeiras",
+     "lon": -43.178549,
+     "lat": -22.930799,
+     "precisao": "bairro"
     }
    ]
   },

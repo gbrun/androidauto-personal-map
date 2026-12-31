@@ -1056,5 +1056,27 @@
  "o|Rua das Laranjeiras, Largo do Machado, Rio de Janeiro, RJ, Brasil": {
   "miss": true,
   "t": 1798675238992
+ },
+ "o|Estrada da Boa Esperança, Belford Roxo, RJ, Brasil": {
+  "lat": -22.7652086,
+  "lon": -43.3951034,
+  "nome": "Estrada da Boa Esperança, Bairro das Graças, Belford Roxo, Rio de Janeiro, Região Sudeste, 26113-340, Brasil",
+  "t": 1798677035713
+ },
+ "o|Estrada Adhemar Bebiano, Del Castilho, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8780447,
+  "lon": -43.2645656,
+  "nome": "Estrada Adhemar Bebiano, Del Castilho, Rio de Janeiro, Região Sudeste, 21050-690, Brasil",
+  "t": 1798677036552
+ },
+ "o|Inoã-Maricá - Av Gilberto de Carvalho, Inoã, Maricá, RJ, Brasil": {
+  "miss": true,
+  "t": 1798677037983
+ },
+ "o|Inoã, Maricá, RJ, Brasil": {
+  "lat": -22.9144162,
+  "lon": -42.9305752,
+  "nome": "Inoã, Maricá, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1798677038936
  }
 }

@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2026-12-31T00:00:38.993Z",
- "verificadoEm": "2026-12-31T00:20:33.308Z",
+ "geradoEm": "2026-12-31T00:30:39.029Z",
+ "verificadoEm": "2026-12-31T00:30:39.029Z",
  "dias": [
   {
    "data": "2026-12-30",
@@ -50,6 +50,50 @@
      "via": "Rua das Laranjeiras",
      "lon": -43.178549,
      "lat": -22.930799,
+     "precisao": "bairro"
+    },
+    {
+     "n": 5,
+     "bairro": "",
+     "cidade": "Belford Roxo",
+     "texto": "Estrada da Boa Esperança na subida do Viaduto do Trevo da Bayer, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada da Boa Esperança",
+     "lon": -43.395103,
+     "lat": -22.765209,
+     "precisao": "via"
+    },
+    {
+     "n": 6,
+     "bairro": "Recreio dos Bandeirantes",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Salvador Allende na altura do Riocentro, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Av Salvador Allende",
+     "lon": -43.434126,
+     "lat": -23.004173,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Del Castilho",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada Adhemar Bebiano na altura da Simcauto esquina da Rua Francisco Medeiros, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Estrada Adhemar Bebiano",
+     "lon": -43.264566,
+     "lat": -22.878045,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Inoã",
+     "cidade": "Maricá",
+     "texto": "Inoã-Maricá - Av Gilberto de Carvalho esquina da Av Carlos Mariguella na rotatória próximo a Itaipuaçufer, parando nos 2 sentidos.",
+     "cancelada": false,
+     "via": "Inoã-Maricá - Av Gilberto de Carvalho",
+     "lon": -42.930575,
+     "lat": -22.914416,
      "precisao": "bairro"
     }
    ]

@@ -1096,5 +1096,11 @@
   "lon": -43.0557853,
   "nome": "Estrada Francisco da Cruz Nunes, Cafubá, Niterói, Rio de Janeiro, Região Sudeste, 24350-210, Brasil",
   "t": 1798776639742
+ },
+ "o|Av Brigadeiro Lima e Silva, Duque de Caxias, RJ, Brasil": {
+  "lat": -22.792548,
+  "lon": -43.3015798,
+  "nome": "Avenida Brigadeiro Lima e Silva, Parque Duque, Jardim 25 de Agosto, Duque de Caxias, Rio de Janeiro, Região Sudeste, 25075-030, Brasil",
+  "t": 1798778437182
  }
 }

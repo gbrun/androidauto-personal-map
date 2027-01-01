@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-01T04:40:37.184Z",
- "verificadoEm": "2027-01-01T04:40:37.184Z",
+ "geradoEm": "2027-01-01T04:50:40.825Z",
+ "verificadoEm": "2027-01-01T04:50:40.825Z",
  "dias": [
   {
    "data": "2026-12-31",
@@ -83,28 +83,6 @@
      "via": "Estrada Francisco da Cruz Nunes",
      "lon": -43.055785,
      "lat": -22.922213,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Botafogo",
-     "cidade": "Rio de Janeiro",
-     "texto": "Praia de Botafogo em frente ao Botafogo Praia Shopping, sentido Centro. (MONTADA as 01:16)",
-     "cancelada": false,
-     "via": "Praia de Botafogo",
-     "lon": -43.180818,
-     "lat": -22.945404,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "",
-     "cidade": "Duque de Caxias",
-     "texto": "Av Brigadeiro Lima e Silva entre a Localiza e o Posto Ipiranga, sentido 25 de Agosto. (MONTADA as 01:31)",
-     "cancelada": false,
-     "via": "Av Brigadeiro Lima e Silva",
-     "lon": -43.30158,
-     "lat": -22.792548,
      "precisao": "via"
     }
    ]

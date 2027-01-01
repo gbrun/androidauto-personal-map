@@ -1,13 +1,25 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-01T03:01:02.510Z",
- "verificadoEm": "2027-01-01T03:30:45.208Z",
+ "geradoEm": "2027-01-01T03:40:38.388Z",
+ "verificadoEm": "2027-01-01T03:40:38.388Z",
  "dias": [
   {
    "data": "2026-12-31",
    "rotulo": "Quinta-feira",
-   "operacoes": []
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada dos Bandeirantes em frente ao Shopping Map Band, parando nos 2 sentidos.(MONTADA as 00:19)",
+     "cancelada": false,
+     "via": "Estrada dos Bandeirantes",
+     "lon": -43.386868,
+     "lat": -22.959567,
+     "precisao": "via"
+    }
+   ]
   },
   {
    "data": "2026-12-30",

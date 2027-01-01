@@ -1,9 +1,26 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-01T05:40:28.749Z",
- "verificadoEm": "2027-01-01T22:10:41.204Z",
+ "geradoEm": "2027-01-01T22:20:32.246Z",
+ "verificadoEm": "2027-01-01T22:20:32.246Z",
  "dias": [
+  {
+   "data": "2027-01-01",
+   "rotulo": "Sexta-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Ponta Negra",
+     "cidade": "Maricá",
+     "texto": "Rua São Pedro Apóstolo em frente ao DPO de Ponta Negra, parando nos 2 sentidos. (MONTADA as 17:20)",
+     "cancelada": false,
+     "via": "Rua São Pedro Apóstolo",
+     "lon": -42.697773,
+     "lat": -22.947037,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-31",
    "rotulo": "Quinta-feira",

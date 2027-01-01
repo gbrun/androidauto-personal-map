@@ -1084,5 +1084,17 @@
   "lon": -43.0061513,
   "nome": "Rua Doutor Alfredo Backer, Alcântara, São Gonçalo, Rio de Janeiro, Região Sudeste, 24710-785, Brasil",
   "t": 1798678837852
+ },
+ "o|Av Getúlio de Moura, Mesquita, RJ, Brasil": {
+  "lat": -22.7793723,
+  "lon": -43.4298757,
+  "nome": "Avenida Getúlio de Moura, Cruzeiro do Sul, Vila Emil, Mesquita, Rio de Janeiro, Região Sudeste, 26553-000, Brasil",
+  "t": 1798776638676
+ },
+ "o|Estrada Francisco da Cruz Nunes, Cafubá, Niterói, RJ, Brasil": {
+  "lat": -22.9222126,
+  "lon": -43.0557853,
+  "nome": "Estrada Francisco da Cruz Nunes, Cafubá, Niterói, Rio de Janeiro, Região Sudeste, 24350-210, Brasil",
+  "t": 1798776639742
  }
 }

@@ -1,9 +1,92 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-01T04:00:36.349Z",
- "verificadoEm": "2027-01-01T04:00:36.349Z",
+ "geradoEm": "2027-01-01T04:10:39.744Z",
+ "verificadoEm": "2027-01-01T04:10:39.744Z",
  "dias": [
+  {
+   "data": "2026-12-31",
+   "rotulo": "Quinta-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Jacarepaguá",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada dos Bandeirantes em frente ao Shopping Map Band, parando nos 2 sentidos.(MONTADA as 00:19)",
+     "cancelada": false,
+     "via": "Estrada dos Bandeirantes",
+     "lon": -43.386868,
+     "lat": -22.959567,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "",
+     "cidade": "São João de Meriti",
+     "texto": "Av Automóvel Clube em frente ao 21º BPM, parando nos 2 sentidos.(MONTADA as 00:33)",
+     "cancelada": false,
+     "via": "Av Automóvel Clube",
+     "lon": -43.364388,
+     "lat": -22.790248,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Lagoa",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Borges de Medeiros no Posto BR em frente ao Parque dos Patins, parando nos 2 sentidos.(MONTADA as 00:36)",
+     "cancelada": false,
+     "via": "Av Borges de Medeiros",
+     "lon": -43.204251,
+     "lat": -22.961832,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Barra da Tijuca",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Ayrton Senna nas duas pistas em frente ao Casa Shopping, sentido Linha Amarela. (MONTADA as 00:38)",
+     "cancelada": false,
+     "via": "Av Ayrton Senna",
+     "lon": -43.363877,
+     "lat": -22.97629,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Ilha do Governador",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Galeão em frente a Base Aérea do Galeão, sentido Av Brasil. (MONTADA as 00:51)",
+     "cancelada": false,
+     "via": "Estrada do Galeão",
+     "lon": -43.219908,
+     "lat": -22.804841,
+     "precisao": "bairro"
+    },
+    {
+     "n": 6,
+     "bairro": "",
+     "cidade": "Mesquita",
+     "texto": "Av Getúlio de Moura após a Agência dos Correios na estação de Juscelino, sentido Nova Iguaçu. (MONTADA as 00:52)",
+     "cancelada": false,
+     "via": "Av Getúlio de Moura",
+     "lon": -43.429876,
+     "lat": -22.779372,
+     "precisao": "via"
+    },
+    {
+     "n": 7,
+     "bairro": "Cafubá",
+     "cidade": "Niterói",
+     "texto": "Estrada Francisco da Cruz Nunes entre a Concessionária Nissan Dinisa e a Concessionária da BYD, parando nos 2 sentidos. (MONTADA as 00:58)",
+     "cancelada": false,
+     "via": "Estrada Francisco da Cruz Nunes",
+     "lon": -43.055785,
+     "lat": -22.922213,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-30",
    "rotulo": "Quarta-feira",

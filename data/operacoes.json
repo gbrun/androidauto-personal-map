@@ -1,59 +1,9 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-01T03:51:02.938Z",
- "verificadoEm": "2027-01-01T03:51:02.938Z",
+ "geradoEm": "2027-01-01T04:00:36.349Z",
+ "verificadoEm": "2027-01-01T04:00:36.349Z",
  "dias": [
-  {
-   "data": "2026-12-31",
-   "rotulo": "Quinta-feira",
-   "operacoes": [
-    {
-     "n": 1,
-     "bairro": "Jacarepaguá",
-     "cidade": "Rio de Janeiro",
-     "texto": "Estrada dos Bandeirantes em frente ao Shopping Map Band, parando nos 2 sentidos.(MONTADA as 00:19)",
-     "cancelada": false,
-     "via": "Estrada dos Bandeirantes",
-     "lon": -43.386868,
-     "lat": -22.959567,
-     "precisao": "via"
-    },
-    {
-     "n": 2,
-     "bairro": "",
-     "cidade": "São João de Meriti",
-     "texto": "Av Automóvel Clube em frente ao 21º BPM, parando nos 2 sentidos.(MONTADA as 00:33)",
-     "cancelada": false,
-     "via": "Av Automóvel Clube",
-     "lon": -43.364388,
-     "lat": -22.790248,
-     "precisao": "via"
-    },
-    {
-     "n": 3,
-     "bairro": "Lagoa",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Borges de Medeiros no Posto BR em frente ao Parque dos Patins, parando nos 2 sentidos.(MONTADA as 00:36)",
-     "cancelada": false,
-     "via": "Av Borges de Medeiros",
-     "lon": -43.204251,
-     "lat": -22.961832,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Ayrton Senna nas duas pistas em frente ao Casa Shopping, sentido Linha Amarela. (MONTADA as 00:38)",
-     "cancelada": false,
-     "via": "Av Ayrton Senna",
-     "lon": -43.363877,
-     "lat": -22.97629,
-     "precisao": "via"
-    }
-   ]
-  },
   {
    "data": "2026-12-30",
    "rotulo": "Quarta-feira",

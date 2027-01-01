@@ -1102,5 +1102,11 @@
   "lon": -43.3015798,
   "nome": "Avenida Brigadeiro Lima e Silva, Parque Duque, Jardim 25 de Agosto, Duque de Caxias, Rio de Janeiro, Região Sudeste, 25075-030, Brasil",
   "t": 1798778437182
+ },
+ "o|Rua Divisória, Bento Ribeiro, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.8683614,
+  "lon": -43.3658817,
+  "nome": "Rua Divisória, Bento Ribeiro, Rio de Janeiro, Região Sudeste, 21331-350, Brasil",
+  "t": 1798847436888
  }
 }

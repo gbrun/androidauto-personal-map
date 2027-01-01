@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-01T22:20:32.246Z",
- "verificadoEm": "2027-01-01T23:40:28.328Z",
+ "geradoEm": "2027-01-01T23:50:36.890Z",
+ "verificadoEm": "2027-01-01T23:50:36.890Z",
  "dias": [
   {
    "data": "2027-01-01",
@@ -17,6 +17,17 @@
      "via": "Rua São Pedro Apóstolo",
      "lon": -42.697773,
      "lat": -22.947037,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Bento Ribeiro",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Divisória em frente ao Colégio Santa Mônica e ao Subway, sentido Campos dos Afonsos. (MONTADA as 20:42)",
+     "cancelada": false,
+     "via": "Rua Divisória",
+     "lon": -43.365882,
+     "lat": -22.868361,
      "precisao": "via"
     }
    ]

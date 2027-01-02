@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-02T02:20:40.503Z",
- "verificadoEm": "2027-01-02T02:50:32.352Z",
+ "geradoEm": "2027-01-02T03:00:28.908Z",
+ "verificadoEm": "2027-01-02T03:00:28.908Z",
  "dias": [
   {
    "data": "2027-01-01",
@@ -608,111 +608,6 @@
      "via": "Av Princesa Isabel",
      "lon": -43.175019,
      "lat": -22.961894,
-     "precisao": "via"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-26",
-   "rotulo": "Sábado",
-   "operacoes": [
-    {
-     "n": 3,
-     "bairro": "",
-     "cidade": "Angra dos Reis",
-     "texto": "Av Caravelas entre o Dom Atacadista e a Rodoviária, parando nos 2 sentidos.(MONTADA AS 19H)",
-     "cancelada": false,
-     "via": "Av Caravelas",
-     "lon": -44.304461,
-     "lat": -23.001991,
-     "precisao": "via"
-    },
-    {
-     "n": 4,
-     "bairro": "Piabetá",
-     "cidade": "Magé",
-     "texto": "Rua Dona Elvira em frente ao Terminal Rodoviário, sentido estação de Trem.(MONTADA AS 19H)",
-     "cancelada": false,
-     "via": "Rua Dona Elvira",
-     "lon": -43.181609,
-     "lat": -22.622496,
-     "precisao": "via"
-    },
-    {
-     "n": 5,
-     "bairro": "",
-     "cidade": "São Gonçalo",
-     "texto": "Av Presidente Kennedy em frente ao Clube Tamoio, sentido Niterói.",
-     "cancelada": false,
-     "via": "Av Presidente Kennedy",
-     "lon": -43.034986,
-     "lat": -22.819448,
-     "precisao": "via"
-    },
-    {
-     "n": 6,
-     "bairro": "Botafogo",
-     "cidade": "Rio de Janeiro",
-     "texto": "Praia de Botafogo na descida do Viaduto em frente a Rua São Clemente, sentido Centro.",
-     "cancelada": false,
-     "via": "Praia de Botafogo",
-     "lon": -43.180818,
-     "lat": -22.945404,
-     "precisao": "via"
-    },
-    {
-     "n": 7,
-     "bairro": "Gávea",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Rodrigo Otávio em frente ao Jóquei na Praça Santos Dumont, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Rodrigo Otávio",
-     "lon": -43.22635,
-     "lat": -22.97471,
-     "precisao": "via"
-    },
-    {
-     "n": 8,
-     "bairro": "Campo Grande",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Cesário de Melo na esquina da Estrada do Cabuçu em frente a Honda Motos e a Drogasil na esquina do Pecado, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Av Cesário de Melo",
-     "lon": -43.547706,
-     "lat": -22.896879,
-     "precisao": "via"
-    },
-    {
-     "n": 9,
-     "bairro": "São Cristóvão",
-     "cidade": "Rio de Janeiro",
-     "texto": "Rua Bartolomeu Gusmão em frente ao Corpo de Bombeiros, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Rua Bartolomeu Gusmão",
-     "lon": -43.227764,
-     "lat": -22.907828,
-     "precisao": "via"
-    },
-    {
-     "n": 10,
-     "bairro": "",
-     "cidade": "Itaguaí",
-     "texto": "Estrada Deputado Octávio Cabral em frente a Light e a Fukamati, parando nos 2 sentidos.",
-     "cancelada": false,
-     "via": "Estrada Deputado Octávio Cabral",
-     "lon": -43.823563,
-     "lat": -22.81227,
-     "precisao": "bairro"
-    },
-    {
-     "n": 11,
-     "bairro": "Barra da Tijuca",
-     "cidade": "Rio de Janeiro",
-     "texto": "Av Lúcio Costa na saída da Av Érico Veríssimo esquina da Rua General Ivan Raposo, sentido Recreio dos Bandeirantes.",
-     "cancelada": false,
-     "via": "Av Lúcio Costa",
-     "lon": -43.437694,
-     "lat": -23.020173,
      "precisao": "via"
     }
    ]

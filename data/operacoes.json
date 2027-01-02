@@ -1,8 +1,8 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-02T01:50:34.263Z",
- "verificadoEm": "2027-01-02T01:59:38.007Z",
+ "geradoEm": "2027-01-02T02:01:07.512Z",
+ "verificadoEm": "2027-01-02T02:01:07.512Z",
  "dias": [
   {
    "data": "2027-01-01",
@@ -83,6 +83,28 @@
      "via": "Av Ministro Ivan Lins",
      "lon": -43.301075,
      "lat": -23.010924,
+     "precisao": "via"
+    },
+    {
+     "n": 8,
+     "bairro": "Botafogo",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua General Polidoro em frente ao Cemitério São João Batista, sentido Praia. (MONTADA as 22:54)",
+     "cancelada": false,
+     "via": "Rua General Polidoro",
+     "lon": -43.183454,
+     "lat": -22.95304,
+     "precisao": "via"
+    },
+    {
+     "n": 9,
+     "bairro": "Lagoa",
+     "cidade": "Rio de Janeiro",
+     "texto": "Av Epitácio Pessoa antes do Posto BR em frente ao Parque da Catacumba, parando nos 2 sentidos. (MONTADA as 22:54)",
+     "cancelada": false,
+     "via": "Av Epitácio Pessoa",
+     "lon": -43.199375,
+     "lat": -22.978197,
      "precisao": "via"
     }
    ]

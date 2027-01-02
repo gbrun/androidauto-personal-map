@@ -1130,5 +1130,11 @@
   "lon": -43.555754,
   "nome": "Queimados, Rio de Janeiro, Região Sudeste, Brasil",
   "t": 1798854633055
+ },
+ "o|Rua General Polidoro, Botafogo, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.9530396,
+  "lon": -43.1834544,
+  "nome": "Rua General Polidoro, Botafogo, Rio de Janeiro, Região Sudeste, 22280-040, Brasil",
+  "t": 1798855267511
  }
 }

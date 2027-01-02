@@ -909,7 +909,7 @@
  },
  "o|Estrada Deputado Octávio Cabral, Itaguaí, RJ, Brasil": {
   "miss": true,
-  "t": 1798594836525
+  "t": 1798854634262
  },
  "o|Itaguaí, RJ, Brasil": {
   "lat": -22.8122697,
@@ -1120,5 +1120,15 @@
   "lon": -43.1886731,
   "nome": "Campo de Santana, Bairro de Fátima, Centro, Rio de Janeiro, Região Sudeste, 20211-350, Brasil",
   "t": 1798851046504
+ },
+ "o|Rua Olímpia Silva, Queimados, RJ, Brasil": {
+  "miss": true,
+  "t": 1798854632629
+ },
+ "o|Queimados, RJ, Brasil": {
+  "lat": -22.7156978,
+  "lon": -43.555754,
+  "nome": "Queimados, Rio de Janeiro, Região Sudeste, Brasil",
+  "t": 1798854633055
  }
 }

@@ -1,9 +1,70 @@
 {
  "versao": 1,
  "fonte": "https://www.leisecarj.rio.br/resumobols-1",
- "geradoEm": "2027-01-02T00:40:34.720Z",
- "verificadoEm": "2027-01-02T00:40:34.720Z",
+ "geradoEm": "2027-01-02T00:50:47.459Z",
+ "verificadoEm": "2027-01-02T00:50:47.459Z",
  "dias": [
+  {
+   "data": "2027-01-01",
+   "rotulo": "Sexta-feira",
+   "operacoes": [
+    {
+     "n": 1,
+     "bairro": "Ponta Negra",
+     "cidade": "Maricá",
+     "texto": "Rua São Pedro Apóstolo em frente ao DPO de Ponta Negra, parando nos 2 sentidos. (MONTADA as 17:20)",
+     "cancelada": false,
+     "via": "Rua São Pedro Apóstolo",
+     "lon": -42.697773,
+     "lat": -22.947037,
+     "precisao": "via"
+    },
+    {
+     "n": 2,
+     "bairro": "Bento Ribeiro",
+     "cidade": "Rio de Janeiro",
+     "texto": "Rua Divisória em frente ao Colégio Santa Mônica e ao Subway, sentido Campos dos Afonsos. (MONTADA as 20:42)",
+     "cancelada": false,
+     "via": "Rua Divisória",
+     "lon": -43.365882,
+     "lat": -22.868361,
+     "precisao": "via"
+    },
+    {
+     "n": 3,
+     "bairro": "Campo Grande",
+     "cidade": "Rio de Janeiro",
+     "texto": "Descida do Viaduto Alim Pedro em frente a Concessionária Hyundai, sentido Av Brasil. (MONTADA as 20:56)",
+     "cancelada": false,
+     "via": "Viaduto Alim Pedro",
+     "lon": -43.566353,
+     "lat": -22.903326,
+     "precisao": "via"
+    },
+    {
+     "n": 4,
+     "bairro": "Centro",
+     "cidade": "Rio de Janeiro",
+     "texto": "Praça da República após o Hospital Souza Aguiar no Campo de Santana, sentido Central do Brasil. (MONTADA as 21:20)",
+     "cancelada": false,
+     "via": "Praça da República",
+     "lon": -43.188673,
+     "lat": -22.906713,
+     "precisao": "via"
+    },
+    {
+     "n": 5,
+     "bairro": "Campo Grande",
+     "cidade": "Rio de Janeiro",
+     "texto": "Estrada do Mato Alto entre o Largo do Correa e a Michelin, nos 2 sentidos. (MONTADA as 21:38)",
+     "cancelada": false,
+     "via": "Estrada do Mato Alto",
+     "lon": -43.567426,
+     "lat": -22.936615,
+     "precisao": "via"
+    }
+   ]
+  },
   {
    "data": "2026-12-31",
    "rotulo": "Quinta-feira",

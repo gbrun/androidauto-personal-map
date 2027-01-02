@@ -771,7 +771,7 @@
  },
  "o|Estrada do Galeão, Ilha do Governador, Rio de Janeiro, RJ, Brasil": {
   "miss": true,
-  "t": 1798591830299
+  "t": 1798851047458
  },
  "o|Av Coelho da Rocha, Belford Roxo, RJ, Brasil": {
   "lat": -22.7717054,
@@ -1114,5 +1114,11 @@
   "lon": -43.5663529,
   "nome": "Viaduto Prefeito Alim Pedro, São Cláudio, Magali, Campo Grande, Rio de Janeiro, Região Sudeste, 23050-160, Brasil",
   "t": 1798849233690
+ },
+ "o|Praça da República, Centro, Rio de Janeiro, RJ, Brasil": {
+  "lat": -22.906713,
+  "lon": -43.1886731,
+  "nome": "Campo de Santana, Bairro de Fátima, Centro, Rio de Janeiro, Região Sudeste, 20211-350, Brasil",
+  "t": 1798851046504
  }
 }
